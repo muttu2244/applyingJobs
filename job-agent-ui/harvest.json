@@ -2588,7 +2588,7 @@
    "job_title": "Reactivate Premium",
    "company_name": "Job search faster with Premium",
    "company_location": "",
-   "job_listed": "",
+   "job_listed": "Unlock your subscription today. Cancel s",
    "experience": "",
    "salary": "",
    "job_desc": "",
@@ -2933,10 +2933,5480 @@
    ],
    "source": "live",
    "fetchedAt": 1792922402083
+  },
+  {
+   "job_title": "AADC-Industry & Function-AI & Data-S&P AMBG - Manager",
+   "company_name": "Accenture in India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/aadc-industry-function-ai-data-s-p-ambg-manager-at-accenture-in-india-4498150155",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AADC-Industry & Functions-AI & Data-FS Insurance-Manager 4",
+   "company_name": "Accenture services Pvt Ltd",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/aadc-industry-functions-ai-data-fs-insurance-manager-4-at-accenture-services-pvt-ltd-4497140236",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI & Automation Lead - ERP Ecosystem",
+   "company_name": "Egis",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-automation-lead-erp-ecosystem-at-egis-4498126469",
+   "score": 10,
+   "hits": [
+    "automation"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI & Automation Lead - ERP Ecosystem",
+   "company_name": "Egis Road Operation India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-automation-lead-erp-ecosystem-at-egis-road-operation-india-4495491225",
+   "score": 10,
+   "hits": [
+    "automation"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Delivery & Program Manager - Agentic AI",
+   "company_name": "Talentgigs",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-delivery-program-manager-agentic-ai-at-talentgigs-4497123329",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Engineer - Senior Manager",
+   "company_name": "PwC Acceleration Center India",
+   "company_location": "Andhra Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-senior-manager-at-pwc-acceleration-center-india-4478901394",
+   "score": 15,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Engineering Manager with Airamatrix(AI Product Company)",
+   "company_name": "AIRA Matrix",
+   "company_location": "Thane, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineering-manager-with-airamatrix-ai-product-company-at-aira-matrix-4498140431",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Governance Manager",
+   "company_name": "r3 Consultant",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-governance-manager-at-r3-consultant-4498194462",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Infrastructure Architect",
+   "company_name": "Accenture services Pvt Ltd",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-infrastructure-architect-at-accenture-services-pvt-ltd-4497137371",
+   "score": 6,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI Technical Architect",
+   "company_name": "NovintiX",
+   "company_location": "Coimbatore, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-technical-architect-at-novintix-4491494764",
+   "score": 6,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI-Technical Lead",
+   "company_name": "Valtech",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-technical-lead-at-valtech-4464604080",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI/ML Engineer / Lead",
+   "company_name": "TechWise Digital",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-lead-at-techwise-digital-4497312945",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI/ML Lead",
+   "company_name": "Repro India Limited",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-lead-at-repro-india-limited-4498156377",
+   "score": 12,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AppSierra Solutions - AI Engineering Manager",
+   "company_name": "AppSierra",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/appsierra-solutions-ai-engineering-manager-at-appsierra-4497361601",
+   "score": 15,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Artificial Intelligence Manager",
+   "company_name": "MYCPE ONE",
+   "company_location": "Ahmedabad, Gujarat, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-manager-at-mycpe-one-4497147513",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Artificial Intelligence Manager",
+   "company_name": "Foundrings LLP",
+   "company_location": "Ahmedabad, Gujarat, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-manager-at-foundrings-llp-4498232819",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Azure AI Engineer - Manager",
+   "company_name": "PwC Acceleration Center India",
+   "company_location": "Bengaluru East, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/azure-ai-engineer-manager-at-pwc-acceleration-center-india-4488513512",
+   "score": 27,
+   "hits": [
+    "ai engineer",
+    "azure",
+    "azure ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Change and Release manager + Automation and AI",
+   "company_name": "Barclays",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/change-and-release-manager-%2B-automation-and-ai-at-barclays-4494871683",
+   "score": 7,
+   "hits": [
+    "automation"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Client Technology - Engineering AI Lead Engineer",
+   "company_name": "EY",
+   "company_location": "Pune City, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/client-technology-engineering-ai-lead-engineer-at-ey-4480055206",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Course5i - Team Lead - Python &amp; Agentic AI",
+   "company_name": "C5i",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/course5i-team-lead-python-amp-agentic-ai-at-c5i-4497353890",
+   "score": 19,
+   "hits": [
+    "agentic",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "DE-ET-Full Stack Architect with AI - Microsoft",
+   "company_name": "EY",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/de-et-full-stack-architect-with-ai-microsoft-at-ey-4495712179",
+   "score": 6,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Director, AI Engineering & Architecture, GESS - Global Capability Center",
+   "company_name": "Alvarez & Marsal",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/director-ai-engineering-architecture-gess-global-capability-center-at-alvarez-marsal-4478788457",
+   "score": 18,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Engineering & AI Technical Lead",
+   "company_name": "Gilead Sciences",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/engineering-ai-technical-lead-at-gilead-sciences-4488693314",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Engineering Manager — AI",
+   "company_name": "Cvent",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/engineering-manager-%E2%80%94-ai-at-cvent-4394781725",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Executive Manager Software Engineer – Agentic AI",
+   "company_name": "Foundrings LLP",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/executive-manager-software-engineer-%E2%80%93-agentic-ai-at-foundrings-llp-4498253161",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Executive Manager Software Engineer – Agentic AI",
+   "company_name": "PepsiCo",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/executive-manager-software-engineer-%E2%80%93-agentic-ai-at-pepsico-4488245431",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Finance Reporting, Analytics & AI Lead",
+   "company_name": "Agilent Technologies",
+   "company_location": "Gurgaon, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/finance-reporting-analytics-ai-lead-at-agilent-technologies-4498251932",
+   "score": 6,
+   "hits": [
+    "analytics"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "GDS Cyber-Frontier AI Layered Defense Detection And Response-Manager",
+   "company_name": "EY",
+   "company_location": "Mumbai, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/gds-cyber-frontier-ai-layered-defense-detection-and-response-manager-at-ey-4459928263",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Gen AI / Agentic AI Lead",
+   "company_name": "Coforge",
+   "company_location": "Sadar, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/gen-ai-agentic-ai-lead-at-coforge-4498115630",
+   "score": 18,
+   "hits": [
+    "gen ai",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "GenAI Platform Lead",
+   "company_name": "People Connexions",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/genai-platform-lead-at-people-connexions-4497197256",
+   "score": 19,
+   "hits": [
+    "genai",
+    "ai platform"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "GENAI-Agentic AI Architect+Azure",
+   "company_name": "Birlasoft",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/genai-agentic-ai-architect%2Bazure-at-birlasoft-4481106367",
+   "score": 35,
+   "hits": [
+    "genai",
+    "agentic",
+    "ai architect",
+    "azure"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "KANINI - AI Architect - Generative AI/Python",
+   "company_name": "KANINI",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/kanini-ai-architect-generative-ai-python-at-kanini-4497366300",
+   "score": 28,
+   "hits": [
+    "generative ai",
+    "ai architect",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead AI Engineer",
+   "company_name": "BMC Software",
+   "company_location": "Pune/Pimpri-Chinchwad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-ai-engineer-at-bmc-software-4489972561",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead AI Solution Architect",
+   "company_name": "Persistent Systems",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-ai-solution-architect-at-persistent-systems-4497310400",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead AI Solution Architect & Agentic Engineer",
+   "company_name": "Aristocrat",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-ai-solution-architect-agentic-engineer-at-aristocrat-4497141075",
+   "score": 16,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead AI/ML Engineer - Databricks , Java",
+   "company_name": "Optum India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-ai-ml-engineer-databricks-java-at-optum-india-4498264647",
+   "score": 21,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead Engineer, Production ML & Model Reliability",
+   "company_name": "Umanist NA",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-engineer-production-ml-model-reliability-at-umanist-na-4497117652",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Lead – AI Creative & Production Operations",
+   "company_name": "Uplers",
+   "company_location": "Mumbai Metropolitan Region",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/lead-%E2%80%93-ai-creative-production-operations-at-uplers-4498143754",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Manager AI/ML Engineering",
+   "company_name": "Optum India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/manager-ai-ml-engineering-at-optum-india-4498260685",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Platform Lead – Decision Intelligence AI",
+   "company_name": "Woolworths Group",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/platform-lead-%E2%80%93-decision-intelligence-ai-at-woolworths-group-4498104480",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Principal AI Engineer",
+   "company_name": "SAP",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/principal-ai-engineer-at-sap-4488501840",
+   "score": 15,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Principal AI Engineer",
+   "company_name": "Bristol Myers Squibb",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/principal-ai-engineer-at-bristol-myers-squibb-4468840530",
+   "score": 13,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Principal AI Software Engineer",
+   "company_name": "Mphasis",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/principal-ai-software-engineer-at-mphasis-4498152257",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Principal Product AI Data Engineer",
+   "company_name": "Insira",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/principal-product-ai-data-engineer-at-insira-4497138370",
+   "score": 11,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "S&C Global Network - AI - Auto & Industrial- Manager",
+   "company_name": "Accenture services Pvt Ltd",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/s-c-global-network-ai-auto-industrial-manager-at-accenture-services-pvt-ltd-4497147013",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "S&C Global Network - AI - Supply Chain Analytics - Manager",
+   "company_name": "Archer",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/s-c-global-network-ai-supply-chain-analytics-manager-at-archer-4497111810",
+   "score": 6,
+   "hits": [
+    "analytics"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI Architect",
+   "company_name": "Tredence Inc.",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-architect-at-tredence-inc-4498162531",
+   "score": 22,
+   "hits": [
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Engineer / Module Lead (DL, Computer Vision, IP) - Work From Office - 5 days a week",
+   "company_name": "AIRA Matrix",
+   "company_location": "Thane, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-engineer-module-lead-dl-computer-vision-ip-work-from-office-5-days-a-week-at-aira-matrix-4498139473",
+   "score": 10,
+   "hits": [
+    "computer vision"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Manager - AI - MDM - Bangalore - GO/JC/4990/2026",
+   "company_name": "Golden Opportunities",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-manager-ai-mdm-bangalore-go-jc-4990-2026-at-golden-opportunities-4489207176",
+   "score": 10,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Solution Architect - Gen AI",
+   "company_name": "Empower India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/solution-architect-gen-ai-at-empower-india-4484661309",
+   "score": 16,
+   "hits": [
+    "gen ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Solution Lead - AI Engineer",
+   "company_name": "UPS",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/solution-lead-ai-engineer-at-ups-4468009644",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Sr AI Architect",
+   "company_name": "Tredence Inc.",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/sr-ai-architect-at-tredence-inc-4495471138",
+   "score": 19,
+   "hits": [
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Sr. Lead AI Engineer- 10 +Years",
+   "company_name": "FIS",
+   "company_location": "Pune/Pimpri-Chinchwad Area",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/sr-lead-ai-engineer-10-%2Byears-at-fis-4497349725",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff AI Engineer",
+   "company_name": "Teradata",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-ai-engineer-at-teradata-4497110656",
+   "score": 13,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff AI/ML Engineer",
+   "company_name": "Zyoin Group",
+   "company_location": "Greater Hyderabad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-ai-ml-engineer-at-zyoin-group-4498136567",
+   "score": 21,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff Machine Learning Engineer",
+   "company_name": "ServiceNow",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-machine-learning-engineer-at-servicenow-4498166817",
+   "score": 11,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff Machine Learning Engineer (Video Insights)",
+   "company_name": "JioStar",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-machine-learning-engineer-video-insights-at-jiostar-4429237330",
+   "score": 14,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff Machine Learning Engineer- Voice AI",
+   "company_name": "ServiceNow",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-machine-learning-engineer-voice-ai-at-servicenow-4498163836",
+   "score": 11,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Staff Software Engineer, Machine Learning, Geo",
+   "company_name": "Google",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/staff-software-engineer-machine-learning-geo-at-google-4489015394",
+   "score": 14,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Strategic Project Lead, AI Coding & Evaluations (Remote)",
+   "company_name": "Crewlia",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/strategic-project-lead-ai-coding-evaluations-remote-at-crewlia-4498129764",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Tonik - Lead Machine Learning Engineer - MLOps",
+   "company_name": "Tonik",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/tonik-lead-machine-learning-engineer-mlops-at-tonik-4497371188",
+   "score": 20,
+   "hits": [
+    "mlops",
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "AI ML Ops- Senior Engineer I",
+   "company_name": "Smartsheet",
+   "company_location": "Bengaluru East, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-ops-senior-engineer-i-at-smartsheet-4497147455",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Aptean - Senior AI Implementation Engineer - Python",
+   "company_name": "Aptean India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/aptean-senior-ai-implementation-engineer-python-at-aptean-india-4497354899",
+   "score": 12,
+   "hits": [
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Artificial Intelligence Specialist",
+   "company_name": "Moneyview",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-specialist-at-moneyview-4498119757",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Artificial Intelligence Specialist",
+   "company_name": "PwC India",
+   "company_location": "Delhi, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-specialist-at-pwc-india-4497313828",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "EY - GDS Consulting - AIA - AI Engineer- Senior",
+   "company_name": "EY",
+   "company_location": "Trivandrum, Kerala, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ey-gds-consulting-aia-ai-engineer-senior-at-ey-4495731775",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "EY - GDS Consulting - AIA - Gen AI NVIDIA - Senior",
+   "company_name": "EY",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ey-gds-consulting-aia-gen-ai-nvidia-senior-at-ey-4495482159",
+   "score": 14,
+   "hits": [
+    "gen ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Interesting Job Opportunity: Senior Software Engineer - Artificial Intelligence/Machine Learning",
+   "company_name": "Techno-Comp Computer Services Pvt. Ltd.",
+   "company_location": "Greater Kolkata Area",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/interesting-job-opportunity-senior-software-engineer-artificial-intelligence-machine-learning-at-techno-comp-computer-services-pvt-ltd-4497363527",
+   "score": 9,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "KANINI - Senior Data Scientist - Machine Learning/Generative AI",
+   "company_name": "KANINI",
+   "company_location": "Coimbatore, Tamil Nadu, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/kanini-senior-data-scientist-machine-learning-generative-ai-at-kanini-4497355821",
+   "score": 20,
+   "hits": [
+    "machine learning",
+    "generative ai",
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "NTT DATA - Senior Azure AI Engineer",
+   "company_name": "NTT DATA Business Solutions",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ntt-data-senior-azure-ai-engineer-at-ntt-data-business-solutions-4497350991",
+   "score": 27,
+   "hits": [
+    "ai engineer",
+    "azure",
+    "azure ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI Engineer",
+   "company_name": "Quantum Integrators",
+   "company_location": "Pune City, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-engineer-at-quantum-integrators-4497123430",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI Engineer",
+   "company_name": "WSP in India",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-engineer-at-wsp-in-india-4463501381",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI Engineer (immediate joiner)",
+   "company_name": "NuSummit",
+   "company_location": "Mumbai Metropolitan Region",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-engineer-immediate-joiner-at-nusummit-4497115490",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI Engineer - R01574608",
+   "company_name": "Brillio",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-engineer-r01574608-at-brillio-4495486291",
+   "score": 15,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior AI/ML & GenAI Engineer – Python, LLM & MLOps",
+   "company_name": "Innova ESI",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ai-ml-genai-engineer-%E2%80%93-python-llm-mlops-at-innova-esi-4498149463",
+   "score": 52,
+   "hits": [
+    "mlops",
+    "ai engineer",
+    "ai/ml",
+    "llm",
+    "genai",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Applied AI Engineer - Enterprise Applications Engineering",
+   "company_name": "Baker Hughes",
+   "company_location": "Mumbai Metropolitan Region",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-applied-ai-engineer-enterprise-applications-engineering-at-baker-hughes-4498151195",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Data Science Engineer – AI/ML & GenAI",
+   "company_name": "Innova ESI",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-data-science-engineer-%E2%80%93-ai-ml-genai-at-innova-esi-4498138868",
+   "score": 22,
+   "hits": [
+    "ai/ml",
+    "genai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Engineer Software - Agentic AI [T500-29886]",
+   "company_name": "Albertsons Companies India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-engineer-software-agentic-ai-t500-29886-at-albertsons-companies-india-4498141595",
+   "score": 14,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Engineer, Machine Learning Ops",
+   "company_name": "Code and Theory",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-engineer-machine-learning-ops-at-code-and-theory-4497190617",
+   "score": 13,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Enterprise Software Engineer -AI Operations",
+   "company_name": "Wolters Kluwer",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-enterprise-software-engineer-ai-operations-at-wolters-kluwer-4489086837",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796527
+  },
+  {
+   "job_title": "Senior Generative AI Engineer",
+   "company_name": "PineQ Lab Technology",
+   "company_location": "Pune/Pimpri-Chinchwad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-generative-ai-engineer-at-pineq-lab-technology-4497130708",
+   "score": 19,
+   "hits": [
+    "ai engineer",
+    "generative ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Machine Learning Engineer",
+   "company_name": "ServiceNow",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-machine-learning-engineer-at-servicenow-4498167736",
+   "score": 10,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Machine Learning Engineer",
+   "company_name": "S&P Global",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-machine-learning-engineer-at-s-p-global-4454759914",
+   "score": 13,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Machine Learning Engineer - INT ABS – API Business Services",
+   "company_name": "SAP",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-machine-learning-engineer-int-abs-%E2%80%93-api-business-services-at-sap-4472191609",
+   "score": 12,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Machine Learning Engineer II",
+   "company_name": "SurveyMonkey",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-machine-learning-engineer-ii-at-surveymonkey-4489839687",
+   "score": 13,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior ML Ops Engineer",
+   "company_name": "BNP Paribas",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-ml-ops-engineer-at-bnp-paribas-4489962751",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior MLOps Engineer || 5-8 Y || Bangalore [Hybrid] 3 Days Office || Quick Joiner ||",
+   "company_name": "Accedepro Private Limited",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-mlops-engineer-5-8-y-bangalore-hybrid-3-days-office-quick-joiner-at-accedepro-private-limited-4495483744",
+   "score": 20,
+   "hits": [
+    "mlops"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Software Engineer - AI/ML Infrastructure CoreAI",
+   "company_name": "Microsoft",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ai-ml-infrastructure-coreai-at-microsoft-4482473717",
+   "score": 15,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Software Engineer - Gen AI",
+   "company_name": "Firstsource",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-gen-ai-at-firstsource-4473747633",
+   "score": 11,
+   "hits": [
+    "gen ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Software Engineer - Senior AI Engineer",
+   "company_name": "Wells Fargo",
+   "company_location": "Greater Hyderabad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-senior-ai-engineer-at-wells-fargo-4498206322",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Senior Software Engineer, AI/ML, Google Cloud",
+   "company_name": "Google",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ai-ml-google-cloud-at-google-4497135798",
+   "score": 15,
+   "hits": [
+    "ai/ml",
+    "cloud"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Sr AI Engineer",
+   "company_name": "Ecolab",
+   "company_location": "Bengaluru East, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/sr-ai-engineer-at-ecolab-4472750664",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Sr Developer, AI",
+   "company_name": "AGCO Corporation",
+   "company_location": "Pune/Pimpri-Chinchwad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/sr-developer-ai-at-agco-corporation-4487688706",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Sr. Engineer - Machine Learning",
+   "company_name": "Magna International",
+   "company_location": "Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/sr-engineer-machine-learning-at-magna-international-4382957555",
+   "score": 1,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "TekWissen - Systems Integration Senior Specialist - AI Platform Engineering",
+   "company_name": "TekWissen India",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/tekwissen-systems-integration-senior-specialist-ai-platform-engineering-at-tekwissen-india-4497355810",
+   "score": 12,
+   "hits": [
+    "ai platform"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Agentic AI Engineer",
+   "company_name": "TECEZE",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/agentic-ai-engineer-at-teceze-4497117472",
+   "score": 16,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Agentic AI Engineer",
+   "company_name": "Anaxee Digital Runners Private Limited",
+   "company_location": "Indore, Madhya Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/agentic-ai-engineer-at-anaxee-digital-runners-private-limited-4497316198",
+   "score": 16,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Agentic AI Leader- Delivery",
+   "company_name": "Capgemini",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/agentic-ai-leader-delivery-at-capgemini-4498128002",
+   "score": 14,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI / LLM Engineer",
+   "company_name": "Infosys",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-llm-engineer-at-infosys-4489075423",
+   "score": 8,
+   "hits": [
+    "llm"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture in India",
+   "company_location": "Nagpur, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4498197159",
+   "score": 9,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI / ML Engineer (Machine Learning, 5-7 yrs)",
+   "company_name": "Archer",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-machine-learning-5-7-yrs-at-archer-4497116459",
+   "score": 15,
+   "hits": [
+    "machine learning",
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Agent Engineer",
+   "company_name": "Kissht",
+   "company_location": "Mumbai, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-agent-engineer-at-kissht-4498138658",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI and ML Engineer",
+   "company_name": "Sandisk",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-and-ml-engineer-at-sandisk-4487010184",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer",
+   "company_name": "Creospan Inc.",
+   "company_location": "Pune City, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-creospan-inc-4497192571",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer",
+   "company_name": "GoML",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-goml-4498225326",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer - Engineering",
+   "company_name": "Zimyo",
+   "company_location": "Gurugram, Haryana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-engineering-at-zimyo-4498183383",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer - Forward Deployed_106804",
+   "company_name": "MyCareernet",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-forward-deployed-106804-at-mycareernet-4495485102",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer / Developer (Cloud & Communications)",
+   "company_name": "Motorola Solutions",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-developer-cloud-communications-at-motorola-solutions-4490323061",
+   "score": 15,
+   "hits": [
+    "ai engineer",
+    "cloud"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer with AWS Infrastructure",
+   "company_name": "Vaisesika",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-with-aws-infrastructure-at-vaisesika-4497120736",
+   "score": 17,
+   "hits": [
+    "ai engineer",
+    "aws"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer – DTC Platform Engineering",
+   "company_name": "PUMA Group",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-dtc-platform-engineering-at-puma-group-4489970393",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineer — L3",
+   "company_name": "Eldridge Morgan",
+   "company_location": "Bhubaneswar, Odisha, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%94-l3-at-eldridge-morgan-4496953145",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Engineering Leader – GenAI, Agentic AI & AI Platforms | Python + AWS",
+   "company_name": "Spectral Consultants",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-engineering-leader-%E2%80%93-genai-agentic-ai-ai-platforms-python-%2B-aws-at-spectral-consultants-4495465646",
+   "score": 47,
+   "hits": [
+    "ai engineer",
+    "genai",
+    "agentic",
+    "ai platform",
+    "aws",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI Full Stack Developer( Agentic AI, RAG, MCP, Azure AI, Python, C#/.NET,) - Immediate Joiner- 3 - 6 years Exp Minimum",
+   "company_name": "Allyis",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-full-stack-developer-agentic-ai-rag-mcp-azure-ai-python-c%23-net-immediate-joiner-3-6-years-exp-minimum-at-allyis-4495455717",
+   "score": 32,
+   "hits": [
+    "rag",
+    "agentic",
+    "azure",
+    "python",
+    "azure ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI-focused engineering roles",
+   "company_name": "Eton Technologies",
+   "company_location": "Pune District, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-focused-engineering-roles-at-eton-technologies-4497120544",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI/ML Computational Science Assoc Mgr",
+   "company_name": "Accenture in India",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-computational-science-assoc-mgr-at-accenture-in-india-4490037567",
+   "score": 9,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI/ML Dev - Chatbots-65083",
+   "company_name": "Hitachi Digital Services",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-dev-chatbots-65083-at-hitachi-digital-services-4417127656",
+   "score": 9,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "SKaaS- Skills as a Service",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-skaas-skills-as-a-service-4487237872",
+   "score": 17,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI/ML Engineer, Internal Platforms (Remote)",
+   "company_name": "Crewlia",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-internal-platforms-remote-at-crewlia-4498102933",
+   "score": 15,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "AI/ML Research Scientist, Edge AI",
+   "company_name": "HP",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ai-ml-research-scientist-edge-ai-at-hp-4498143587",
+   "score": 12,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Applied AI Engineer",
+   "company_name": "Umanist NA",
+   "company_location": "Pune City, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-umanist-na-4497118609",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Applied AI Engineer",
+   "company_name": "Nextpower",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-nextpower-4481100766",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Applied AI Engineer",
+   "company_name": "Soch Street",
+   "company_location": "Bangalore Urban, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-soch-street-4497119372",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Applied AI Engineer",
+   "company_name": "RecruitBots AI",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-recruitbots-ai-4497134347",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Applied AI Engineer",
+   "company_name": "OpenAI",
+   "company_location": "Mumbai Metropolitan Region",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-openai-4497118358",
+   "score": 9,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Artificial Intelligence Engineer",
+   "company_name": "LearningBIX",
+   "company_location": "Jaipur, Rajasthan, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-learningbix-4495077474",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Artificial Intelligence Engineer",
+   "company_name": "Arise TechGlobal",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-arise-techglobal-4497123811",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Artificial Intelligence Engineer",
+   "company_name": "Valiance Solutions",
+   "company_location": "Mumbai, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-valiance-solutions-4483328404",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Artificial Intelligence Engineer",
+   "company_name": "MRI Software",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-mri-software-4497121858",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Azure AI Engineer",
+   "company_name": "CodeVyasa",
+   "company_location": "Vadodara, Gujarat, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/azure-ai-engineer-at-codevyasa-4495474035",
+   "score": 21,
+   "hits": [
+    "ai engineer",
+    "azure",
+    "azure ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "DAAI - AI/ML Engineer",
+   "company_name": "Infosys",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/daai-ai-ml-engineer-at-infosys-4489069715",
+   "score": 17,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Data Scientist- Python, AI/ML and RestAPI",
+   "company_name": "Tech Mahindra",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/data-scientist-python-ai-ml-and-restapi-at-tech-mahindra-4495469207",
+   "score": 20,
+   "hits": [
+    "ai/ml",
+    "python",
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Databricks Agentic AI Engineer",
+   "company_name": "Persistent Systems",
+   "company_location": "Pune City, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/databricks-agentic-ai-engineer-at-persistent-systems-4495465931",
+   "score": 16,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Engineer AI/ML",
+   "company_name": "Empower India",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/engineer-ai-ml-at-empower-india-4484644973",
+   "score": 12,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Founding AI Engineer — Luckd",
+   "company_name": "Luckd",
+   "company_location": "Bengaluru South, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/founding-ai-engineer-%E2%80%94-luckd-at-luckd-4497120941",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Founding Machine Learning Engineer",
+   "company_name": "Truxt.ai",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/founding-machine-learning-engineer-at-truxt-ai-4497198500",
+   "score": 7,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "GCP Gen AI Developer",
+   "company_name": "Capgemini",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/gcp-gen-ai-developer-at-capgemini-4498102915",
+   "score": 15,
+   "hits": [
+    "gen ai",
+    "gcp"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Generative AI Engineer",
+   "company_name": "techolution",
+   "company_location": "India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-techolution-4496991989",
+   "score": 16,
+   "hits": [
+    "ai engineer",
+    "generative ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Junior AI Platform Engineer",
+   "company_name": "Crowe Capabilities Center – India",
+   "company_location": "Greater Hyderabad Area",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/junior-ai-platform-engineer-at-crowe-capabilities-center-%E2%80%93-india-4490300205",
+   "score": 6,
+   "hits": [
+    "ai platform"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "KANINI - Agentic AI Developer",
+   "company_name": "KANINI",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/kanini-agentic-ai-developer-at-kanini-4497370219",
+   "score": 8,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "KANINI - Data Scientist - Agentic AI",
+   "company_name": "KANINI",
+   "company_location": "Chennai, Tamil Nadu, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/kanini-data-scientist-agentic-ai-at-kanini-4497364450",
+   "score": 11,
+   "hits": [
+    "agentic",
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "LLM / AI / ML Engineer",
+   "company_name": "Confidential",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/llm-ai-ml-engineer-at-confidential-4492287818",
+   "score": 19,
+   "hits": [
+    "ml engineer",
+    "llm"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "LLM Model Developer",
+   "company_name": "Accenture in India",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/llm-model-developer-at-accenture-in-india-4498181732",
+   "score": 8,
+   "hits": [
+    "llm"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "LTM - GenAI Developer - Python/LLM",
+   "company_name": "LTIMindtree",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ltm-genai-developer-python-llm-at-ltimindtree-4497374036",
+   "score": 23,
+   "hits": [
+    "llm",
+    "genai",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "KeyValue",
+   "company_location": "Kochi, Kerala, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-keyvalue-4493499581",
+   "score": 7,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "IDfy",
+   "company_location": "Mumbai Metropolitan Region",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-idfy-4498143246",
+   "score": 7,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "Mu Sigma Inc.",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-mu-sigma-inc-4495476749",
+   "score": 10,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "Meril",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-meril-4497104838",
+   "score": 10,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "ThoughtSol Infotech Ltd.",
+   "company_location": "Noida, Uttar Pradesh, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-thoughtsol-infotech-ltd-4495488100",
+   "score": 7,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "Cisco",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-cisco-4490318721",
+   "score": 7,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Machine Learning Engineer - Agentic AI",
+   "company_name": "Technogen India Pvt. Ltd.",
+   "company_location": "Hyderabad, Telangana, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-agentic-ai-at-technogen-india-pvt-ltd-4497373087",
+   "score": 14,
+   "hits": [
+    "machine learning",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "ML Engineer - II",
+   "company_name": "DexCare",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-04",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-dexcare-4477359164",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "ML Engineer I",
+   "company_name": "UST",
+   "company_location": "Trivandrum, Kerala, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ml-engineer-i-at-ust-4488202860",
+   "score": 9,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "ML Engineer II",
+   "company_name": "UST",
+   "company_location": "Kolkata, West Bengal, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-ust-4488212377",
+   "score": 9,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "ML Systems Engineer",
+   "company_name": "Umanist NA",
+   "company_location": "Pune Division, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/ml-systems-engineer-at-umanist-na-4497132058",
+   "score": 1,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "MLOps Engineer",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru East, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-infosys-4489075422",
+   "score": 14,
+   "hits": [
+    "mlops"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "MTS-2 Machine Learning Engineer",
+   "company_name": "eBay",
+   "company_location": "Bengaluru, Karnataka, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/mts-2-machine-learning-engineer-at-ebay-4462294308",
+   "score": 10,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "Python AI",
+   "company_name": "Wissen Technology",
+   "company_location": "Mumbai, Maharashtra, India",
+   "job_listed": "2026-12-03",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://in.linkedin.com/jobs/view/python-ai-at-wissen-technology-4498162746",
+   "score": 6,
+   "hits": [
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796355796615
+  },
+  {
+   "job_title": "https://lnkd.in/dNujt2mn",
+   "company_name": "What if this was the view from your office? 🇮🇪✨",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "2+ years of experience in consultative s",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdNujt2mn&urlhash=gYDo&mt=oGUaxN9lWhQzeKyGgclutDHqB2RonA9vi_fKIz4EXXd9v29V5GB_zX0cSRU-Gt884USCxD8WLghSm4N9qZpIX4DqMyiisj7JOBWmKEEdh1Ok9L3dDIyy2QaSvTUm7AvUJ-bqz6yHPVFDxZoV9uIgr7PlC1AF_tYuPaTODppXm3mo0vJhHkm9YRq6LayhyHYpFWUI6UmENMfP13OJ_HfE3YhmxC-Dp3ydHG8wBHDm&isSdui=true",
+   "score": 0,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796388834586
+  },
+  {
+   "job_title": "Ai Ml Engineer / AIML - Solution Architect",
+   "company_name": "Kwikzone Consultants",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "10-20 Yrs",
+   "salary": "20-35 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-aiml-solution-architect-dreamz-hire-hyderabad-chennai-bengaluru-10-to-20-years-291026035740",
+   "score": 17,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "Snowflake AI/ML Engineer (Cortex)",
+   "company_name": "KPI Partners",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "1 day ago",
+   "experience": "3-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-snowflake-ai-ml-engineer-cortex-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-3-to-7-years-031226020025",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-061126921900",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-061126921929",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-061126921928",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-061126921925",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-021126923593",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-021126923234",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "15-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-15-to-20-years-021126920565",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "AI/ML Engineer - Generative AI GenAI",
+   "company_name": "Jnanasethu",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-generative-ai-genai-jnanasethu-bengaluru-6-to-11-years-241026004660",
+   "score": 34,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "genai",
+    "generative ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "Senior AI/ML Engineer",
+   "company_name": "Ciklum",
+   "company_location": "Bengaluru, Pune, Chennai",
+   "job_listed": "Today",
+   "experience": "5-14 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-ciklum-pune-chennai-bengaluru-5-to-14-years-041226000025",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Cognizant",
+   "company_location": "Bengaluru, Pune, Chennai",
+   "job_listed": "1 day ago",
+   "experience": "4-9 Yrs",
+   "salary": "10-20 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-cognizant-pune-chennai-bengaluru-4-to-9-years-031226044413",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389420113
+  },
+  {
+   "job_title": "Lead AI/Ml Engineer",
+   "company_name": "Straive3.22746 reviews",
+   "company_location": "Hybrid - Mumbai, Mumbai Suburban, Thane",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-ai-ml-engineer-learningmate-solutions-mumbai-mumbai-suburban-thane-6-to-11-years-131126020825",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Sr. Gen AI / Agentic AI Architect",
+   "company_name": "Cognizant3.669668 reviews",
+   "company_location": "Hybrid - Indore, Hyderabad, Chennai",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sr-gen-ai-agentic-ai-architect-cognizant-indore-hyderabad-chennai-13-to-18-years-041126029128",
+   "score": 30,
+   "hits": [
+    "gen ai",
+    "agentic",
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Gen AI Architect",
+   "company_name": "Zensar3.53430 reviews",
+   "company_location": "Hybrid - Pune",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-gen-ai-architect-zensar-pune-10-to-20-years-181126000060",
+   "score": 23,
+   "hits": [
+    "gen ai",
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "SR AI/ML Engineer",
+   "company_name": "Mazosolutions4.26 reviews",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "3 weeks ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sr-ai-ml-engineer-mazosolutions-bengaluru-6-to-11-years-011026022873",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Artificial Intelligence (AI ) - Lead / Architect",
+   "company_name": "Valuelabs3.42491 reviews",
+   "company_location": "Hybrid - Hyderabad",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-artificial-intelligence-ai-lead-architect-valuelabs-hyderabad-10-to-19-years-161026026524",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Technical Architect(Agentic ai)",
+   "company_name": "Ontime Global",
+   "company_location": "Bengaluru, Hyderabad",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-technical-architect-agentic-ai-ontime-global-hyderabad-bengaluru-12-to-18-years-051126010803",
+   "score": 16,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Agentic Ai Engineer",
+   "company_name": "TechnoGen",
+   "company_location": "Hybrid - Bengaluru, Hyderabad",
+   "job_listed": "3 weeks ago",
+   "experience": "12-14 Yrs",
+   "salary": "45-50 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-engineer-technogen-hyderabad-bengaluru-12-to-14-years-101126009556",
+   "score": 19,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Artificial Intelligence Architect",
+   "company_name": "Indegene",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-artificial-intelligence-architect-indegene-bengaluru-12-to-20-years-091126007694",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Gen Ai Architect or AIML Enginner",
+   "company_name": "Absika Solutions",
+   "company_location": "Bengaluru, Pune",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-gen-ai-architect-or-aiml-enginner-absika-solutions-pune-bengaluru-10-to-20-years-161126009831",
+   "score": 26,
+   "hits": [
+    "gen ai",
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "Agentic AI Engineer",
+   "company_name": "TechnoGen",
+   "company_location": "Bengaluru, Hyderabad",
+   "job_listed": "3 weeks ago",
+   "experience": "10-16 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-engineer-technogen-hyderabad-bengaluru-10-to-16-years-101126008420",
+   "score": 19,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389427316
+  },
+  {
+   "job_title": "View similar jobs with this employer",
+   "company_name": "AI/ML Engineer",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.indeed.com/addlLoc/redirect?tk=1k90iftqggo78800&jk=53883257d9af1e65&dest=%2Fjobs%3Fq%3DAI%2BML%2BEngineer%26nl%3D%26l%3DBangalore%26radius%3D25%26grpKey%3DoAEB8gcFdG5mZWy4D4k3qhAbCglub3JtdGl0bGUaDmFpL21sIGVuZ2luZWVy",
+   "score": 16,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389474105
+  },
+  {
+   "job_title": "View similar jobs with this employer",
+   "company_name": "Senior AI/ML Engineer",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.indeed.com/addlLoc/redirect?tk=1k90iftqggo78800&jk=469f0737a5c29774&dest=%2Fjobs%3Fq%3DAI%2BML%2BEngineer%26nl%3D%26l%3DBangalore%26radius%3D25%26grpKey%3DoAEB8gcFdG5mZWy4D8rS8A6qECIKCW5vcm10aXRsZRoVc2VuaW9yIGFpL21sIGVuZ2luZWVy",
+   "score": 19,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389474105
+  },
+  {
+   "job_title": "AI/ML Engineer - (Agentic AI, Gen AI, RAG, Python, AWS)",
+   "company_name": "Knowledge Foundry",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-agentic-ai-gen-ai-rag-python-aws-knowledge-foundry-bengaluru-5-to-10-years-271126033186",
+   "score": 51,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "gen ai",
+    "rag",
+    "agentic",
+    "aws",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "10-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-10-to-12-years-031226922307",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "12-14 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-14-years-031226922270",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai ML Engineer",
+   "company_name": "NTT DATA, Inc.",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 day ago",
+   "experience": "5-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-ntt-data-inc-hyderabad-chennai-bengaluru-5-to-12-years-031226048219",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126910255",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "12-17 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-261126939332",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Python AI/ML Engineer",
+   "company_name": "CGI",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "4-6 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-python-ai-ml-engineer-cgi-information-systems-and-management-consultants-bengaluru-4-to-6-years-261126912608",
+   "score": 25,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Soc Software",
+   "company_location": "Bengaluru, Hyderabad",
+   "job_listed": "1 week ago",
+   "experience": "4-6 Yrs",
+   "salary": "8-10 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-soc-software-hyderabad-bengaluru-4-to-6-years-251126035053",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Job Opportunity | AI/ML Engineer Databricks | 5+ Years",
+   "company_name": "Contactx Resource Management",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "Job Opportunity | AI/ML Engineer Databri",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-opportunity-ai-ml-engineer-databricks-5-years-contactx-resource-management-bengaluru-5-to-8-years-031226013615",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Senior AI/ML Engineer-Banglore,Pune,Hyd,chennai",
+   "company_name": "Intellics Global Services",
+   "company_location": "Bengaluru, Pune, Chennai",
+   "job_listed": "4 days ago",
+   "experience": "7-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-banglore-pune-hyd-chennai-intellics-global-services-pune-chennai-bengaluru-7-to-11-years-051126018764",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI/ML Engineer - Agentic AI",
+   "company_name": "Highbrow Technology Inc",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "3 days ago",
+   "experience": "8-10 Yrs",
+   "salary": "15-25 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-agentic-ai-highbrow-technology-inc-hyderabad-chennai-bengaluru-8-to-10-years-011226024869",
+   "score": 27,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "GCP AI/ML Engineer - Vertex AI",
+   "company_name": "Save",
+   "company_location": "Deloitte Shared Services India",
+   "job_listed": "1 week ago",
+   "experience": "9-14 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-gcp-ai-ml-engineer-vertex-ai-deloitte-shared-services-india-bengaluru-9-to-14-years-241126019152",
+   "score": 21,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "gcp"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "AI/ML Engineer-Generative AI & Azure LLM",
+   "company_name": "TOP MNC COMPANY",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "4 days ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-generative-ai-azure-llm-lecan-solutions-hyderabad-chennai-bengaluru-7-to-12-years-171126027132",
+   "score": 39,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "llm",
+    "generative ai",
+    "azure"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Firstcall Hresource",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "2 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "10-20 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-firstcall-hresource-hyderabad-pune-bengaluru-5-to-10-years-011226031013",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "CGI",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-cgi-hyderabad-chennai-bengaluru-6-to-11-years-241126022556",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-hyderabad-bengaluru-delhi-ncr-5-to-9-years-201126027480",
+   "score": 8,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-chennai-bengaluru-mumbai-all-areas-5-to-9-years-201126027468",
+   "score": 8,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "Hybrid - Bengaluru, Chandigarh, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-chandigarh-chennai-bengaluru-5-to-9-years-201126022801",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "Hybrid - Bengaluru, Chandigarh, Pune",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-chandigarh-pune-bengaluru-5-to-9-years-191126032485",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389487132
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-hyderabad-chennai-bengaluru-5-to-9-years-191126030424",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-301126915191",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Emids Technologies",
+   "company_location": "Hybrid - Bengaluru, Noida",
+   "job_listed": "1 day ago",
+   "experience": "5-9 Yrs",
+   "salary": "10-19 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-emids-technologies-noida-bengaluru-5-to-9-years-031226016674",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Pi Square Technologies",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "2 weeks ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-pi-square-technologies-hyderabad-pune-bengaluru-4-to-9-years-271026014279",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Xoriant",
+   "company_location": "",
+   "job_listed": "1 week ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-xoriant-pune-bengaluru-mumbai-all-areas-7-to-12-years-261126043251",
+   "score": 8,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Cross Domain Solutions (CDS)",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "3-4 Yrs",
+   "salary": "4.5-6 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-cross-domain-solutions-cds-bengaluru-3-to-4-years-261126043174",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "2-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-251126920566",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "CGI",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "7-12 Yrs",
+   "salary": "15-25 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-cgi-bengaluru-7-to-12-years-251126027608",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Xorstack",
+   "company_location": "Bengaluru(Nagasandra)",
+   "job_listed": "1 week ago",
+   "experience": "3-5 Yrs",
+   "salary": "15-18 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-xorstack-bengaluru-3-to-5-years-241126014375",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI/ML Engineer / Data Scientist",
+   "company_name": "Comviva",
+   "company_location": "Bengaluru",
+   "job_listed": "2 weeks ago",
+   "experience": "12-18 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-data-scientist-comviva-bengaluru-12-to-18-years-201126013503",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "Few hours ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-041226923241",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Lead AI/ML Engineer - Databricks , Java",
+   "company_name": "Optum",
+   "company_location": "Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "10-15 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-ai-ml-engineer-databricks-java-optum-global-solutions-india-private-limited-bengaluru-10-to-15-years-031226925658",
+   "score": 21,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Optum",
+   "company_location": "Bengaluru",
+   "job_listed": "2 days ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-optum-global-solutions-india-private-limited-bengaluru-4-to-9-years-021226951089",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Black and white Business Solutions",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "5-10 Yrs",
+   "salary": "25-40 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-black-and-white-business-solutions-hyderabad-chennai-bengaluru-5-to-10-years-201126012978",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "9-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-limited-bengaluru-9-to-12-years-301126917578",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "3-8 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-301126914196",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126914044",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai ML Engineer",
+   "company_name": "Emids Technologies",
+   "company_location": "Bengaluru, Noida",
+   "job_listed": "4 days ago",
+   "experience": "3-8 Yrs",
+   "salary": "0-18 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-emids-technologies-noida-bengaluru-3-to-8-years-301126004240",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Prodapt Solutions",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "7-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-prodapt-solutions-hyderabad-chennai-bengaluru-7-to-10-years-271126042762",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer &Reliability Engineer - Logistics Domain Preferred",
+   "company_name": "Tech Mahindra",
+   "company_location": "",
+   "job_listed": "1 week ago",
+   "experience": "4-6 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-reliability-engineer-logistics-domain-preferred-tech-mahindra-bhubaneswar-hyderabad-bengaluru-4-to-6-years-271126000196",
+   "score": 8,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389492078
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Timecode Technologies",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "1 week ago",
+   "experience": "6-8 Yrs",
+   "salary": "7-16 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-timecode-technologies-hyderabad-pune-bengaluru-6-to-8-years-241126012643",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Black and white Business Solution",
+   "company_location": "Hybrid - Bengaluru, Noida, Pune",
+   "job_listed": "1 week ago",
+   "experience": "5-10 Yrs",
+   "salary": "35-40 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-black-and-white-business-solutions-noida-pune-bengaluru-5-to-10-years-211126011556",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Accenture",
+   "company_location": "Hybrid - Bengaluru, Kolkata, Pune",
+   "job_listed": "2 weeks ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-sigma-allied-services-kolkata-pune-bengaluru-7-to-12-years-201126027792",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "3-8 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-301126916046",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126915939",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126915473",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-301126915224",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-301126914995",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126914610",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "4 days ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-301126913998",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Wipro",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-wipro-hyderabad-chennai-bengaluru-5-to-10-years-271126015278",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Hiring for one of the Big4",
+   "company_location": "Hybrid - Bengaluru, Mumbai (All Areas)",
+   "job_listed": "1 week ago",
+   "experience": "5-10 Yrs",
+   "salary": "15-20 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-acme-services-bengaluru-mumbai-all-areas-5-to-10-years-261126038758",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI/ML Engineer(Agent+ RAG+ ML)_Immediate",
+   "company_name": "kezan",
+   "company_location": "Bengaluru, Gurugram, Delhi / NCR",
+   "job_listed": "1 week ago",
+   "experience": "4-8 Yrs",
+   "salary": "15-25 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-agent-rag-ml-immediate-kezan-consulting-gurugram-bengaluru-delhi-ncr-4-to-8-years-271126015693",
+   "score": 27,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "rag"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-261126939518",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-251126921291",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-251126919244",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-limited-bengaluru-5-to-9-years-201126921732",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Senior AI/ML Engineer",
+   "company_name": "Transperfect Connect",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "5-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-transperfect-connect-bengaluru-5-to-7-years-211126504202",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Ai ML Engineer",
+   "company_name": "CloudAWSLanguagesLargeMlGenerationAPIPython",
+   "company_location": "Automation Anywhere",
+   "job_listed": "1 week ago",
+   "experience": "2-6 Yrs",
+   "salary": "20-30 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-automation-anywhere-bengaluru-2-to-6-years-231126025955",
+   "score": 24,
+   "hits": [
+    "ml engineer",
+    "aws",
+    "python",
+    "cloud",
+    "automation"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Optum",
+   "company_location": "Hybrid - Bengaluru, Hyderabad",
+   "job_listed": "4 days ago",
+   "experience": "5-8 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-optum-hyderabad-bengaluru-5-to-8-years-301126004825",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389494284
+  },
+  {
+   "job_title": "Lead AI ML Engineer",
+   "company_name": "Dataflow",
+   "company_location": "Bengaluru(Bellandur)",
+   "job_listed": "3 days ago",
+   "experience": "8-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-ai-ml-engineer-dataflow-bengaluru-8-to-12-years-181126033783",
+   "score": 15,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Senior AI ML Engineer",
+   "company_name": "Dataflow",
+   "company_location": "Bengaluru(Bellandur)",
+   "job_listed": "3 days ago",
+   "experience": "3-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-dataflow-bengaluru-3-to-7-years-181126033401",
+   "score": 15,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Wipro",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "6-8 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-wipro-hyderabad-chennai-bengaluru-6-to-8-years-241126012058",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI ML Engineer",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-limited-bengaluru-2-to-5-years-231026923017",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI ML Engineer",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "7-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-limited-bengaluru-7-to-9-years-051026932620",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Senior AI/ML Engineer",
+   "company_name": "Optum",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "3-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-optum-global-solutions-india-private-limited-bengaluru-3-to-7-years-261126939665",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI/ML Engineer - LLM & RAG",
+   "company_name": "Capgemini",
+   "company_location": "Bengaluru",
+   "job_listed": "2 days ago",
+   "experience": "2-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-llm-rag-capgemini-technology-services-india-limited-bengaluru-2-to-7-years-021226950912",
+   "score": 34,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "llm",
+    "rag"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Senior AI ML Engineer",
+   "company_name": "Optum",
+   "company_location": "",
+   "job_listed": "2 weeks ago",
+   "experience": "9-14 Yrs",
+   "salary": "30-45 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-optum-noida-bangalore-rural-bengaluru-9-to-14-years-191126033623",
+   "score": 11,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI ML Engineer",
+   "company_name": "Tata Elxsi",
+   "company_location": "Bengaluru, Pune",
+   "job_listed": "4 days ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-tata-elxsi-ltd-pune-bengaluru-6-to-11-years-031126913782",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Assertive Business Solutions",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "3-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-assertive-business-solutions-bengaluru-3-to-5-years-231126024724",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Senior AI/ML Engineer",
+   "company_name": "Sandvik Coromant",
+   "company_location": "Bengaluru",
+   "job_listed": "1 week ago",
+   "experience": "8-13 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-sandvik-coromant-bengaluru-8-to-13-years-261126020737",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Proxelera",
+   "company_location": "",
+   "job_listed": "2 weeks ago",
+   "experience": "2-3 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-proxelera-hubballi-mangaluru-mysuru-bengaluru-belagavi-2-to-3-years-191126505873",
+   "score": 16,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Accenture",
+   "company_location": "Hybrid - Bengaluru, Pune",
+   "job_listed": "1 week ago",
+   "experience": "5-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-ojas-systems-pune-bengaluru-5-to-10-years-251126030955",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-021126921382",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389501240
+  },
+  {
+   "job_title": "Senior AI/ML Engineer",
+   "company_name": "Brillio",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "3-8 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-brillio-2-bengaluru-3-to-8-years-140926501712",
+   "score": 23,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI/ML GenAI Engineer (US Healthcare)",
+   "company_name": "Tanisha Systems",
+   "company_location": "Bengaluru, Pune, Delhi / NCR",
+   "job_listed": "1 week ago",
+   "experience": "6-10 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-genai-engineer-us-healthcare-tanisha-systems-pune-bengaluru-delhi-ncr-6-to-10-years-301026029869",
+   "score": 27,
+   "hits": [
+    "ai engineer",
+    "ai/ml",
+    "genai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "ML / AI Engineer",
+   "company_name": "Synechron",
+   "company_location": "Hybrid - Bengaluru, Gurugram",
+   "job_listed": "2 weeks ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ml-ai-engineer-synechron-gurugram-bengaluru-4-to-9-years-201126012117",
+   "score": 12,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "JB Arrowstar Solutions",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "1-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-jb-arrowstar-solutions-private-limited-bengaluru-1-to-5-years-170926500930",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Diverse Lynx",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "6-7 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-diverse-lynx-bengaluru-6-to-7-years-290925501448",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI/ML Engineer",
+   "company_name": "Torry Harris Business Solutions",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "2-3 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-torry-harris-bengaluru-2-to-3-years-271026501336",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Teambees Corp",
+   "company_location": "Bengaluru",
+   "job_listed": "2 weeks ago",
+   "experience": "3-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-teambees-corp-bengaluru-3-to-12-years-171126022835",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Infosys",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "5-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-hyderabad-chennai-bengaluru-5-to-9-years-190826011955",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "Ai ML Engineer",
+   "company_name": "Epam Systems",
+   "company_location": "Bengaluru",
+   "job_listed": "2 weeks ago",
+   "experience": "5-15 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-epam-systems-bengaluru-5-to-15-years-181126012987",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "2 weeks ago",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-161126914559",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-021126922985",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-021126922391",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "AI / ML Engineer",
+   "company_name": "Accenture",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "2-5 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-021126921660",
+   "score": 12,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389507114
+  },
+  {
+   "job_title": "Graph Databases",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "12-22 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-graph-databases-lecan-solutions-hyderabad-chennai-bengaluru-12-to-22-years-191126013407",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Data Engineer",
+   "company_name": "Leading Client",
+   "company_location": "Bengaluru, Chennai",
+   "job_listed": "1 day ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-data-engineer-lecan-solutions-pvt-ltd-chennai-bengaluru-6-to-11-years-031226938487",
+   "score": 10,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Tier-2 ISP Engineer-IP Networking",
+   "company_name": "TOP MNC COMPANY",
+   "company_location": "Bengaluru, Chennai",
+   "job_listed": "1 day ago",
+   "experience": "20-28 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-tier-2-isp-engineer-ip-networking-lecan-solutions-chennai-bengaluru-20-to-28-years-031226027199",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Crm Technical Lead",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "17-27 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-crm-technical-lead-lecan-solutions-hyderabad-bengaluru-mumbai-all-areas-17-to-27-years-051126013194",
+   "score": 3,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Sap Bods Developer",
+   "company_name": "Lecan Solutions",
+   "company_location": "Hybrid - Bengaluru, Kolkata, Gurugram",
+   "job_listed": "",
+   "experience": "11-21 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sap-bods-developer-lecan-solutions-kolkata-gurugram-bengaluru-11-to-21-years-041126024439",
+   "score": 3,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Python Programmer",
+   "company_name": "Lecan Solutions",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "",
+   "experience": "13-23 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-python-programmer-lecan-solutions-hyderabad-chennai-bengaluru-13-to-23-years-041126022989",
+   "score": 9,
+   "hits": [
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Principal AI Architect - Generative AI & AWS / Python",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 day ago",
+   "experience": "9-14 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-ai-architect-generative-ai-aws-python-lecan-solutions-hyderabad-chennai-bengaluru-9-to-14-years-010926014330",
+   "score": 40,
+   "hits": [
+    "generative ai",
+    "ai architect",
+    "aws",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Data Engineer",
+   "company_name": "Tech Mahindra",
+   "company_location": "Hybrid - Bengaluru, Chennai",
+   "job_listed": "3 days ago",
+   "experience": "9-14 Yrs",
+   "salary": "17-32 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-data-engineer-lecan-solutions-chennai-bengaluru-9-to-14-years-011226019052",
+   "score": 7,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Microsoft Dynamics 365 ERP Technical",
+   "company_name": "Custom Software Engineer",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "4 days ago",
+   "experience": "17-27 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-microsoft-dynamics-365-erp-technical-lecan-solutions-hyderabad-chennai-bengaluru-17-to-27-years-080926034052",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "AI/ML Engineer-Data Science",
+   "company_name": "TOP MNC COMPANY",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Pune",
+   "job_listed": "4 days ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-data-science-lecan-solutions-hyderabad-pune-bengaluru-6-to-11-years-281026021005",
+   "score": 20,
+   "hits": [
+    "ml engineer",
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Data Engineer",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "Hybrid - Bengaluru, Hyderabad",
+   "job_listed": "2 weeks ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-data-engineer-lecan-solutions-hyderabad-bengaluru-4-to-9-years-191126014497",
+   "score": 7,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Microsoft Dynamics 365 Technical Architecture",
+   "company_name": "Lecan Solutions",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "1 week ago",
+   "experience": "12-22 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-microsoft-dynamics-365-technical-architecture-lecan-solutions-hyderabad-chennai-bengaluru-12-to-22-years-041126023922",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Ai Ml Engineer",
+   "company_name": "Top MNC company",
+   "company_location": "",
+   "job_listed": "2 weeks ago",
+   "experience": "10-18 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-engineer-lecan-solutions-hyderabad-bengaluru-delhi-ncr-10-to-18-years-181126016344",
+   "score": 8,
+   "hits": [
+    "ml engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "SAP BTP Application Development",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Pune",
+   "job_listed": "2 weeks ago",
+   "experience": "13-23 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sap-btp-application-development-lecan-solutions-hyderabad-pune-bengaluru-13-to-23-years-161126004514",
+   "score": 3,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Machine Learning Engineer",
+   "company_name": "Job Opening for Top MNCs",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Pune",
+   "job_listed": "Few hours ago",
+   "experience": "6-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-machine-learning-engineer-lecan-solutions-hyderabad-pune-bengaluru-6-to-11-years-201126011004",
+   "score": 10,
+   "hits": [
+    "machine learning"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Manufacturing Automation Strategy",
+   "company_name": "Lecan Solutions",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "Just now",
+   "experience": "8-11 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-manufacturing-automation-strategy-lecan-solutions-bengaluru-8-to-11-years-041226029243",
+   "score": 7,
+   "hits": [
+    "automation"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Aem Developer",
+   "company_name": "Top MNC company",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 weeks ago",
+   "experience": "7-12 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-aem-developer-lecan-solutions-hyderabad-chennai-bengaluru-7-to-12-years-181126016608",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Software Developer",
+   "company_name": "Lecan Solutions",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "8-13 Yrs",
+   "salary": "15-27.5 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-software-developer-lecan-solutions-hyderabad-bengaluru-delhi-ncr-8-to-13-years-041126024362",
+   "score": 0,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389580176
+  },
+  {
+   "job_title": "Ontology Specialist Data and AI",
+   "company_name": "CGI",
+   "company_location": "Hybrid - Bengaluru",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ontology-specialist-data-and-ai-cgi-bengaluru-12-to-20-years-021126014545",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389586930
+  },
+  {
+   "job_title": "Data Management Practitioner",
+   "company_name": "Accenture",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-data-management-practitioner-accenture-solutions-pvt-ltd-bhubaneswar-7-to-12-years-191026915504",
+   "score": 0,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389586930
+  },
+  {
+   "job_title": "Databricks Developer",
+   "company_name": "Tata Consultancy Services",
+   "company_location": "Bengaluru, Hyderabad",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-databricks-developer-tata-consultancy-services-hyderabad-bengaluru-6-to-11-years-111126034424",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796389586930
+  },
+  {
+   "job_title": "Hiring Data Scientist",
+   "company_name": "Tech Mahindra",
+   "company_location": "Hybrid - Noida, Hyderabad, Pune",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-hiring-data-scientist-tech-mahindra-noida-hyderabad-pune-7-to-12-years-241126026226",
+   "score": 4,
+   "hits": [
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796389586930
+  },
+  {
+   "job_title": "Agentic AI Lead",
+   "company_name": "Ontimeglobal",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "10-20 Yrs40-70 Lacs PAHybrid - Bengaluru",
+   "salary": "10-20 Yrs40-70 Lacs PAHybrid - Bengaluru",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-lead-ontime-global-hyderabad-bengaluru-10-to-20-years-021226045811",
+   "score": 10,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Senior Agentic AI Developer",
+   "company_name": "Capgemini",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "10-17 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-agentic-ai-developer-capgemini-technology-services-india-limited-bengaluru-10-to-17-years-271126932533",
+   "score": 10,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "NLP + Gen AI Solutioning Leader",
+   "company_name": "Tiger Analytics",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "10-20 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-nlp-gen-ai-solutioning-leader-tiger-analytics-hyderabad-chennai-bengaluru-10-to-20-years-011226028575",
+   "score": 16,
+   "hits": [
+    "gen ai",
+    "nlp",
+    "analytics"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Principal Software Engineer",
+   "company_name": "Infosys",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "14-22 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-software-engineer-infosys-bengaluru-14-to-22-years-031226011993",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Senior Manager AI & Data Science",
+   "company_name": "Factspan Analytics",
+   "company_location": "10-18 YrsNot disclosedHybrid - Bengaluru",
+   "job_listed": "",
+   "experience": "10-18 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-manager-ai-data-science-factspan-analytics-bengaluru-10-to-18-years-021226013206",
+   "score": 12,
+   "hits": [
+    "analytics"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "AI Security Architect",
+   "company_name": "Vismay Talent",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-22 Yrs3-3.5 Lacs PABengaluru",
+   "salary": "12-22 Yrs3-3.5 Lacs PABengaluru",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-security-architect-vismay-talent-bengaluru-12-to-22-years-021226014218",
+   "score": 5,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Senior Staff AI Engineer -Reinforcement learning",
+   "company_name": "—",
+   "company_location": "Saiharmony Solutions India",
+   "job_listed": "",
+   "experience": "13-25 YrsNot disclosedBengaluru, Bangalo",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-staff-ai-engineer-reinforcement-learning-saiharmony-solutions-india-bangalore-rural-bengaluru-13-to-25-years-031226014290",
+   "score": 16,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Senior Solution Architect",
+   "company_name": "Laerdal Medical",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "14-18 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-solution-architect-laerdal-medical-bengaluru-14-to-18-years-021226019522",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Subcontractor - AI Architect",
+   "company_name": "Birlasoft",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "15-19 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-subcontractor-ai-architect-birlasoft-india-limited-bengaluru-15-to-19-years-271126503483",
+   "score": 15,
+   "hits": [
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "AI Data Scientist",
+   "company_name": "The Glove",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "18-24 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-data-scientist-the-glove-bengaluru-18-to-24-years-011226022803",
+   "score": 3,
+   "hits": [
+    "data scientist"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Lead AI Architect / AI Architect",
+   "company_name": "Latent Bridge",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "15-20 Yrs40-60 Lacs PAHybrid - Bengaluru",
+   "salary": "15-20 Yrs40-60 Lacs PAHybrid - Bengaluru",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-ai-architect-ai-architect-latent-bridge-pune-bengaluru-15-to-20-years-021226053908",
+   "score": 18,
+   "hits": [
+    "ai architect"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Head of Data Science",
+   "company_name": "Cradlewise",
+   "company_location": "10-20 YrsNot disclosedHybrid - Bengaluru",
+   "job_listed": "",
+   "experience": "10-20 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-head-of-data-science-cradlewise-bengaluru-10-to-20-years-021226047763",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "AI/ML Architect",
+   "company_name": "E Solutions It Services",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "10-20 YrsNot disclosedBengaluru, Hyderab",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-ml-architect-e-solutions-hyderabad-bengaluru-10-to-20-years-301126005999",
+   "score": 13,
+   "hits": [
+    "ai/ml"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Principal Software Engineer",
+   "company_name": "Okta",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "13-18 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-software-engineer-okta-identity-india-private-limited-bengaluru-13-to-18-years-021226950886",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Principal AI Engineer - pure IC role",
+   "company_name": "Company rating",
+   "company_location": "Avaya India",
+   "job_listed": "",
+   "experience": "12-18 Yrs50-90 Lacs PARemote",
+   "salary": "12-18 Yrs50-90 Lacs PARemote",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-ai-engineer-pure-ic-role-avaya-india-pune-12-to-18-years-021226000363",
+   "score": 13,
+   "hits": [
+    "ai engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Sr Architect-Python-Gen AI-Part time/Freelancer",
+   "company_name": "Platinus Technologies Pvt Ltd",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-22 YrsNot disclosedRemote",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sr-architect-python-gen-ai-part-time-freelancer-platinus-technologies-hyderabad-12-to-22-years-301026924822",
+   "score": 17,
+   "hits": [
+    "gen ai",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Director Data Engineering, AI",
+   "company_name": "Dealersocket",
+   "company_location": "",
+   "job_listed": "Posted 7 days ago",
+   "experience": "15-24 Yrs90 Lacs-1 Cr PABengaluru",
+   "salary": "15-24 Yrs90 Lacs-1 Cr PABengaluru",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-director-data-engineering-ai-dealersocket-bengaluru-15-to-24-years-021226011818",
+   "score": 7,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Data & AI Practice Head",
+   "company_name": "Tech Mahindra",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "18-25 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-data-ai-practice-head-tech-mahindra-hyderabad-pune-bengaluru-18-to-25-years-031226021180",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Associate Director AI Center of Excellence Delivery",
+   "company_name": "Leading Client",
+   "company_location": "14-20 YrsNot disclosedBengaluru, Pune",
+   "job_listed": "",
+   "experience": "14-20 YrsNot disclosedBengaluru, Pune",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-associate-director-ai-center-of-excellence-delivery-golden-opportunities-pune-bengaluru-14-to-20-years-301126907189",
+   "score": 10,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Lead/Senior Solution Architect - AI Modernisation",
+   "company_name": "Epam Systems",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "20-30 YrsNot disclosedBengaluru, Hyderab",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-senior-solution-architect-ai-modernisation-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-121026010400",
+   "score": 11,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Director - Big Data Engineering",
+   "company_name": "Crescendo Global",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "15-24 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-director-big-data-engineering-crescendo-global-leadership-hiring-india-pune-gurugram-bengaluru-15-to-24-years-031126017416",
+   "score": 10,
+   "hits": [
+    "data engineer"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Principal Architect - Pune- Kharad/Chennai",
+   "company_name": "HCLTech",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "18-22 Yrs50 Lacs-1 Cr PABengaluru, Pune,",
+   "salary": "18-22 Yrs50 Lacs-1 Cr PABengaluru, Pune,",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-architect-pune-kharad-chennai-hcltech-pune-chennai-bengaluru-18-to-22-years-031226029343",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Hiring: Technology Architect - Gen AI / LLM / Machine Learning",
+   "company_name": "Firstcall Hresource",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-22 Yrs35-65 Lacs PABengaluru, Hyderab",
+   "salary": "12-22 Yrs35-65 Lacs PABengaluru, Hyderab",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-hiring-technology-architect-gen-ai-llm-machine-learning-firstcall-hresource-hyderabad-pune-bengaluru-12-to-22-years-031226020740",
+   "score": 25,
+   "hits": [
+    "machine learning",
+    "llm",
+    "gen ai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Assistant Vice President - Head of Pathfinder",
+   "company_name": "Omega Healthcare",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "15-20 YrsNot disclosedBengaluru, Hyderab",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-assistant-vice-president-head-of-pathfinder-omega-healthcare-hyderabad-chennai-bengaluru-15-to-20-years-031226019508",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "PrincipalAIArchitect(Office of the CTO)",
+   "company_name": "SAP",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "15-20 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principalaiarchitect-office-of-the-cto-sap-india-pvt-ltd-bengaluru-15-to-20-years-051126926433",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Lead Architect (Multiserver Architect)",
+   "company_name": "Alstom Transportation",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-22 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-architect-multiserver-architect-alstom-transportation-bengaluru-12-to-22-years-301126035604",
+   "score": 8,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Architect",
+   "company_name": "Naukri Assist",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "10-20 YrsNot disclosedBengaluru, Pune, D",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-architect-naukri-assist-pune-bengaluru-delhi-ncr-10-to-20-years-031226018333",
+   "score": 5,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Sr Principal Engineer Mobile Apps",
+   "company_name": "TVS Motor",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "16-20 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-sr-principal-engineer-mobile-apps-tvs-motor-bengaluru-16-to-20-years-021226047637",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Product Head - Battery Intelligence Platform",
+   "company_name": "Tata Elxsi",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-20 YrsNot disclosedBengaluru(Whitefie",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-product-head-battery-intelligence-platform-interviewpanel-bengaluru-12-to-20-years-011226011913",
+   "score": 4,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "PMO AI Solutions & Enablement Lead",
+   "company_name": "Vaisesika Consulting",
+   "company_location": "10-17 YrsNot disclosedHybrid - Bengaluru",
+   "job_listed": "",
+   "experience": "10-17 YrsNot disclosedHybrid - Bengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-pmo-ai-solutions-enablement-lead-vaisesika-consulting-bengaluru-10-to-17-years-061126020489",
+   "score": 7,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Architect",
+   "company_name": "SpurTree Technologies",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "12-25 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-architect-spurtree-technologies-bengaluru-12-to-25-years-301126006698",
+   "score": 5,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Principal Architect, AI",
+   "company_name": "Ciklum",
+   "company_location": "",
+   "job_listed": "Posted 5 days ago",
+   "experience": "11-21 YrsNot disclosedBengaluru",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-architect-ai-ciklum-bengaluru-11-to-21-years-031226027217",
+   "score": 9,
+   "hits": [],
+   "source": "live",
+   "fetchedAt": 1796390508601
+  },
+  {
+   "job_title": "Agentic AI Developer",
+   "company_name": "Capgemini3.661600 reviews",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-developer-capgemini-technology-services-india-limited-bengaluru-10-to-17-years-271126932600",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Agentic AI Developer",
+   "company_name": "Kanini Software Solutions 3.9288 reviews",
+   "company_location": "Bengaluru, Pune, Chennai",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-developer-kanini-software-solutions-pune-chennai-bengaluru-5-to-10-years-281026007294",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Senior AI Engineer",
+   "company_name": "Vijayawada",
+   "company_location": "Phenom Cloud India",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-engineer-phenom-cloud-india-vijayawada-5-to-8-years-091126003500",
+   "score": 15,
+   "hits": [
+    "ai engineer",
+    "cloud"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Agentic AI Engineer/Agentic AI Developer",
+   "company_name": "EY3.417574 reviews",
+   "company_location": "Hybrid - India",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-engineer-agentic-ai-developer-ey-india-4-to-8-years-181126031403",
+   "score": 16,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Senior Agentic AI Developer",
+   "company_name": "Jade Global3.3451 reviews",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Pune",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-agentic-ai-developer-jade-global-hyderabad-pune-bengaluru-5-to-10-years-111126034626",
+   "score": 14,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "GenAI / Agentic AI Engineer 2026",
+   "company_name": "Infosys",
+   "company_location": "Bengaluru, Hyderabad, Chennai",
+   "job_listed": "2 days ago",
+   "experience": "10-16 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-genai-agentic-ai-engineer-2026-infosys-hyderabad-chennai-bengaluru-10-to-16-years-231126026559",
+   "score": 26,
+   "hits": [
+    "ai engineer",
+    "genai",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Agentic AI Developer",
+   "company_name": "Capgemini",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-developer-capgemini-technology-services-india-limited-bengaluru-10-to-17-years-271126932484",
+   "score": 11,
+   "hits": [
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Agentic AI Engineer",
+   "company_name": "LTM",
+   "company_location": "Hybrid - Bengaluru, Hyderabad, Pune",
+   "job_listed": "2 weeks ago",
+   "experience": "9-14 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-agentic-ai-engineer-ltm-hyderabad-pune-bengaluru-9-to-14-years-181126019029",
+   "score": 19,
+   "hits": [
+    "ai engineer",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "Generative AI or Agentic Ai Engineer 2026",
+   "company_name": "Infosys",
+   "company_location": "",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-generative-ai-or-agentic-ai-engineer-2026-infosys-hyderabad-bengaluru-delhi-ncr-10-to-16-years-231126026517",
+   "score": 22,
+   "hits": [
+    "ai engineer",
+    "generative ai",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796390906581
+  },
+  {
+   "job_title": "AI Engineer",
+   "company_name": "GEN AILLMPythongenerative aiLang fuseLang graphPydanticAl",
+   "company_location": "PwC Acceleration Center India",
+   "job_listed": "2 weeks ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-engineer-pwc-hyderabad-bengaluru-4-to-9-years-091026029952",
+   "score": 35,
+   "hits": [
+    "ai engineer",
+    "llm",
+    "gen ai",
+    "generative ai",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796612264829
+  },
+  {
+   "job_title": "Senior Generative AI Engineer (Azure OpenAI & RAG)",
+   "company_name": "ZettaMine Labs",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-generative-ai-engineer-azure-openai-rag-zettamine-labs-hyderabad-pune-bengaluru-7-to-10-years-201126028384",
+   "score": 34,
+   "hits": [
+    "ai engineer",
+    "generative ai",
+    "rag",
+    "azure"
+   ],
+   "source": "live",
+   "fetchedAt": 1796614912811
+  },
+  {
+   "job_title": "Senior AI/ML Engineer (GenAI & MLOps)",
+   "company_name": "ZettaMine Labs",
+   "company_location": "Bengaluru, Hyderabad, Pune",
+   "job_listed": "1 day ago",
+   "experience": "5-8 Yrs",
+   "salary": "12-18 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-genai-mlops-zettamine-labs-hyderabad-pune-bengaluru-5-to-8-years-071226021885",
+   "score": 40,
+   "hits": [
+    "mlops",
+    "ml engineer",
+    "ai/ml",
+    "genai"
+   ],
+   "source": "live",
+   "fetchedAt": 1796794677581
+  },
+  {
+   "job_title": "Principal Engineer - .Net & AI Engineer, Agentic AI & Generative AI",
+   "company_name": "Dealersocket",
+   "company_location": "Bengaluru, Hyderabad",
+   "job_listed": "1 week ago",
+   "experience": "10-20 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-principal-engineer-net-ai-engineer-agentic-ai-generative-ai-dealersocket-hyderabad-bengaluru-10-to-20-years-120826020445",
+   "score": 30,
+   "hits": [
+    "ai engineer",
+    "generative ai",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796794833574
+  },
+  {
+   "job_title": "Senior AI/ML Engineer (LLM and Agentic Systems)",
+   "company_name": "Relanto",
+   "company_location": "Bengaluru",
+   "job_listed": "1 day ago",
+   "experience": "4-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-llm-and-agentic-systems-relanto-bengaluru-4-to-9-years-081226505260",
+   "score": 37,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "llm",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796794875310
+  },
+  {
+   "job_title": "Lead AI/ML Engineer NLP & Generative AI",
+   "company_name": "Isarva Infotech",
+   "company_location": "Bengaluru",
+   "job_listed": "",
+   "experience": "2-6 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-lead-ai-ml-engineer-nlp-generative-ai-isarva-infotech-private-limited-bengaluru-2-to-6-years-240426501816",
+   "score": 34,
+   "hits": [
+    "ml engineer",
+    "ai/ml",
+    "generative ai",
+    "nlp"
+   ],
+   "source": "live",
+   "fetchedAt": 1796794884341
+  },
+  {
+   "job_title": "AI Engineering (Python) , Gen AI, MLOPs",
+   "company_name": "CIEL HR",
+   "company_location": "Hyderabad",
+   "job_listed": "",
+   "experience": "",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-engineering-python-gen-ai-mlops-ciel-hr-hyderabad-10-to-15-years-081226048964",
+   "score": 31,
+   "hits": [
+    "mlops",
+    "ai engineer",
+    "gen ai",
+    "python"
+   ],
+   "source": "live",
+   "fetchedAt": 1796795820314
+  },
+  {
+   "job_title": "AI Engineer (Generative AI, LLMs, RAG & Agentic AI)",
+   "company_name": "Educorn Learning",
+   "company_location": "Remote",
+   "job_listed": "2 weeks ago",
+   "experience": "2-4 Yrs",
+   "salary": "5-7 Lacs PA",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-ai-engineer-generative-ai-llms-rag-agentic-ai-educorn-learning-bengaluru-2-to-4-years-241126030373",
+   "score": 36,
+   "hits": [
+    "ai engineer",
+    "llm",
+    "generative ai",
+    "rag",
+    "agentic"
+   ],
+   "source": "live",
+   "fetchedAt": 1796800397580
+  },
+  {
+   "job_title": "Hiring: Generative AI Engineer LLM & RAG | Altimetrik",
+   "company_name": "Altimetrik",
+   "company_location": "Bengaluru, Pune, Chennai",
+   "job_listed": "3 weeks ago",
+   "experience": "6-9 Yrs",
+   "salary": "",
+   "job_desc": "",
+   "job_detail_url": "https://www.naukri.com/job-listings-hiring-generative-ai-engineer-llm-rag-altimetrik-altimetrik-pune-chennai-bengaluru-6-to-9-years-151026033549",
+   "score": 33,
+   "hits": [
+    "ai engineer",
+    "llm",
+    "generative ai",
+    "rag"
+   ],
+   "source": "live",
+   "fetchedAt": 1796800404592
   }
  ],
  "fetchedAt": {
-  "naukri": 1792922402083,
-  "linkedin": 1792928247635
+  "naukri": 1796807676313,
+  "linkedin": 1796807334892,
+  "indeed": 1796612280408,
+  "wellfound": 1796612228804,
+  "glassdoor": 1796612228261,
+  "cutshort": 1796613000209,
+  "ambitionbox": 1796612946818,
+  "unstop": 1796612263863
  }
 }

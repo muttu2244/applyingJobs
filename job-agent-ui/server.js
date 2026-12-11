@@ -87,13 +87,18 @@ function whyLine(job) {
 
 /* ---------- profile (parsed from the real extracted resume) ---------- */
 function loadProfile() {
+  let resumeFile = "resume.pdf";
+  try {
+    const st = JSON.parse(require("fs").readFileSync(STATE, "utf-8"));
+    if (st && st.resumeFile) resumeFile = st.resumeFile;
+  } catch {}
   const fallback = {
     name: "Shivayogi Math",
     email: "muttu2244@gmail.com",
     phone: "+91-9900455663",
     location: "Bangalore",
     headline: "AI/ML | MLOps | FullStack",
-    resumeFile: "Shivayogi_From_15082026.pdf",
+    resumeFile,
     years: "20+",
     targetRoles: ["AI/ML Engineer", "MLOps Engineer", "AI Architect", "Staff/Lead AI Engineer"],
     notice: "Immediate – 30 days",
@@ -279,7 +284,7 @@ function scoreLive(title, company, url, loc) {
  * list here: unknown trackers are stripped forever, at worst two jobs sharing
  * a non-identity param collapse to one (the dedupe direction that never
  * duplicates what the user sees). */
-const IDENTITY_PARAMS = new Set(["jk", "jl", "jobid", "reqid", "id"]);
+const IDENTITY_PARAMS = new Set(["jk", "jl", "jobid", "reqid", "id", "currentjobid"]);
 function normUrl(u) {
   try {
     const x = new URL(u);
@@ -289,6 +294,36 @@ function normUrl(u) {
     }
     return x.href.replace(/\/$/, "");
   } catch { return String(u || ""); }
+}
+
+/* LinkedIn keeps the posting number in the path (/jobs/view/<slug>-<id>), but
+ * the same posting is also open from a search page whose URL names it only in
+ * ?currentJobId=… — the Easy Apply panel lives exactly there. Both shapes must
+ * resolve to one job, or a submission made from that panel leaves its card on
+ * the list for good. */
+function linkedinJobId(u) {
+  const s = String(u || "");
+  const m = s.match(/\/jobs\/view\/(?:[^/?#]*-)?(\d{6,})/);
+  if (m) return m[1];
+  try {
+    const x = new URL(s);
+    const p = x.searchParams.get("currentJobId") || x.searchParams.get("refId") || "";
+    if (/^\d{6,}$/.test(p)) return p;
+  } catch {}
+  return "";
+}
+
+/* The job a page URL belongs to. Exact normalized URL first (the shape the
+ * dashboard stores), then the board's own posting id. `jobs` is the full
+ * `loadJobs()` store: the page may be one already filtered out of the served
+ * list (out of place, halted), and its report must still resolve — not 404. */
+function findJobByUrl(u, jobs) {
+  const key = normUrl(u);
+  const direct = jobs.find((j) => normUrl(j.url) === key);
+  if (direct) return direct;
+  const li = linkedinJobId(u);
+  if (!li) return null;
+  return jobs.find((j) => linkedinJobId(j.url) === li) || null;
 }
 
 function cleanText(s, max) {
@@ -372,6 +407,57 @@ function boardOf(jobUrl) {
   return null;
 }
 
+/* The match bar the user picked on the profile page, stored in state.json.
+ * One number gates all three places a job can be dropped: the served list,
+ * the harvest store, and therefore everything the extension shows. */
+const DEFAULT_MIN_MATCH = 90;
+function matchBar() {
+  try {
+    const n = Number(loadState().minMatch);
+    if (Number.isFinite(n)) return Math.max(0, Math.min(99, Math.round(n)));
+  } catch {}
+  return DEFAULT_MIN_MATCH;
+}
+
+/* Normalized URLs of jobs already applied to, from the decisions map. Job ids
+ * are positions in ranked_jobs.json + harvest.json, so this needs no bar
+ * filter: an applied job that sits below the current bar still counts, or
+ * lowering the bar would bring it back as a new card. */
+function appliedUrls(state) {
+  const out = new Set();
+  try {
+    const s = state || loadState();
+    const ids = Object.keys(s.decisions || {})
+      .filter((id) => (s.decisions[id] || {}).action === "applied");
+    if (!ids.length) return out;
+    const all = JSON.parse(fs.readFileSync(RANKED, "utf-8")).concat(loadHarvest().entries);
+    for (const id of ids) {
+      const j = all[Number(id)];
+      if (j && j.job_detail_url) out.add(normUrl(j.job_detail_url));
+    }
+  } catch {}
+  return out;
+}
+
+/* Which places the user will take a job in: Bengaluru (his home city), a
+ * posting abroad, or a remote one. Every other Indian city is out — a
+ * Hyderabad-only or Pune-only card is one he can never accept, so it must not
+ * take a slot in the list or in an apply run.
+ * The city can sit in the location OR in the title (Naukri puts it there:
+ * "… _XP:6+_ Bengaluru"), so both are checked. Text that names neither is
+ * out: a blank location or a company name stored as a location is "unknown",
+ * and unknown is not Bangalore. */
+const BANGALORE = /bengaluru|bangalore/i;
+const REMOTE_LOC = /\bremote\b|work from home|\bwfh\b|anywhere/i;
+const ABROAD = /\b(united states|usa|u\.s\.a\.|u\.s\.|united kingdom|uk|london|dubai|abu dhabi|uae|singapore|canada|toronto|vancouver|ontario|germany|berlin|munich|netherlands|amsterdam|ireland|dublin|australia|sydney|melbourne|japan|tokyo|poland|warsaw|krakow|portugal|lisbon|spain|madrid|barcelona|switzerland|zurich|sweden|stockholm|france|paris|israel|tel aviv|europe|emea|new york|san francisco|seattle|austin|boston|chicago|dallas|atlanta|mexico|brazil|philippines|malaysia|vietnam|indonesia|saudi|qatar|doha|bahrain|kuwait|oman|hong kong|china|shanghai|armenia|yerevan|ukraine|romania|bulgaria|czech|hungary|budapest|denmark|copenhagen|norway|oslo|finland|helsinki|belgium|brussels|austria|vienna|italy|milan|rome|greece|athens|turkey|istanbul|egypt|cairo|south africa|nigeria|kenya|argentina|chile|colombia|peru|uruguay|new zealand|auckland)\b/i;
+
+function inScope(location, title) {
+  const where = String(location || "");
+  if (BANGALORE.test(where) || BANGALORE.test(String(title || ""))) return true;
+  if (REMOTE_LOC.test(where)) return true;
+  return ABROAD.test(where);
+}
+
 function loadJobs() {
   const raw = JSON.parse(fs.readFileSync(RANKED, "utf-8"));
   /* Base index first, then live fetches in arrival order. Jobs are keyed by
@@ -392,9 +478,15 @@ function loadJobs() {
     const L = String(loc || "").trim();
     if (!L) return "";
     const T = String(title || "").trim().toLowerCase();
-    if (L.toLowerCase() === T || L.toLowerCase().includes(T) || T.includes(L.toLowerCase())) return "";
+    /* Blank only when the "location" repeats the title — an old harvest stored
+     * card titles as locations ("Data Scientist Jobs In Delhi NCR"). The
+     * reverse check is NOT symmetric: Naukri titles carry the city
+     * ("…_XP:6+_ Bengaluru"), and blanking that hid real jobs as junk. */
+    if (T && (L.toLowerCase() === T || L.toLowerCase().includes(T))) return "";
     return L;
   };
+  /* Only surface jobs at or above the user's match bar (profile page). */
+  const MIN_MATCH = matchBar();
   return raw.concat(live).map((j, i) => {
     const listed = String(j.job_listed || "").trim();
     const experience = String(j.experience || "").trim();
@@ -427,7 +519,7 @@ function loadJobs() {
       fetchedAt: j.fetchedAt || null,
       usable: !junkLive(j, location, experience, listed),
     };
-  });
+  }).filter((j) => j.match >= MIN_MATCH && inScope(j.location, j.title));
 }
 
 /* ---------- API ---------- */
@@ -478,6 +570,8 @@ async function handleHarvest(req, res) {
   try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
   const boardId = typeof body.board === "string" ? body.board : "";
   const state = loadState();
+  const applied = appliedUrls(state);
+  const bar = matchBar();
   const board = state.boards.find((b) => b.id === boardId);
   if (!board) return send(res, 404, { error: "unknown board" });
   if (!board.connected) {
@@ -502,6 +596,9 @@ async function handleHarvest(req, res) {
     const u = j && typeof j.url === "string" ? j.url : "";
     if (!/^https?:\/\//i.test(u) || boardOf(u) !== boardId) { skipped++; continue; }
     const key = normUrl(u);
+    /* Already applied to — never store it again, or the next fetch would put
+     * a submitted job back in front of the user under a new id. */
+    if (applied.has(key)) { skipped++; continue; }
     const prev = live.get(key);
     if (seen.has(key)) {
       if (prev) {
@@ -525,6 +622,8 @@ async function handleHarvest(req, res) {
      * experience/posted-age is a menu link, not a job. */
     if (company === "—" && !location && !experience && !listed) { skipped++; continue; }
     const { score, hits } = scoreLive(title, company, u, location);
+    /* Store only jobs at or above the user's match bar (same as loadJobs). */
+    if (pct(score) < bar) { skipped++; continue; }
     seen.add(key);
     h.entries.push({
       job_title: title,
@@ -675,6 +774,7 @@ function markStalledSweeps(state) {
 
 function bootstrap() {
   const state = loadState();
+  const applied = appliedUrls(state);
   state.run = state.run || null;
   state.sweeps = state.sweeps || {};
   markStalledSweeps(state);
@@ -689,18 +789,33 @@ function bootstrap() {
    *     (board === null) so it is never shown;
    *   - an APPLIED job leaves the list for good — the card must disappear
    *     the moment the submission is confirmed. */
-  const jobs = all.filter((j) => j.board && j.usable !== false &&
-    !(state.decisions[j.id] && state.decisions[j.id].action === "applied"));
+  const jobs = all.filter((j) => {
+    if (!j.board || j.usable === false) return false;
+    /* The same posting can arrive again under a new id (a re-fetch with a
+     * different URL shape). The applied URL set stops that, so an applied job
+     * never returns to the list, the digest or the extension. */
+    if (applied.has(normUrl(j.url))) return false;
+    const d = state.decisions[j.id];
+    if (!d) return true;
+    if (d.action === "applied") return false;
+    /* A halted/failed apply (incl. expired postings) leaves the list so the
+       user is not invited to retry a dead job. */
+    if (d.action === "apply" && d.status && d.status !== "applied") return false;
+    return true;
+  });
   const totals = {};
   for (const j of all) totals[j.board] = (totals[j.board] || 0) + 1;
-  /* Digest source: applied jobs are gone from `jobs`, so the apply log keeps
-   * its own compact list of confirmed submissions. */
-  const appliedJobs = all
-    .filter((j) => state.decisions[j.id] && state.decisions[j.id].action === "applied")
+  /* Digest source: applied jobs are gone from `jobs` (a job in another city
+   * is gone from it too), so the apply log builds its own compact list of
+   * confirmed submissions from the full store. */
+  const appliedJobs = JSON.parse(fs.readFileSync(RANKED, "utf-8"))
+    .concat(harvest.entries)
+    .map((j, i) => [j, i])
+    .filter(([, i]) => state.decisions[i] && state.decisions[i].action === "applied")
     .slice(-20).reverse()
-    .map((j) => ({
-      id: j.id, title: j.title, company: j.company, match: j.match,
-      confirmation: state.decisions[j.id].confirmation || null,
+    .map(([j, i]) => ({
+      id: i, title: j.job_title, company: j.company_name, match: pct(j.score),
+      confirmation: state.decisions[i].confirmation || null,
     }));
   /* Merge stored connections onto the canonical board list so cards always
    * carry searchUrl/fetchedAt even for state.json written before they existed. */
@@ -722,7 +837,7 @@ function bootstrap() {
   }
   return {
     profile: loadProfile(), boards, jobs, appliedJobs, decisions: state.decisions, log: state.log,
-    fill: loadFillPack(), run: runSummary(state.run),
+    fill: loadFillPack(), run: runSummary(state.run), minMatch: matchBar(),
   };
 }
 
@@ -737,6 +852,33 @@ const server = http.createServer(async (req, res) => {
 
   if (url.pathname === "/api/bootstrap" && req.method === "GET") {
     return send(res, 200, bootstrap());
+  }
+
+  /* The match bar, chosen on the profile page. It is read by loadJobs() and
+   * handleHarvest(), so a new value changes both what is served and what the
+   * next fetch stores. */
+  if (url.pathname === "/api/settings" && req.method === "POST") {
+    let body = {};
+    try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
+    const n = Number(body.minMatch);
+    if (!Number.isFinite(n)) return send(res, 400, { error: "minMatch must be a number" });
+    const state = loadState();
+    state.minMatch = Math.max(0, Math.min(99, Math.round(n)));
+    state.log = state.log || [];
+    state.log.unshift({ ts: Date.now(), type: "match", text: `match bar set to ≥${state.minMatch}%` });
+    saveState(state);
+    return send(res, 200, { ok: true, minMatch: state.minMatch, log: state.log });
+  }
+
+  if (url.pathname === "/api/resume" && req.method === "POST") {
+    let body = {};
+    try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
+    const name = typeof body.name === "string" ? body.name.trim().slice(0, 200) : "";
+    if (!name) return send(res, 400, { error: "name required" });
+    const state = loadState();
+    state.resumeFile = name;
+    saveState(state);
+    return send(res, 200, { ok: true, resumeFile: name });
   }
 
   if (url.pathname === "/api/harvest" && req.method === "POST") {
@@ -965,18 +1107,14 @@ const server = http.createServer(async (req, res) => {
    * the on-page confirmation), or halted on captcha / a missing submit
    * control. This is the only path that ever marks a job "applied" — the
    * dashboard never claims a submission it did not witness. */
-  const reportMatch = url.pathname.match(/^\/api\/jobs\/(\d+)\/report$/);
-  if (reportMatch && req.method === "POST") {
-    const id = Number(reportMatch[1]);
-    const jobs = loadJobs();
-    const job = jobs.find((j) => j.id === id);
-    if (!job) return send(res, 404, { error: "no such job" });
-    let body = {};
-    try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
+  /* One recorder for both routes below: the id route (autopilot/content script
+   * already knows the job) and the URL route (the popup knows only the tab).
+   * It is the only path that ever marks a job applied. */
+  function recordReport(job, body) {
     const status = ["applied", "captcha", "failed"].includes(body.status) ? body.status : "failed";
     const state = loadState();
-    const prev = state.decisions[id] || {};
-    state.decisions[id] = Object.assign({}, prev, {
+    const prev = state.decisions[job.id] || {};
+    state.decisions[job.id] = Object.assign({}, prev, {
       action: status === "applied" ? "applied" : prev.action === "apply" ? "apply" : prev.action,
       status,
       ts: Date.now(),
@@ -986,9 +1124,9 @@ const server = http.createServer(async (req, res) => {
     /* Feed the run: this is what proves the chain is advancing, and what the
      * final summary counts. A halted job is recorded too — the run continues
      * to the next one instead of dying on a CAPTCHA. */
-    if (state.run && !state.run.done && (state.run.queue || []).includes(id)) {
+    if (state.run && !state.run.done && (state.run.queue || []).includes(job.id)) {
       state.run.results = state.run.results || {};
-      state.run.results[id] = {
+      state.run.results[job.id] = {
         status, at: Date.now(), confirmation: body.confirmation || null,
         detail: String(body.message || "").slice(0, 200),
       };
@@ -1000,7 +1138,35 @@ const server = http.createServer(async (req, res) => {
     }[status];
     state.log.unshift({ ts: Date.now(), type: status === "applied" ? "applied" : "halted", text: `${label}: ${job.title} @ ${job.company}` });
     saveState(state);
-    return send(res, 200, { ok: true, decisions: state.decisions, log: state.log });
+    return { status, state };
+  }
+
+  const reportMatch = url.pathname.match(/^\/api\/jobs\/(\d+)\/report$/);
+  if (reportMatch && req.method === "POST") {
+    const id = Number(reportMatch[1]);
+    const jobs = loadJobs();
+    const job = jobs.find((j) => j.id === id);
+    if (!job) return send(res, 404, { error: "no such job" });
+    let body = {};
+    try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
+    const out = recordReport(job, body);
+    return send(res, 200, { ok: true, id: job.id, decisions: out.state.decisions, log: out.state.log });
+  }
+
+  /* The popup's route: it knows the tab it just submitted on, not the job id.
+   * A tab URL is not stable — LinkedIn's Easy Apply panel runs on
+   * /jobs/search?currentJobId=… and the id is absent from the path — so the
+   * server resolves the posting from the URL itself. Without this a submission
+   * from that panel was silently unrecorded and the card stayed listed. */
+  if (url.pathname === "/api/jobs/report" && req.method === "POST") {
+    let body = {};
+    try { body = JSON.parse((await readBody(req)) || "{}"); } catch {}
+    const pageUrl = typeof body.url === "string" ? body.url : "";
+    if (!pageUrl) return send(res, 400, { error: "url required" });
+    const job = findJobByUrl(pageUrl, loadJobs());
+    if (!job) return send(res, 404, { error: "no job matches that page" });
+    const out = recordReport(job, body);
+    return send(res, 200, { ok: true, id: job.id, decisions: out.state.decisions, log: out.state.log });
   }
 
   const boardMatch = url.pathname.match(/^\/api\/boards\/([\w-]+)\/connect$/);

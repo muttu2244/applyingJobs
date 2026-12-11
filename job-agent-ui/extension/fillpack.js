@@ -9,19 +9,23 @@ globalThis.FILLPACK = {
     "firstName": "Shivayogi",
     "lastName": "Math",
     "fullName": "SHIVAYOGI MATH",
-    "email": "muttu2244@yahoo.com",
+    "email": "muttu2244@gmail.com",
     "phone": "+91-9900455663",
     "phoneLocal": "9900455663",
     "city": "Bengaluru",
     "state": "Karnataka",
     "country": "India",
-    "address": null,
+    "prefix": "Mr.",
+    "gender": "Male",
+    "address": "Kengeri",
+    "addressLine2": "Bangalore",
     "postalCode": null,
     "headline": "AI/ML | MLOps | FullStack",
-    "linkedinUrl": null,
-    "githubUrl": null,
-    "portfolioUrl": null,
-    "languages": null,
+    "programmingLanguages": "Python",
+    "linkedinUrl": "https://www.linkedin.com/in/shivayogi-math-dc-967a886/",
+    "githubUrl": "https://github.com/muttu2244",
+    "portfolioUrl": "https://github.com/muttu2244",
+    "languages": "English",
     "currentEmployer": "Streamline Healthcare",
     "currentTitle": "AI Architect",
     "currentSince": "March 2026",
@@ -41,13 +45,14 @@ globalThis.FILLPACK = {
     "noticePeriod": "2 Months",
     "earliestStart": "available — discuss directly",
     "workAuthorizedIndia": true,
+    "authorizationStatus": "Indian Citizen",
     "requiresSponsorship": false,
     "requiresSponsorshipNote": "India roles only — fill 'No sponsorship required'",
     "willingToRelocate": "Bangalore only",
     "willingToRelocateNote": "fill 'No relocation — based in Bangalore'",
-    "expectedSalary": null,
-    "expectedSalaryNote": "user chose to enter an exact figure but has not given it yet — ask for the ₹ LPA number before first fill",
-    "currentSalary": null,
+    "expectedSalary": "5500000",
+    "expectedSalaryNote": "entered by user 2026-12-04: ₹55 LPA annual",
+    "currentSalary": "4300000",
     "employmentType": "Full-time",
     "prefersRemote": "hybrid / Bangalore"
   },
@@ -171,24 +176,64 @@ globalThis.FILLPACK = {
       "match": "\\bpan\\b",
       "answer": null,
       "label": "PAN number"
+    },
+    {
+      "match": "years of .*experience .*docker",
+      "answer": "8",
+      "label": "Years of experience with Docker Products"
+    },
+    {
+      "match": "background check",
+      "answer": true,
+      "label": "Willing to undergo a background check"
+    },
+    {
+      "match": "employed by the federal|federal or any state or local government|public institution",
+      "answer": false,
+      "label": "Employed by federal/state/local government or public institution in past 5 years"
+    },
+    {
+      "match": "restrictions on competition or solicitation|non-competition agreement|non-disclosure agreement|non-solicitation agreement",
+      "answer": false,
+      "label": "Non-compete / non-solicitation agreement signed"
+    },
+    {
+      "match": "citizen or permanent resident of one or more of the countries",
+      "answer": false,
+      "label": "US Export Control: citizen/permanent resident of listed country"
+    },
+    {
+      "match": "legally authorized to work in the job posting country",
+      "answer": true,
+      "label": "Legally authorized to work in job posting country"
+    },
+    {
+      "match": "require sponsorship for employment",
+      "answer": false,
+      "label": "Requires sponsorship for employment"
+    },
+    {
+      "match": "minimum annual salary requirement",
+      "answer": null,
+      "label": "Minimum annual salary requirement"
+    },
+    {
+      "match": "available to start",
+      "answer": null,
+      "label": "When are you available to start"
+    },
+    {
+      "match": "notice period you need to give your current employer",
+      "answer": "2 Months",
+      "choiceOnly": true,
+      "fallback": "Skip this question",
+      "label": "Notice period to give current employer"
     }
   ],
   "askUser": [
     {
-      "field": "languages",
-      "why": "still open: no spoken-language answer on record, and a form refused to advance at 'Select language'"
-    },
-    {
-      "field": "expectedSalary",
-      "why": "still open: user chose 'enter exact figure' but the ₹ LPA number was not provided"
-    },
-    {
-      "field": "linkedinUrl",
-      "why": "still open: user chose 'paste both URLs' but the URLs were not provided"
-    },
-    {
-      "field": "githubUrl",
-      "why": "still open: same — paste with the LinkedIn URL"
+      "field": "postalCode",
+      "why": "still open: ZIP/pincode not provided"
     }
   ]
 };

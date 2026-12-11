@@ -46,9 +46,13 @@ M.RULES = [
   [/^(?:primary |personal |home |best |enter |your )?(phone|mobile|phone number|mobile number|contact number|contact phone|mobile phone|contact mobile)$/, "identity.phoneLocal", 90],
   [/^(phone|mobile).*(local|10 ?digit)/, "identity.phoneLocal", 95],
   [/^(city|town|location city|current city)$/, "identity.city", 80],
-  [/^(state|state province|state or province|province|region|state province region)$/, "identity.state", 80],
+  [/^(state|state province|state or province|province|region|state province region|state region|state or region)$/, "identity.state", 80],
   [/^(country|country or region|country region)$/, "identity.country", 85],
   [/^(address|street|street address|home address|postal address|address line 1)$/, "identity.address", 80],
+  [/^(prefix|salutation|name prefix)$/, "identity.prefix", 90],
+  [/^(gender|sex|gender identity)$/, "identity.gender", 95],
+  [/^(address line 2|address 2|street address 2|address line two)$/, "identity.addressLine2", 90],
+  [/^(authorization status|citizenship|nationality|citizen status|visa status)$/, "work.authorizationStatus", 90],
   [/^(zip|zip code|zipcode|postal|postal code|zip postal code|pincode|pin code|postcode)$/, "identity.postalCode", 85],
   [/^linked ?in/, "identity.linkedinUrl", 95],
   [/^git ?hub/, "identity.githubUrl", 95],
@@ -71,11 +75,12 @@ M.RULES = [
   [/^(how did you hear|how did you find|source|how did you hear about us|where did you hear)/, "screening.howDidYouHear", 80],
   [/^(why (this|the) (role|position|company|us)|cover letter|motivation|why do you want to work|additional information|anything else)/, "screening.whyThisRole", 75],
   [/^(references|reference|may we contact|can we contact)/, "screening.references", 70],
-  [/^(gender|race|ethnicity|veteran|disability|self.?identify|voluntary demographic|eeo)/, "screening.eeoDecline", 90],
+  [/^(race|ethnicity|veteran|disability|self.?identify|voluntary demographic|eeo)/, "screening.eeoDecline", 90],
   [/^(highest qualification|highest education|education level|degree|qualification)$/, "identity.highestEducation", 50],
   /* The pack has no answer for this yet — it is null, so the engine asks
    * instead of guessing English at a field that gates the next step. */
   [/^(?:select |choose |preferred |primary |application |known )?language(s)?( known| proficiency| skills| spoken| preference)?$/, "identity.languages", 75],
+  [/^(programming languages?|coding languages?|tech stack|technologies used|languages known|programming skills|skills? and (?:technologies|languages))$/, "identity.programmingLanguages", 75],
 ];
 
 /* ---------- matching ---------- */
@@ -85,12 +90,30 @@ M.matchLabel = (label) => {
   const t = M.norm(label);
   if (!t) return null;
   let best = null;
+  /* Pass 1: anchored (exact) matches — these are authoritative. */
   for (const [re, key, pri] of M.RULES) {
     if (re.test(t)) {
       if (!best || pri > best.score) best = { key, score: pri, label: t };
     }
   }
-  return best;
+  if (best) return best;
+  /* Pass 2: substring fallback for labels that carry extra wording, e.g.
+   * "Current CTC (in lakhs)" or "State / Region". Prefer the longest
+   * matched phrase so a bare "ctc" doesn't beat "current ctc". */
+  for (const [re, key, pri] of M.RULES) {
+    let matchLen = 0;
+    try {
+      const sub = new RegExp("\\b" + re.source.replace(/^\^/, "").replace(/\$$/, "") + "\\b");
+      const m = t.match(sub);
+      if (m) matchLen = (m[0] || "").length;
+    } catch (e) { matchLen = 0; }
+    if (matchLen > 0) {
+      if (!best || matchLen > best.matchLen || (matchLen === best.matchLen && pri > best.score)) {
+        best = { key, score: pri, label: t, matchLen };
+      }
+    }
+  }
+  return best ? { key: best.key, score: best.score, label: best.label } : null;
 };
 
 /* Build one haystack per candidate: the visible label, plus the attribute

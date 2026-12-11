@@ -68,7 +68,18 @@
             <label>Phone<input id="f-phone" type="text" /></label>
             <label>Location<input id="f-location" type="text" /></label>
             <label>Notice period<input id="f-notice" type="text" value="Immediate – 30 days" /></label>
+            <label>Minimum match %
+              <select id="f-minmatch">
+                <option value="70">≥ 70%</option>
+                <option value="80">≥ 80%</option>
+                <option value="85">≥ 85%</option>
+                <option value="90" selected>≥ 90%</option>
+                <option value="95">≥ 95%</option>
+                <option value="97">≥ 97%</option>
+              </select>
+            </label>
           </div>
+          <p class="hint">Jobs below this match % are not fetched and not shown — this one bar drives the whole list.</p>
         </div>
 
         <div class="card form-card">
@@ -76,10 +87,12 @@
           <div class="chips" id="role-chips"></div>
           <div class="card-title" style="margin-top:18px">Resume</div>
           <div class="resume-row">
-            <span class="file-pill">📄 Shivayogi_From_15082026.pdf</span>
-            <span class="ok-pill">✓ extracted</span>
+            <span class="file-pill" id="resume-pill">📄 resume.pdf</span>
+            <label class="btn small" for="resume-file">Browse…</label>
+            <input type="file" id="resume-file" accept=".pdf,.doc,.docx" hidden />
+            <span class="ok-pill" id="resume-status">✓ ready</span>
           </div>
-          <p class="hint">20+ yrs · AI/ML, MLOps, FullStack · extracted text drives every match % below.</p>
+          <p class="hint" id="resume-hint">5 pages · AI/ML, MLOps, FullStack · extracted text drives every match % below. Click Browse to select a different file.</p>
         </div>
       </div>
 
@@ -99,7 +112,7 @@
       </div>
 
       <div class="panel-foot">
-        <button class="btn primary" data-goto="boards">Continue → jobs matched to my CV</button>
+        <button class="btn primary" id="btn-fetch-jobs" data-goto="boards">Continue → Fetch jobs matching my CV</button>
       </div>
     </section>
 
@@ -112,12 +125,6 @@
         </div>
         <div class="match-controls">
           <input id="card-search" type="search" placeholder="filter title / company…" />
-          <select id="card-minmatch">
-            <option value="0">any match %</option>
-            <option value="50">≥ 50%</option>
-            <option value="70" selected>≥ 70%</option>
-            <option value="85">≥ 85%</option>
-          </select>
         </div>
       </header>
 
@@ -139,12 +146,6 @@
         </div>
         <div class="match-controls">
           <input id="job-search" type="search" placeholder="filter title / company…" />
-          <select id="job-minmatch">
-            <option value="0">any match %</option>
-            <option value="50">≥ 50%</option>
-            <option value="70" selected>≥ 70%</option>
-            <option value="85">≥ 85%</option>
-          </select>
         </div>
       </header>
 

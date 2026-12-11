@@ -1,13 +1,17 @@
-/* Popup — the boards AND the matched jobs, right in the extension.
+/* Popup — the matched jobs and the two fill buttons. Nothing else.
  *
- * Two halves:
- *   1. Board chips. Clicking one connects it: the board opens in a tab (in the
- *      background, so this popup stays up) and the content script reports
- *      whether you are REALLY signed in. A chip turns green only on evidence —
- *      a Sign out control or profile link. "Not signed in" stays red until you
- *      log in in that tab; the dashboard does not take your word for it.
- *   2. One card per job: which board it came from, experience, location, pay,
- *      how fresh it is. Card opens the posting; Approve feeds autopilot.
+ * A submission made from this popup is reported to the dashboard here (see
+ * reportApplied): without that POST the form was filled, the dashboard never
+ * heard about it, and the applied job stayed on the list.
+ *
+ * The board list, "Fetch all jobs" and "Apply to approved" belong to the
+ * dashboard. Copies of them here meant a second, stale list in the toolbar:
+ * every board, and jobs that were already applied to or long gone. The
+ * extension now shows only what it is for:
+ *   1. the jobs the dashboard serves right now (an applied job leaves that
+ *      list in the same moment the dashboard records the submission, and a
+ *      new fetch can never bring it back), and
+ *   2. Fill & submit / Fill only on the job page in front of you.
  *
  * All data comes from the local dashboard (/api/bootstrap); the extension has
  * host permission for it, so no page CSP can block this read.
@@ -15,20 +19,14 @@
 "use strict";
 
 const BASE = "http://127.0.0.1:8357";
-const PINNED = ["linkedin", "naukri", "indeed", "hirist", "foundit", "instahyre",
-  "wellfound", "unstop", "internshala", "glassdoor", "cutshort", "tophire",
-  "leetcode", "geeksforgeeks", "ambitionbox", "hackerearth"];
-const CHIP_PREVIEW = 6;      // chips shown before "more"
+const MAX_CARDS = 12;
 
 const go = document.getElementById("go");
 const fillOnly = document.getElementById("fillonly");
 const autoToggle = document.getElementById("autopilot");
 const out = document.getElementById("out");
 const statusEl = document.getElementById("status");
-const boardsEl = document.getElementById("boards");
 const jobsEl = document.getElementById("jobs");
-const ctaEl = document.getElementById("cta");
-const runEl = document.getElementById("runline");
 
 const say = (html) => { out.innerHTML = html; };
 const ver = (() => {
@@ -36,10 +34,8 @@ const ver = (() => {
 })();
 document.getElementById("ver").textContent = ver ? `v${ver}` : "";
 
-let data = null;                       // last /api/bootstrap
+let data = null;      // last /api/bootstrap
 let offline = false;
-let allBoards = false;                 // board chip expander
-const boardTabs = new Map();           // board id -> tab id we opened
 
 /* ---------- dashboard API ---------- */
 async function api(path, opts) {
@@ -48,31 +44,72 @@ async function api(path, opts) {
     if (!r.ok) return { error: `dashboard said ${r.status}` };
     return await r.json();
   } catch {
-    return null;                       // dashboard not running
+    return null;      // dashboard not running
   }
 }
-const post = (path, body) => api(path, {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify(body || {}),
-});
 
-/* ---------- state → chip appearance ---------- */
-function boardState(b) {
-  const s = b.session || {};
-  if (b.connected) {
-    return { cls: "on", tag: "", tip: `Connected — click to open ${b.name}'s jobs (refreshes listings)` };
+/* Same posting identity the dashboard uses: no hash, no tracking params, no
+ * trailing slash. Applied URLs are compared in this shape, so a card leaves
+ * the list whatever the tracking params on the tab.
+ */
+const IDENTITY_PARAMS = ["jk", "jl", "jobid", "reqid", "id", "currentjobid"];
+function normUrl(u) {
+  try {
+    const x = new URL(u);
+    x.hash = "";
+    for (const k of [...x.searchParams.keys()]) {
+      if (!IDENTITY_PARAMS.includes(k.toLowerCase())) x.searchParams.delete(k);
+    }
+    return x.href.replace(/\/$/, "");
+  } catch { return String(u || ""); }
+}
+
+/* LinkedIn keeps the job number in the path (/jobs/view/<slug>-<id>), so the
+ * posting stays findable when the apply flow rewrites the rest of the URL. */
+function linkedinId(u) {
+  const s = String(u || "");
+  const m = s.match(/\/jobs\/view\/(?:[^/?#]*-)?(\d{6,})/);
+  if (m) return m[1];
+  /* Easy Apply opened from a search result lives on
+   * /jobs/search?currentJobId=<id> — the posting is named in the query, not
+   * the path, and missing that shape was why a submitted job stayed listed. */
+  try {
+    const x = new URL(s);
+    const p = x.searchParams.get("currentJobId") || x.searchParams.get("refId") || "";
+    if (/^\d{6,}$/.test(p)) return p;
+  } catch {}
+  return "";
+}
+
+function matchJob(url) {
+  const jobs = (data && data.jobs) || [];
+  const key = normUrl(url);
+  const direct = jobs.find((j) => normUrl(j.url) === key);
+  if (direct) return direct;
+  const nid = linkedinId(url);
+  if (!nid) return null;
+  return jobs.find((j) => linkedinId(j.url) === nid) || null;
+}
+
+/* Record the submission on the dashboard. That is what makes the card leave
+ * the dashboard list AND this list, and what keeps it away on a later fetch
+ * (the server never stores an applied URL again). The card is dropped from
+ * this popup at once, without waiting for the poll. */
+async function reportApplied(job, confirmation, pageUrl) {
+  const payload = { status: "applied", confirmation: confirmation || null, message: "" };
+  const opts = { method: "POST", headers: { "Content-Type": "application/json" } };
+  let r = null;
+  if (job) r = await api(`/api/jobs/${job.id}/report`, { ...opts, body: JSON.stringify(payload) });
+  /* No listed job matched the tab, or the dashboard no longer knew that id:
+   * let the server resolve the posting from the page URL itself. It knows every
+   * URL shape of a board (LinkedIn's search-page apply panel included). */
+  if ((!r || !r.ok) && pageUrl) {
+    r = await api("/api/jobs/report", { ...opts, body: JSON.stringify({ ...payload, url: pageUrl }) });
   }
-  if (s.pending) {
-    return { cls: "wait", tag: " · verifying", tip: `Checking whether you're signed in to ${b.name} in the tab that just opened…` };
-  }
-  if (s.ok === false && !s.unknown) {
-    return { cls: "bad", tag: " · log in", tip: `Not signed in to ${b.name} — log in in the opened tab, then click again` };
-  }
-  if (s.at) {
-    return { cls: "wait", tag: " · unverified", tip: `No clear login signal on ${b.name}. Click to re-check, or skip the check.` };
-  }
-  return { cls: "", tag: "", tip: `Connect ${b.name} — opens the board and verifies your session` };
+  /* Re-read the served list instead of only hiding the card here: an applied
+   * job is gone from the dashboard too, and never comes back on a fetch. */
+  await refresh();
+  return !!(r && r.ok);
 }
 
 /* ---------- render ---------- */
@@ -83,74 +120,15 @@ function renderStatus() {
     return;
   }
   statusEl.className = "";
-  const boards = (data && data.boards) || [];
-  const connected = boards.filter((b) => b.connected).length;
-  const pending = boards.filter((b) => !b.connected && b.session && b.session.pending).length;
   const jobs = (data && data.jobs) || [];
-  const fresh = jobs.filter((j) => j.fresh).length;
-  const bits = [`<b>${connected}</b> board${connected === 1 ? "" : "s"} connected`];
-  if (pending) bits.push(`<b>${pending}</b> verifying`);
-  bits.push(`<b>${jobs.length}</b> job${jobs.length === 1 ? "" : "s"}${fresh ? ` (<b>${fresh}</b> fresh)` : ""}`);
-  statusEl.innerHTML = bits.join(" · ");
-}
-
-function renderBoards() {
-  boardsEl.innerHTML = "";
-  if (!data || !Array.isArray(data.boards)) return;
-  const byId = new Map(data.boards.map((b) => [b.id, b]));
-  const ordered = [
-    ...data.boards.filter((b) => b.connected),
-    ...PINNED.map((id) => byId.get(id)).filter((b) => b && !b.connected),
-    ...data.boards.filter((b) => !b.connected && !PINNED.includes(b.id)),
-  ];
-  const shown = allBoards ? ordered : ordered.slice(0, Math.max(CHIP_PREVIEW, ordered.filter((b) => b.connected).length));
-  for (const b of shown) {
-    const st = boardState(b);
-    const wrap = document.createElement("span");
-    wrap.className = "bwrap";
-
-    const chip = document.createElement("button");
-    chip.className = "chip " + st.cls;
-    chip.title = st.tip;
-    chip.dataset.board = b.id;
-    chip.innerHTML = `<span class="dot"></span>${esc(b.name)}<span class="k">${esc(st.tag)}</span>`;
-    chip.addEventListener("click", () => chipClick(b, chip));
-    wrap.appendChild(chip);
-
-    if (b.connected) {
-      const off = document.createElement("button");
-      off.className = "x";
-      off.textContent = "×";
-      off.title = `Disconnect ${b.name} — its jobs disappear from this list`;
-      off.addEventListener("click", () => disconnect(b));
-      wrap.appendChild(off);
-    }
-
-    /* Ambiguous verdict: the board page showed no clear login signal. Never
-     * connect on silence — but offer the explicit override the dashboard has. */
-    if (!b.connected && b.session && b.session.unknown && b.session.at) {
-      const skip = document.createElement("button");
-      skip.className = "skip";
-      skip.textContent = "skip check";
-      skip.title = `Connect ${b.name} without verifying your session — recorded as your choice`;
-      skip.addEventListener("click", () => forceConnect(b));
-      wrap.appendChild(skip);
-    }
-    boardsEl.appendChild(wrap);
-  }
-  if (!allBoards && ordered.length > shown.length) {
-    const more = document.createElement("button");
-    more.className = "chip";
-    more.textContent = `+${ordered.length - shown.length} more`;
-    more.addEventListener("click", () => { allBoards = true; renderBoards(); });
-    boardsEl.appendChild(more);
-  } else if (allBoards && ordered.length > CHIP_PREVIEW) {
-    const less = document.createElement("button");
-    less.className = "chip";
-    less.textContent = "− fewer";
-    less.addEventListener("click", () => { allBoards = false; renderBoards(); });
-    boardsEl.appendChild(less);
-  }
+  const applied = (data && data.appliedJobs) || [];
+  const bar = data && data.minMatch;
+  statusEl.innerHTML = jobs.length
+    ? `<b>${jobs.length}</b> job${jobs.length === 1 ? "" : "s"} to apply to` +
+      (bar ? ` (≥<b>${bar}</b>% match)` : "") +
+      (applied.length ? ` · <b>${applied.length}</b> applied` : "")
+    : `No jobs at or above the match bar${bar ? ` (≥${bar}%)` : ""}` +
+      (applied.length ? ` — <b>${applied.length}</b> applied so far` : "");
 }
 
 function fact(text, cls) {
@@ -161,9 +139,7 @@ function fact(text, cls) {
 }
 
 function jobCard(j) {
-  const boardName = (data.boards.find((b) => b.id === j.board) || {}).name || j.board || "board";
-  const d = (data.decisions || {})[j.id] || {};
-  const approved = d.action === "approve" || d.action === "apply" || d.action === "applied";
+  const boardName = ((data.boards || []).find((b) => b.id === j.board) || {}).name || j.board || "board";
 
   const card = document.createElement("article");
   card.className = "job";
@@ -182,24 +158,6 @@ function jobCard(j) {
     fresh.className = "fresh";
     fresh.textContent = "⚡ fresh";
     top.appendChild(fresh);
-  }
-  if (d.status === "applied") {
-    const done = document.createElement("span");
-    done.className = "fresh";
-    done.textContent = "applied ✓";
-    top.appendChild(done);
-  } else if (d.status === "captcha" || d.status === "failed") {
-    const halt = document.createElement("span");
-    halt.className = "fresh";
-    halt.style.color = "#d29922";
-    halt.textContent = "halted — needs you";
-    top.appendChild(halt);
-  } else if (d.action === "apply") {
-    const queued = document.createElement("span");
-    queued.className = "fresh";
-    queued.style.color = "#a5d6ff";
-    queued.textContent = "queued";
-    top.appendChild(queued);
   }
   const match = document.createElement("span");
   match.className = "match";
@@ -234,20 +192,11 @@ function jobCard(j) {
   listed.textContent = stamp ? (/^\d+\s+\w+\s+ago$/i.test(stamp) ? `posted ${stamp}` : stamp) : "";
   foot.appendChild(listed);
 
-  const acts = document.createElement("span");
-  acts.className = "acts";
-  const approve = document.createElement("button");
-  approve.className = "mini" + (approved ? " ok" : "");
-  approve.textContent = approved ? "Approved ✓" : "Approve";
-  approve.title = approved ? "Remove approval" : "Approve this job (autopilot may fill & submit it)";
-  approve.addEventListener("click", (ev) => { ev.stopPropagation(); toggleApprove(j, approved); });
-  acts.appendChild(approve);
   const open = document.createElement("button");
-  open.className = "mini";
+  open.className = "open";
   open.textContent = "Open";
   open.addEventListener("click", (ev) => { ev.stopPropagation(); chrome.tabs.create({ url: j.url, active: true }); });
-  acts.appendChild(open);
-  foot.appendChild(acts);
+  foot.appendChild(open);
   card.appendChild(foot);
   return card;
 }
@@ -262,188 +211,30 @@ function renderJobs() {
     jobsEl.appendChild(p);
     return;
   }
-  const boards = (data && data.boards) || [];
   const jobs = ((data && data.jobs) || []).slice().sort((a, b) => (b.match || 0) - (a.match || 0));
   if (!jobs.length) {
     const p = document.createElement("p");
     p.className = "empty";
-    const anyConnected = boards.some((b) => b.connected);
-    p.innerHTML = anyConnected
-      ? "Connected, but no listings yet. Open a board's job search (click its chip) and scroll once — its cards are read automatically."
-      : "No board connected yet. Click a board above: it opens that board, checks whether you are <b>really</b> signed in, and fetches its jobs the moment the check passes.";
+    p.innerHTML = "Nothing to apply to. Lower the match % on the dashboard's profile page, " +
+      "or press <b>Fetch jobs</b> there to sweep your boards again — applied jobs never come back.";
     jobsEl.appendChild(p);
     return;
   }
-  for (const j of jobs.slice(0, 60)) jobsEl.appendChild(jobCard(j));
-}
-
-/* ---------- the agent actions ---------- */
-function renderCta() {
-  ctaEl.innerHTML = "";
-  if (offline || !data) return;
-  const connected = data.boards.filter((b) => b.connected);
-  /* approve + apply: a finished run leaves halted jobs queued (action "apply"),
-   * and the user must be able to send those again. Applied jobs never count. */
-  const approved = Object.entries(data.decisions || {})
-    .filter(([, d]) => d.action === "approve" || d.action === "apply").length;
-
-  const fetchAll = document.createElement("button");
-  fetchAll.textContent = connected.length ? "⇣ Fetch all jobs" : "⇣ Fetch all jobs (connect a board)";
-  fetchAll.title = "Walk each connected board's result pages and collect every matching job";
-  fetchAll.disabled = !connected.length;
-  fetchAll.addEventListener("click", () => fetchAllJobs(connected));
-  ctaEl.appendChild(fetchAll);
-
-  const apply = document.createElement("button");
-  apply.className = "go";
-  apply.textContent = approved ? `▶ Apply to approved (${approved})` : "▶ Apply to approved";
-  apply.title = approved
-    ? "The agent opens each approved job in turn, fills it and submits"
-    : "Approve a job card first — the agent only ever applies to jobs you approved";
-  apply.disabled = !approved;
-  apply.addEventListener("click", () => startApplyRun(approved));
-  ctaEl.appendChild(apply);
-}
-
-function renderRun() {
-  runEl.innerHTML = "";
-  const run = data && data.run;
-  if (!run || (!run.total && !run.done)) return;
-  const line = document.createElement("span");
-  if (run.done) {
-    line.innerHTML = `Run finished — <b>${run.applied}</b> applied, <b>${run.halted}</b> halted of <b>${run.total}</b>.`;
-  } else {
-    line.innerHTML = `Applying <b>${run.attempted}/${run.total}</b> · <b>${run.applied}</b> applied` +
-      `${run.halted ? ` · <b>${run.halted}</b> halted` : ""}`;
-  }
-  runEl.appendChild(line);
-  if (!run.done) {
-    const stop = document.createElement("button");
-    stop.textContent = "stop";
-    stop.title = "Stop the run after the current job";
-    stop.addEventListener("click", async () => {
-      await post("/api/apply/stop");
-      await refresh();
-    });
-    runEl.appendChild(stop);
-  }
-}
-
-async function fetchAllJobs(boards) {
-  if (!boards.length) return;
-  say(`<span class="k">Fetching all listings — up to 5 pages per board…</span>`);
-  for (const b of boards) {
-    await post(`/api/boards/${encodeURIComponent(b.id)}/sweep`, { pages: 5 });
-    try { await chrome.tabs.create({ url: b.searchUrl || b.loginUrl, active: false }); } catch {}
-  }
-  await refresh();
-}
-
-async function startApplyRun(approvedCount) {
-  if (!approvedCount) return;
-  const r = await post("/api/apply/start", { cap: 25, minMatch: 0 });
-  if (!r || r.error) {
-    say(`<span class="stop">${esc((r && r.error) || "dashboard not reachable")}</span>`);
-    return;
-  }
-  await refresh();
-  if (r.first && r.first.url) {
-    await chrome.tabs.create({ url: r.first.url, active: true });
-    say(`<span class="k">Run started — the agent applies in this tab, then opens the next job itself. ` +
-        `Leave the browser open; results land here as they come.</span>`);
-  }
+  for (const j of jobs.slice(0, MAX_CARDS)) jobsEl.appendChild(jobCard(j));
 }
 
 function render() {
   renderStatus();
-  renderBoards();
-  renderCta();
-  renderRun();
   renderJobs();
-}
-
-/* ---------- actions ---------- */
-async function chipClick(b) {
-  if (b.connected) {
-    /* Already connected — take me to the board's jobs so new listings get
-     * harvested (the content script reads them on load). */
-    await chrome.tabs.create({ url: b.searchUrl || b.loginUrl, active: true });
-    return;
-  }
-  /* A tab we opened for this board is still around (verifying, or waiting for
-   * a log in). Bring it forward instead of piling up duplicates, and reload it
-   * so the login check re-runs against the current session. */
-  const tabId = boardTabs.get(b.id);
-  if (tabId != null) {
-    const shown = await chrome.tabs.update(tabId, { active: true }).then(() => true).catch(() => false);
-    if (shown) {
-      await post(`/api/boards/${encodeURIComponent(b.id)}/connect`, { connected: true });
-      await chrome.tabs.reload(tabId).catch(() => {});
-      say(`<span class="k">${esc(b.name)} is open in that tab — log in there if you need to; ` +
-          `the session check runs again now.</span>`);
-      return;
-    }
-    boardTabs.delete(b.id);          // the user closed it
-  }
-  await startConnect(b);
-}
-
-async function startConnect(b) {
-  const r = await post(`/api/boards/${encodeURIComponent(b.id)}/connect`, { connected: true });
-  if (!r || r.error) {
-    say(`<span class="stop">${esc((r && r.error) || "dashboard not reachable")}</span>`);
-    return;
-  }
-  say(`<span class="k">Opening ${esc(b.name)} to verify your session…</span>`);
-  await openBoard(b);
-  await refresh();
-}
-
-async function openBoard(b) {
-  try {
-    const tab = await chrome.tabs.create({ url: b.searchUrl || b.loginUrl, active: false });
-    if (tab && tab.id != null) boardTabs.set(b.id, tab.id);
-  } catch (e) {
-    say(`<span class="stop">Could not open ${esc(b.name)}: ${esc(String(e && e.message || e))}</span>`);
-  }
-}
-
-async function disconnect(b) {
-  const r = await post(`/api/boards/${encodeURIComponent(b.id)}/connect`, { connected: false });
-  if (!r || r.error) {
-    say(`<span class="stop">${esc((r && r.error) || "dashboard not reachable")}</span>`);
-    return;
-  }
-  boardTabs.delete(b.id);
-  await refresh();
-}
-
-async function forceConnect(b) {
-  const r = await post(`/api/boards/${encodeURIComponent(b.id)}/connect`, { connected: true, force: true });
-  if (!r || r.error) {
-    say(`<span class="stop">${esc((r && r.error) || "dashboard not reachable")}</span>`);
-    return;
-  }
-  await refresh();
-}
-
-async function toggleApprove(j, approved) {
-  const r = await post(`/api/jobs/${j.id}/action`, { action: approved ? "deny" : "approve" });
-  if (!r || r.error) {
-    say(`<span class="stop">${esc((r && r.error) || "dashboard not reachable")}</span>`);
-    return;
-  }
-  data.decisions = r.decisions;
-  render();
 }
 
 /* ---------- refresh loop ---------- */
 async function refresh() {
   const d = await api("/api/bootstrap");
   if (!d || !Array.isArray(d.boards)) {
-    /* Only flip to offline if we had a working dashboard before, or never got
-     * one — a single failed poll must not blank a populated list. */
-    offline = true;
+    /* Only flip to offline if we never had data — a single failed poll must
+     * not blank a populated list. */
+    if (!data) offline = true;
     render();
     return;
   }
@@ -453,9 +244,11 @@ async function refresh() {
 }
 
 refresh();
-/* Poll while the popup is open: a background board tab reports its verdict and
- * harvests listings asynchronously, and the chips and cards must follow. */
+/* Poll while the popup is open: the moment a job is applied the dashboard
+ * stops serving it, and that card must leave this list too. Coming back to an
+ * open popup also refetches at once, so a tab switch never shows a stale card. */
 const poll = setInterval(refresh, 2500);
+window.addEventListener("focus", refresh);
 window.addEventListener("unload", () => clearInterval(poll));
 
 /* ---------- autopilot preference ---------- */
@@ -466,7 +259,7 @@ autoToggle.addEventListener("change", () => {
   chrome.storage.local.set({ autopilot: autoToggle.checked });
 });
 
-/* ---------- fill current page (unchanged engine contract) ---------- */
+/* ---------- fill current page ---------- */
 async function activeTab() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   return tab;
@@ -522,7 +315,12 @@ async function run(submit) {
         lines.push(`<span class="stop">${esc(m)}</span>`);
       }
     } else if (r.submitted) {
+      const target = matchJob(tab.url);
+      const recorded = await reportApplied(target, r.confirmation, tab.url);
       lines.push(`<span class="ok">Submitted ✓</span> ${r.confirmation ? `Confirmation: ${esc(r.confirmation)}` : ""}`);
+      lines.push(recorded
+        ? `<span class="k">Cleared from the dashboard and this list — it will not come back.</span>`
+        : `<span class="warn">Applied, but the dashboard did not record it (this page is not on the list, or the dashboard is down) — the job may stay listed.</span>`);
     } else {
       lines.push(`<span class="ok">Filled ${r.filled.length} fields.</span> Nothing submitted.`);
     }
@@ -556,7 +354,7 @@ async function run(submit) {
 }
 
 function esc(s) {
-  return String(s ?? "").replace(/[&<>\"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
 
 go.addEventListener("click", () => run(true));

@@ -35,7 +35,7 @@
 
   /* Only the two intents the dashboard legitimately has — anything else a page
    * or a compromised script posts is dropped rather than relayed to the worker. */
-  const ALLOWED = new Set(["apply:open"]);
+  const ALLOWED = new Set(["apply:open", "fetch:all"]);
 
   window.addEventListener("message", (e) => {
     if (e.source !== window) return;                 // not this page talking to itself
@@ -45,7 +45,7 @@
     if (!ALLOWED.has(m.type)) return;
     if (m.type === "apply:open" && (typeof m.url !== "string" || !/^https?:/i.test(m.url))) return;
     try {
-      chrome.runtime.sendMessage({ type: m.type, url: m.url });
+      chrome.runtime.sendMessage({ type: m.type });
     } catch { /* worker asleep — the user can open the job from the card */ }
   });
 })();

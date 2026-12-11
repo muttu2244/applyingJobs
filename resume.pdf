@@ -1,0 +1,506 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R 7 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 8 0 R >> >> /Contents 9 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 8 0 R >> >> /Contents 10 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 8 0 R >> >> /Contents 11 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 8 0 R >> >> /Contents 12 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 8 0 R >> >> /Contents 13 0 R >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+9 0 obj
+<< /Length 3009 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 760 Td
+(SHIVAYOGI MATH ) Tj
+T*
+(AI/ML | MLOps | FullStack  ) Tj
+T*
+(- muttu2244@gmail.com - +91-9900455663 - Bangalore ) Tj
+T*
+(- LinkedIn Profile - GitHub Portfolio ) Tj
+T*
+( ) Tj
+T*
+(PROFESSIONAL SUMMARY ) Tj
+T*
+(20+ years of technical expertise spanning development, cloud infrastructure, and AI/ML ) Tj
+T*
+(engineering. Specialized in building end-to-end automated solutions that bridge development, ) Tj
+T*
+(operations, and machine learning. Proven track record of implementing MLOps pipelines, ) Tj
+T*
+(deploying containerized applications on Kubernetes, and automating complex workflows across ) Tj
+T*
+(AWS, GCP, and Azure. Strong Python developer with hands-on experience in CI/CD,  ) Tj
+T*
+(frameworks, and production ML deployments. Recently completed intensive AI/ML upskilling ) Tj
+T*
+(with practical projects in NLP, computer vision, and generative AI. ) Tj
+T*
+(CORE COMPETENCIES ) Tj
+T*
+(Development: Python development frameworks, API, Java, FastAPI, Flask, Django, REST APIs, ) Tj
+T*
+(SQL, vector databases, data pipelines ) Tj
+T*
+(MLOps & Deployment: MLflow, DVC, ZenML, Kubernetes, Docker, CI/CD for ML, model ) Tj
+T*
+(monitoring, AWS SageMaker, EKS, CUDA ) Tj
+T*
+(AI/ML Engineering: TensorFlow, PyTorch, scikit-learn, LangChain, RAG systems, NLP \(BERT, ) Tj
+T*
+(GPT\), computer vision, AutoML, Agentic AI ) Tj
+T*
+(Cloud & DevOps: AWS \(EC2, S3, EKS, Lambda\), GCP, Azure, Terraform, GitHub Actions, ) Tj
+T*
+(containerization, microservices, Azure AI Foundry,  ) Tj
+T*
+(Domain Knowledge: IT development, security compliance, network monitoring, storage ) Tj
+T*
+(management, healthcare tech, disaster recovery ) Tj
+T*
+(PROFESSIONAL EXPERIENCE ) Tj
+T*
+(AI Architect | Streamline Healthcare | March 2026 | Bangalore ) Tj
+T*
+(Smartcare Assistant Platform  ) Tj
+T*
+(Summary: Designed and productionized an AI-enabled  platform that transforms ADO ) Tj
+T*
+(ticket and test data into ranked, actionable risk intelligence for engineering leadership. ) Tj
+T*
+(* ) Tj
+T*
+(Architected and shipped a production AI/ platform \(Python, FastAPI, Azure, Azure ) Tj
+T*
+(DevOps\) from monolith to a layered routes/services/repositories architecture, executing ) Tj
+T*
+(the migration with zero runtime disruption. ) Tj
+T*
+(* ) Tj
+T*
+(Built a predictive defect-risk pipeline \(XGBoost-based inference\) supporting Quick and ) Tj
+T*
+(End-to-End scoring modes, recurrence-candidate detection, and thresholded risk ) Tj
+T*
+(classification across tickets and module groups. ) Tj
+T*
+(* ) Tj
+T*
+(Engineered an ADO-integrated E2E workflow - MSP workbook ingestion  ) Tj
+T*
+(feature/module mapping  combined risk mapping  predictive scoring  ADO export ) Tj
+T*
+(- closing the loop from raw planning data to prioritized  action. ) Tj
+T*
+(* ) Tj
+T*
+(Delivered a RAG-style chat assistant with grounded, context-aware Q&A over uploaded ) Tj
+T*
+(documents and persistent session context. ) Tj
+T*
+(* ) Tj
+T*
+(Designed a framework-agnostic agentic orchestration layer, blending deterministic ) Tj
+T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 2704 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 760 Td
+(retrieval/rules with LLM reasoning - built without dependency on LangChain/AutoGen ) Tj
+T*
+(scaffolding. ) Tj
+T*
+() Tj
+T*
+(* ) Tj
+T*
+(Built leadership-facing UX: AI-driven risk filtering, real-time KPI recalculation, paginated ) Tj
+T*
+(views, and CSV export for executive reporting. ) Tj
+T*
+(* ) Tj
+T*
+(Hardened operational reliability with startup/runtime validation and automated recovery ) Tj
+T*
+(for environment/config dependencies. ) Tj
+T*
+(* ) Tj
+T*
+(Presented recurring end-to-end demos to leadership, translating technical architecture ) Tj
+T*
+(into executive-level impact narratives. ) Tj
+T*
+(* ) Tj
+T*
+(Bug-to-test traceability engine mapping predicted defects to ADO test plans/cases with ) Tj
+T*
+(automated gap detection; missing-test generation via dual Keyword \(deterministic\) and ) Tj
+T*
+(Free Text \(AI-assisted\) modes. ) Tj
+T*
+(Impact ) Tj
+T*
+(* ) Tj
+T*
+(Cut  analysis time by converting raw ticket/module signals into ranked, exportable risk ) Tj
+T*
+(candidate lists. ) Tj
+T*
+(* ) Tj
+T*
+(Improved leadership review velocity via filter-aware KPIs and paginated risk dashboards. ) Tj
+T*
+(* ) Tj
+T*
+(Increased platform maintainability by refactoring monolithic handlers into a modular, ) Tj
+T*
+(layered API architecture. ) Tj
+T*
+(Tech Stack: Python, FastAPI, Pydantic, asyncio, Azure DevOps API, Azure AI/LLM ) Tj
+T*
+(integration, XGBoost, Excel/CSV data pipelines, Git branching workflows ) Tj
+T*
+(Legacy Modernization & HIPAA-Compliant Platform \(Multi-Agent AI System\) ) Tj
+T*
+(Summary: Engineered a 6-agent autonomous modernization pipeline and a HIPAA-) Tj
+T*
+(compliant  assistant on Azure AI Foundry - applying agent harness design, context ) Tj
+T*
+(and graph engineering, and RAG to cut legacy conversion time by 95%+ while enforcing ) Tj
+T*
+(zero-PHI-exposure to external LLMs. ) Tj
+T*
+(* ) Tj
+T*
+(Designed a 6-agent orchestration graph \(LangGraph/AutoGen\) with explicit state ) Tj
+T*
+(transitions, retry/fallback loops, and role-scoped tool access - converting .NET 4.8  ) Tj
+T*
+(.NET Core 8 + Angular modules in <3 days vs. 8-12 weeks manually, across 275 ) Tj
+T*
+(modules. ) Tj
+T*
+(* ) Tj
+T*
+(Built per-agent context pipelines \(requirements extraction, reverse-engineered ) Tj
+T*
+(schema/business logic, migration constraints\) to keep each agent's working context ) Tj
+T*
+(minimal, relevant, and token-efficient across long-running tasks. ) Tj
+T*
+(* ) Tj
+T*
+(Implemented deterministic control loops governing agent handoffs \(requirements  ) Tj
+T*
+(reverse engineering  DB migration planning  codegen  test generation  Test ) Tj
+T*
+(case generation\), with checkpointing to resume failed stages without full re-runs. ) Tj
+T*
+(* ) Tj
+T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Length 2830 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 760 Td
+(Integrated Azure AI Search-based retrieval to ground code generation and test creation ) Tj
+T*
+(in actual legacy codebase context, reducing hallucinated logic in generated .NET ) Tj
+T*
+(Core/Angular code. ) Tj
+T*
+(* ) Tj
+T*
+(Built automated eval harnesses scoring generated code \(compile success, test-pass ) Tj
+T*
+(rate, xUnit/Jest coverage\) and Test test cases \(ADO-format compliance, 80-100 ) Tj
+T*
+(cases/module\) before human review. ) Tj
+T*
+(* ) Tj
+T*
+(Instrumented full pipeline tracing via Application Insights - per-agent latency, token ) Tj
+T*
+(usage, failure points, and HIPAA-compliant audit logging across every LLM call. ) Tj
+T*
+(* ) Tj
+T*
+(Built a zero-trust PHI sanitization gate \(Microsoft Presidio + SHA-256 deterministic ) Tj
+T*
+(masking\) - pre-call and post-call sanitization on every LLM interaction - achieving ) Tj
+T*
+(zero PHI exposure to GPT-4o/Claude Opus 4.6. ) Tj
+T*
+(* ) Tj
+T*
+(Deployed on Azure AI Foundry with shared infrastructure - APIM, Entra ID RBAC, Key ) Tj
+T*
+(Vault, Redis Cache - containerized \(Docker\) on Azure Container Apps via Azure ) Tj
+T*
+(DevOps CI/CD with zero-downtime rolling deploys. ) Tj
+T*
+(* ) Tj
+T*
+(Architected 3  features to run AI-independent from Day 1, with 4 AI-driven features ) Tj
+T*
+(engineered for zero-rework activation on Foundry access approval. ) Tj
+T*
+() Tj
+T*
+(Impact ) Tj
+T*
+(* ) Tj
+T*
+(95%+ reduction in legacy modernization time \(8-12 weeks  <3 days/module\) across ) Tj
+T*
+(275 modules. ) Tj
+T*
+(* ) Tj
+T*
+(Zero PHI exposure to external models via dual-layer sanitization, verified through ) Tj
+T*
+(automated evals. ) Tj
+T*
+(* ) Tj
+T*
+(Full pipeline observability enabling failure isolation to individual agent stages rather than ) Tj
+T*
+(whole-run debugging. ) Tj
+T*
+(Tech Stack: LangGraph, AutoGen, Azure AI Foundry, GPT-4o, Claude Opus 4.6, Azure AI ) Tj
+T*
+(Search \(RAG\), Microsoft Presidio, Application Insights, Azure APIM, Entra ID, Key Vault, Redis, ) Tj
+T*
+(.NET Core 8, Angular, EF Core, xUnit, Jest, Docker, Azure Container Apps, Azure DevOps ) Tj
+T*
+(CI/CD ) Tj
+T*
+(Senior Lead - AI/ML  ) Tj
+T*
+(Kyndryl | Oct 2020 -  Dec 2025 | Bangalore ) Tj
+T*
+(* Architected and deployed multi-agent AI compliance system monitoring 50+ AWS accounts, ) Tj
+T*
+(reducing false positives from 34% to 2% and remediation time from 8.3 days to 2.1 hours, ) Tj
+T*
+(saving $1.2M annually ) Tj
+T*
+(* Built end-to-end MLOps pipelines using Terraform, ZenML, and Kubernetes for automated ) Tj
+T*
+(model training and deployment across Dev/QA/Prod environments ) Tj
+T*
+(* Developed BERT-based IT ticket classification achieving more than 90% accuracy with ) Tj
+T*
+(FastAPI deployment and Prometheus/Grafana monitoring ) Tj
+T*
+(* Implemented cloud-native CI/CD using GitHub Actions for containerized applications on AWS ) Tj
+T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Length 2944 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 760 Td
+(EKS with auto-scaling and Route 53 DNS development ) Tj
+T*
+(* Designed NLP-driven service desk development reducing ticket resolution time by 40% ) Tj
+T*
+(using Fasttext, Kubernetes, and AWS infrastructure. ) Tj
+T*
+(* Processed 15M+ compliance signals daily using Kafka, PostgreSQL, and LLMs with ) Tj
+T*
+(complete audit trail implementation ) Tj
+T*
+(* Automation development for end-to-end deployment of Resiliency Orchestration, an ) Tj
+T*
+(enterprise disaster recovery and business continuity platform managing failover operations ) Tj
+T*
+(across distributed multi-site infrastructure ) Tj
+T*
+(Staff Engineer - development & Security ) Tj
+T*
+(McAfee | Oct 2017 - Mar 2020 | Bangalore ) Tj
+T*
+(* Built Enterprise Connector and Data Loss Prevention solutions with integrated AI/ML pipelines ) Tj
+T*
+(for anomaly detection ) Tj
+T*
+(* Automated ML workflows using  MLflow, and DVC with Kubernetes-based ) Tj
+T*
+(deployments ) Tj
+T*
+(* Designed scalable data ingestion pipelines on AWS and GCP for real-time security event ) Tj
+T*
+(processing ) Tj
+T*
+(* Implemented automated  frameworks for security product validation across multiple cloud ) Tj
+T*
+(platforms ) Tj
+T*
+(* Developed tokenization/detokenization features for PII protection with Active Directory and ) Tj
+T*
+(SIEM integration ) Tj
+T*
+(* Deployed Docker/Kubernetes-based microservices architecture for enterprise cloud security ) Tj
+T*
+(solutions ) Tj
+T*
+( ) Tj
+T*
+() Tj
+T*
+(Architect - Healthcare & development ) Tj
+T*
+(Wipro | Sep 2014 - Sep 2017 | Bangalore ) Tj
+T*
+(* Architected BioPDigitalPlatform for Merck including Recipe Editor, Recipe Loader, and Recipe ) Tj
+T*
+(Executor components ) Tj
+T*
+(* Built EMR connectivity solutions adhering to HL7 v2.5.1 standards with HL7 message ) Tj
+T*
+(formatting \(ORM, ORU, ADT, SIU\) ) Tj
+T*
+(* Implemented CNN models \(YOLO, DeepLab\) for medical image classification and analysis ) Tj
+T*
+(* Automated deployment pipelines using GitHub Actions and Docker for healthcare applications ) Tj
+T*
+(* Developed HIPAA-compliant development frameworks for healthcare systems with XML-to-) Tj
+T*
+(HL7 conversion ) Tj
+T*
+(* Created REST-based microservices using Python Flask/Django for healthcare data ) Tj
+T*
+(management ) Tj
+T*
+(Senior Engineer - platform ) Tj
+T*
+(Zynga | Apr 2011 - Aug 2014 | Bangalore ) Tj
+T*
+(* Developed Zynga Mobile development Platform with scalable plugin architecture ) Tj
+T*
+(supporting multiple external services ) Tj
+T*
+(* Built comprehensive development frameworks for SSX circuit-based device managing ) Tj
+T*
+(large- scale subscriber sessions ) Tj
+T*
+(* Implemented performance  and monitoring solutions for mobile gaming infrastructure ) Tj
+T*
+(* Developed REST web service microservices with Ansible scripts for deployment development ) Tj
+T*
+(* Created integration platform for third-party services with DAPI layer plugins \(Player ID, Game) Tj
+T*
+(Storage, Graphs\) ) Tj
+T*
+ET
+endstream
+endobj
+13 0 obj
+<< /Length 1395 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+50 760 Td
+(Senior Engineer - Development & Tools ) Tj
+T*
+(HP \(2007-2011\) & Mindtree \(2004-2007\) ) Tj
+T*
+(* HP: Developed MetricsSPI reporting tool for network performance analytics with NNM ) Tj
+T*
+(integration for data analysis, aggregation, and trend visualization ) Tj
+T*
+(* HP: Designed and tested firmware for HP Calculators including financial and probability ) Tj
+T*
+(calculation features ) Tj
+T*
+(* HP: Built development frameworks for SSX IP circuit-based device with features ) Tj
+T*
+(including VLAN, OSPF, SNMP, BGP ) Tj
+T*
+(* Mindtree: Built Storage Management Engine \(SME\) for Symantec enabling incremental ) Tj
+T*
+(backups and disaster recovery across Windows/Linux file systems ) Tj
+T*
+(* Mindtree: Developed MAX network management tool for heterogeneous IT infrastructure ) Tj
+T*
+(monitoring with SNMP data collection, alarm management, and syslog integration ) Tj
+T*
+(* Mindtree: Implemented comprehensive monitoring for memory, network, CPU utilization, and ) Tj
+T*
+(website response time with notification and escalation workflows ) Tj
+T*
+(EDUCATION & CERTIFICATIONS ) Tj
+T*
+(* AI/ML Ops Certification - Indian Institute of Science, Bangalore \(2024\) ) Tj
+T*
+(* MCA \(Computer Applications\) - VTU/BMSCE, Bangalore \(2003\) ) Tj
+T*
+(* PGDBA - Symbiosis Institute Pune\(2012\) ) Tj
+T*
+(* Scaled Agile Framework Certified ) Tj
+T*
+( ) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000139 00000 n 
+0000000265 00000 n 
+0000000392 00000 n 
+0000000519 00000 n 
+0000000646 00000 n 
+0000000773 00000 n 
+0000000843 00000 n 
+0000003903 00000 n 
+0000006659 00000 n 
+0000009541 00000 n 
+0000012537 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+13984
+%%EOF

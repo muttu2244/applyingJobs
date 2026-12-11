@@ -91,7 +91,7 @@ const boot = async () => (await req("GET", "/api/bootstrap")).body;
       job_title: `SYNTHETIC ${id} listing`,
       job_detail_url: `https://www.${id === "geeksforgeeks" ? "geeksforgeeks.org" : id + ".example-never"}/jobs/1`,
       company_name: "SynthCo", company_location: "Bengaluru",
-      job_listed: "today", score: 30, hits: ["python"],
+      job_listed: "today", score: 32, hits: ["python"],
     }));
     /* proper URLs that boardOf() maps: one real-shaped URL per board */
     const hostFor = {
@@ -117,7 +117,7 @@ const boot = async () => (await req("GET", "/api/bootstrap")).body;
       job_title: "SYNTHETIC unknown-host listing",
       job_detail_url: "https://totally-unknown-board.example/jobs/1",
       company_name: "NoBoard Inc", company_location: "Remote",
-      job_listed: "today", score: 30, hits: ["python"],
+      job_listed: "today", score: 32, hits: ["python"],
     });
     fs.writeFileSync(RANKED, JSON.stringify(originalRanked.concat(extra), null, 1));
 

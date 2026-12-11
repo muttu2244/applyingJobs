@@ -43,11 +43,35 @@ function goto(step) {
   if (step === "apply") renderTimeline();
 }
 
-document.addEventListener("click", (e) => {
+document.addEventListener("click", async (e) => {
   const stepBtn = e.target.closest(".step");
   if (stepBtn) return goto(stepBtn.dataset.step);
   const gotoBtn = e.target.closest("[data-goto]");
-  if (gotoBtn) return goto(gotoBtn.dataset.goto);
+  if (!gotoBtn) return;
+  /* "Fetch jobs matching my CV" — ask the extension to sweep every connected
+     board (it opens the board tabs and harvests fresh listings), then refresh. */
+  if (gotoBtn.id === "btn-fetch-jobs") {
+    try {
+      if (document.documentElement.hasAttribute("data-job-agent-ext")) {
+        window.postMessage({ source: "job-agent-dashboard", type: "fetch:all" }, location.origin);
+      } else {
+        const boards = (DATA.boards || []).filter((b) => b.connected);
+        await Promise.all(boards.map((b) =>
+          fetch(`/api/boards/${b.id}/sweep`, {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ pages: 5 }),
+          }).catch(() => null)
+        ));
+      }
+      /* Give the extension a moment to open tabs + harvest, then refresh. */
+      await new Promise((r) => setTimeout(r, 1500));
+      const b = await fetch("/api/bootstrap", { cache: "no-store" }).then((r) => r.json());
+      DATA.jobs = b.jobs; DATA.appliedJobs = b.appliedJobs; DATA.decisions = b.decisions;
+      DATA.log = b.log; DATA.run = b.run; DATA.profile = b.profile; DATA.boards = b.boards;
+      renderJobs(); updateStats();
+    } catch {}
+  }
+  goto(gotoBtn.dataset.goto);
 });
 
 /* ---------- step 1: profile ---------- */
@@ -57,7 +81,17 @@ function renderProfile() {
   $("#f-email").value = p.email;
   $("#f-phone").value = p.phone;
   $("#f-location").value = p.location;
+  /* The one match bar: picked here, stored by the server, applied to every
+   * fetch and every list this page shows. */
+  if ($("#f-minmatch")) $("#f-minmatch").value = String(DATA.minMatch ?? 90);
   $("#role-chips").innerHTML = p.targetRoles.map((r) => `<span class="chip">${esc(r)}</span>`).join("");
+
+  // Restore previously selected resume from localStorage.
+  const savedResume = localStorage.getItem("jobagent.resumeName");
+  if (savedResume) {
+    $("#resume-pill").textContent = `📄 ${savedResume}`;
+    $("#resume-status").textContent = "✓ selected";
+  }
 
   // Fill pack: count ready values, list the questions the agent must ask.
   const f = DATA.fill;
@@ -270,7 +304,22 @@ async function kickQueue() {
 }
 
 $("#card-search")?.addEventListener("input", renderCards);
-$("#card-minmatch")?.addEventListener("change", renderCards);
+
+/* Match bar changed on the profile page: save it, then reload the list — the
+ * server drops every job below the new bar, and the extension's next fetch
+ * stores only jobs that pass it. */
+$("#f-minmatch")?.addEventListener("change", async (e) => {
+  const minMatch = Number(e.target.value);
+  try {
+    const r = await post("/api/settings", { minMatch });
+    if (!r || r.minMatch == null) return;
+    const b = await api("/api/bootstrap");
+    DATA = b;
+    POLL_SIG = dataSig(b);
+    renderCards();
+    renderJobs();
+  } catch {}
+});
 
 /* Apply → the whole application happens behind the scenes. The click only
  * queues the job (decision "apply") and asks the engine for a turn; from there
@@ -333,6 +382,7 @@ function jobRow(j) {
     </div>
     <div class="job-actions">
       <a class="btn small" href="${esc(j.url)}" target="_blank" rel="noopener">Open ↗</a>
+      <button class="btn small" data-mark-applied="${j.id}" title="Mark this job as applied (e.g. you applied on the board directly)">✓ mark applied</button>
       <button class="btn small ${d?.action === "approve" || d?.action === "apply" || d?.action === "applied" ? "ok" : ""}" data-quick-approve="${j.id}">
         ${d?.action === "applied" ? "✓ applied" : d?.action === "apply" ? "⏳ queued" : d?.action === "approve" ? "✓ approved" : "+ approve"}
       </button>
@@ -356,7 +406,6 @@ function renderJobs() {
 }
 
 $("#job-search")?.addEventListener("input", renderJobs);
-$("#job-minmatch")?.addEventListener("change", renderJobs);
 
 document.addEventListener("click", async (e) => {
   const btn = e.target.closest("[data-quick-approve]");
@@ -368,6 +417,21 @@ document.addEventListener("click", async (e) => {
   DATA.decisions = res.decisions;
   DATA.log = res.log;
   renderJobs();
+});
+
+document.addEventListener("click", async (e) => {
+  const btn = e.target.closest("[data-mark-applied]");
+  if (!btn) return;
+  const id = btn.dataset.markApplied;
+  const res = await post(`/api/jobs/${id}/report`, { status: "applied", confirmation: "Marked applied in UI" });
+  if (res && res.decisions) { DATA.decisions = res.decisions; DATA.log = res.log; }
+  // Reload bootstrap so the card leaves the list and appliedJobs updates.
+  try {
+    const b = await fetch("/api/bootstrap", { cache: "no-store" }).then((r) => r.json());
+    DATA.jobs = b.jobs; DATA.appliedJobs = b.appliedJobs; DATA.decisions = b.decisions; DATA.log = b.log; DATA.run = b.run;
+  } catch {}
+  renderJobs();
+  updateStats();
 });
 
 /* ---------- step 4: approval queue ---------- */
@@ -619,6 +683,20 @@ async function queueWatchdog() {
   }
 }
 setInterval(queueWatchdog, 10000);
+
+/* ---------- resume picker ---------- */
+document.addEventListener("change", (e) => {
+  if (e.target && e.target.id === "resume-file") {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    $("#resume-pill").textContent = `📄 ${file.name}`;
+    $("#resume-status").textContent = "✓ selected";
+    $("#resume-hint").textContent = `${(file.size / 1024).toFixed(1)} KB · ${file.name}`;
+    localStorage.setItem("jobagent.resumeName", file.name);
+    // Persist to autofill pack via server (best-effort, no-op if endpoint missing).
+    fetch("/api/resume", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: file.name }) }).catch(() => {});
+  }
+});
 
 /* ---------- boot ---------- */
 (async function boot() {

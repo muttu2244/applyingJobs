@@ -4,3 +4,6 @@ frame_*.png
 .freebuff/
 node_modules/
 *.log
+.cloud-attachments
+.git
+

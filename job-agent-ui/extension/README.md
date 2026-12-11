@@ -11,7 +11,7 @@ multi-step forms, and **submits the application for you**.
 1. Open `chrome://extensions` in Chrome.
 2. Turn on **Developer mode** (top-right toggle).
 3. Click **Load unpacked** and pick *this* folder (`job-agent-ui/extension`).
-4. Pin "My Job Agent — Apply Agent" to the toolbar (the card shows    **Version 2.12.4** — if it doesn't, click reload ⟳ on the card).
+4. Pin "My Job Agent — Apply Agent" to the toolbar (the card shows    **Version 2.15.0** — if it doesn't, click reload ⟳ on the card).
 5. Reload any job tabs opened *before* the update — a tab keeps the engine it
    loaded with until the page is refreshed (the popup shows `engine vX.Y.Z`
    so you can see which build answered).

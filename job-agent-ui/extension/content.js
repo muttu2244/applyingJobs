@@ -959,6 +959,11 @@
 
   async function run(opts) {
     const wantSubmit = !!(opts && opts.submit);
+    /* Handoff mode: on boards other than LinkedIn, never auto-submit — a
+     * rejected/partial application is worse than a manual one. Fill every
+     * reachable step, then stop for human review. */
+    const _boardId = boardIdOfHost(location.hostname);
+    const handoff = wantSubmit && _boardId !== null && _boardId !== "linkedin";
 
     if (dismissConsent()) await sleep(jitter(700));   // cookie wall: no form until it unmounts
 
@@ -1186,6 +1191,22 @@
       if (captchaPresent()) {
         return { ok: false, reason: "captcha", filled: acc.done, failed: acc.failed, openQuestions: acc.open,
           message: "A CAPTCHA appeared before submit — stopping." };
+      }
+
+      if (handoff) {
+        return {
+          ok: true,
+          filled: acc.done,
+          failed: acc.failed,
+          openQuestions: acc.open,
+          submitted: false,
+          handoff: true,
+          note: `Filled ${acc.done.length} field(s) on ${location.host} — review and submit yourself.`,
+          message: `Handoff (manual review required): filled ${acc.done.length} field(s) on ${location.host}; ` +
+            `submit was not clicked. ` +
+            (acc.open.length ? `Open questions: ${acc.open.join(", ")}. ` : "") +
+            `Review the tab and submit yourself.`,
+        };
       }
 
       const beforeUrl = location.href;

@@ -87,8 +87,8 @@ const harvest = (board, jobs) => req("POST", "/api/harvest", { board, jobs });
     const J1 = "https://www.naukri.com/mlops-engineer-acme-1234567890?n=100&src=homepage";
     const J2 = "https://www.naukri.com/python-ml-engineer-beta-9876543210";
     r = await harvest("naukri", [
-      { title: "Senior MLOps Engineer", company: "Acme", location: "Bengaluru", url: J1 },
-      { title: "Python ML Engineer", company: "Beta", location: "India", url: J2 },
+      { title: "Senior AI Architect MLOps LLM GenAI Kubernetes Docker AWS", company: "Acme", location: "Bengaluru", url: J1 },
+      { title: "Senior ML Engineer Python PyTorch LLM GenAI Docker Kubernetes", company: "Beta", location: "Bengaluru", url: J2 },
       { title: "Dup with tracking params", company: "Acme", location: "Bengaluru", url: "https://www.naukri.com/mlops-engineer-acme-1234567890?n=999&src=widget" },
       { title: "Smuggled LinkedIn role", company: "Sneaky", location: "Remote", url: "https://www.linkedin.com/jobs/view/smuggled-999" },
       { title: "", company: "NoTitle", location: "", url: "https://www.naukri.com/no-title-1111222233" },
@@ -123,12 +123,25 @@ const harvest = (board, jobs) => req("POST", "/api/harvest", { board, jobs });
 
     /* --- 4. re-fetch dedupes, reports honestly --- */
     r = await harvest("naukri", [
-      { title: "Senior MLOps Engineer", company: "Acme", location: "Bengaluru", url: J1.replace("src=homepage", "src=widget") },
-      { title: "Principal AI Architect", company: "Gamma", location: "Pune", url: "https://www.naukri.com/principal-ai-architect-gamma-5555666677" },
+      { title: "Senior AI Architect MLOps LLM GenAI Kubernetes Docker AWS", company: "Acme", location: "Bengaluru", url: J1.replace("src=homepage", "src=widget") },
+      { title: "Principal AI Architect MLOps LLM GenAI Kubernetes Docker AWS", company: "Gamma", location: "Bengaluru", url: "https://www.naukri.com/principal-ai-architect-gamma-5555666677" },
     ]);
     check("re-fetch adds only the genuinely new job", r.body.added === 1 && r.body.skipped === 1, r.body);
     b = (await req("GET", "/api/bootstrap")).body;
     check("bootstrap now serves 3 unique fresh jobs", b.jobs.filter((j) => j.fresh).length === 3, b.jobs.filter((j) => j.fresh).length);
+
+    /* --- 4b. the place rule: a job in another Indian city is stored, never
+     * served. The user takes Bengaluru, abroad or remote only. --- */
+    r = await harvest("naukri", [
+      { title: "Senior AI Architect MLOps LLM GenAI Kubernetes Docker AWS", company: "Delta", location: "Pune", url: "https://www.naukri.com/pune-only-delta-7777888899" },
+    ]);
+    check("the fetch still stores an out-of-place job", r.body.added === 1, r.body);
+    b = (await req("GET", "/api/bootstrap")).body;
+    check("an out-of-place job is not served (Bengaluru or abroad only)",
+      !b.jobs.some((j) => j.company === "Delta"), b.jobs.filter((j) => j.company === "Delta"));
+    check("every served fresh job is Bengaluru or remote",
+      b.jobs.filter((j) => j.fresh).every((j) => /bengaluru|bangalore|remote/i.test(j.location)),
+      b.jobs.filter((j) => j.fresh).map((j) => j.location));
 
     /* --- 5. the unselected-board case the user actually hit --- */
     r = await harvest("linkedin", [

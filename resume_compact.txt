@@ -1,0 +1,38 @@
+SHIVAYOGI MATH 
+AI/ML | MLOps | FullStack  
+■ muttu2244@gmail.com ■ +91-9900455663 ■ Bangalore 
+■ LinkedIn Profile ■ GitHub Portfolio 
+ 
+PROFESSIONAL SUMMARY 
+20+ years of technical expertise spanning development, cloud infrastructure, and AI/ML 
+engineering. Specialized in building end-to-end automated solutions that bridge development, 
+operations, and machine learning. Proven track record of implementing MLOps pipelines, 
+deploying containerized applications on Kubernetes, and automating complex workflows across 
+AWS, GCP, and Azure. Strong Python developer with hands-on experience in CI/CD,  
+frameworks, and production ML deployments. Recently completed intensive AI/ML upskilling 
+with practical projects in NLP, computer vision, and generative AI. 
+CORE COMPETENCIES 
+Development: Python development frameworks, API, Java, FastAPI, Flask, Django, REST APIs, 
+SQL, vector databases, data pipelines 
+MLOps & Deployment: MLflow, DVC, ZenML, Kubernetes, Docker, CI/CD for ML, model 
+monitoring, AWS SageMaker, EKS, CUDA 
+AI/ML Engineering: TensorFlow, PyTorch, scikit-learn, LangChain, RAG systems, NLP (BERT, 
+GPT), computer vision, AutoML, Agentic AI 
+Cloud & DevOps: AWS (EC2, S3, EKS, Lambda), GCP, Azure, Terraform, GitHub Actions, 
+containerization, microservices, Azure AI Foundry,  
+Domain Knowledge: IT development, security compliance, network monitoring, storage 
+management, healthcare tech, disaster recovery 
+PROFESSIONAL EXPERIENCE 
+AI Architect | Streamline Healthcare | March 2026 | Bangalore 
+Smartcare Assistant Platform  
+Summary: Designed and productionized an AI-enabled  platform that transforms ADO 
+ticket and test data into ranked, actionable risk intelligence for engineering leadership. 
+• 
+Architected and shipped a production AI/ platform (Python, FastAPI, Azure, Azure 
+DevOps) from monolith to a layered routes/services/repositories architecture, executing 
+the migration with zero runtime disruption. 
+• 
+Built a predictive defect-risk pipeline (XGBoost-based inference) supporting Quick and 
+End-to-End scoring modes, recurrence-candidate detection, and thresholded risk 
+classification across tickets and module groups. 
+• 

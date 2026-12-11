@@ -97,7 +97,7 @@ code { background: #0d1424; padding: 1px 5px; border-radius: 5px; color: var(--a
 
 .form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .form label { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--muted); }
-.form input {
+.form input, .form select {
   background: #0d1424; border: 1px solid var(--line); border-radius: 9px;
   padding: 9px 11px; color: var(--text); font-size: 13.5px;
 }
@@ -244,3 +244,20 @@ code { background: #0d1424; padding: 1px 5px; border-radius: 5px; color: var(--a
 .run-line{margin-bottom:10px;padding:9px 12px;border:1px solid #2ea04355;border-radius:8px;
           background:#12261a;color:#c9d1d9;font-size:13px}
 .run-line b{color:#7ee787}
+
+/* ---- Disabled on UI (Match %, Approve, Apply & Digest) ----
+   Code is retained; these are hidden from the UI per user request. */
+button[data-step="match"],
+button[data-step="approve"],
+button[data-step="apply"],
+#panel-match,
+#panel-approve,
+#panel-apply,
+button[data-goto="match"],
+button[data-goto="approve"],
+button[data-goto="apply"],
+#card-minmatch,
+button[data-quick-approve],
+.job .meter {
+  display: none !important;
+}

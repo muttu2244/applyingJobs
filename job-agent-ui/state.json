@@ -10,7 +10,7 @@
       "loginUrl": "https://www.linkedin.com/login",
       "session": {
         "ok": true,
-        "at": 1792928242244,
+        "at": 1796807668435,
         "pending": false,
         "pendingAt": null,
         "detail": "{\"in\":true,\"out\":false,\"form\":false}"
@@ -23,16 +23,30 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://www.indeed.com/account/login"
+      "loginUrl": "https://www.indeed.com/account/login",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "naukri",
       "name": "Naukri",
       "kind": "cookie-session",
-      "connected": false,
+      "connected": true,
       "note": "Applies via your browser session (cookie import). Approved jobs are filled and submitted by the extension's autopilot.",
       "jobs": 0,
-      "loginUrl": "https://www.naukri.com/mnjuser/login"
+      "loginUrl": "https://www.naukri.com/mnjuser/login",
+      "session": {
+        "ok": true,
+        "at": 1796807647115,
+        "pending": false,
+        "pendingAt": null,
+        "detail": "{\"in\":true,\"out\":false,\"form\":false}"
+      }
     },
     {
       "id": "foundit",
@@ -41,7 +55,14 @@
       "connected": false,
       "note": "Applies via your browser session (cookie import). Approved jobs are filled and submitted by the extension's autopilot.",
       "jobs": 0,
-      "loginUrl": "https://www.foundit.in/srp/login"
+      "loginUrl": "https://www.foundit.in/srp/login",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "hirist",
@@ -50,7 +71,14 @@
       "connected": false,
       "note": "Applies via your browser session (cookie import). Approved jobs are filled and submitted by the extension's autopilot.",
       "jobs": 0,
-      "loginUrl": "https://www.hirist.tech/login"
+      "loginUrl": "https://www.hirist.tech/login",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": true,
+        "pendingAt": 1796394819270,
+        "detail": ""
+      }
     },
     {
       "id": "instahyre",
@@ -59,7 +87,14 @@
       "connected": false,
       "note": "Applies via your browser session (cookie import). Approved jobs are filled and submitted by the extension's autopilot.",
       "jobs": 0,
-      "loginUrl": "https://www.instahyre.com/login/"
+      "loginUrl": "https://www.instahyre.com/login/",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "wellfound",
@@ -68,7 +103,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://wellfound.com/login"
+      "loginUrl": "https://wellfound.com/login",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "cutshort",
@@ -77,7 +119,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://cutshort.io/"
+      "loginUrl": "https://cutshort.io/",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "tophire",
@@ -86,7 +135,14 @@
       "connected": false,
       "note": "Profile-based — TopHire has no per-job listings; companies review your profile and reach out. The extension still fills its sign-up and profile forms.",
       "jobs": 0,
-      "loginUrl": "https://tophire.co/"
+      "loginUrl": "https://tophire.co/",
+      "session": {
+        "ok": false,
+        "at": 1796394835167,
+        "pending": false,
+        "pendingAt": null,
+        "detail": "{\"in\":false,\"out\":true,\"form\":false}"
+      }
     },
     {
       "id": "internshala",
@@ -95,7 +151,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://internshala.com/login"
+      "loginUrl": "https://internshala.com/login",
+      "session": {
+        "ok": null,
+        "at": 1796394868077,
+        "pending": true,
+        "pendingAt": 1796394825818,
+        "detail": "no clear login signal on the page"
+      }
     },
     {
       "id": "unstop",
@@ -104,7 +167,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://unstop.com/login"
+      "loginUrl": "https://unstop.com/login",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "glassdoor",
@@ -113,7 +183,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://www.glassdoor.com/Jobs/"
+      "loginUrl": "https://www.glassdoor.com/Jobs/",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "leetcode",
@@ -122,7 +199,14 @@
       "connected": false,
       "note": "Session-gated — LeetCode's job board has no apply API. The extension applies through your logged-in browser session.",
       "jobs": 0,
-      "loginUrl": "https://leetcode.com/accounts/login/"
+      "loginUrl": "https://leetcode.com/accounts/login/",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": true,
+        "pendingAt": 1796394839026,
+        "detail": ""
+      }
     },
     {
       "id": "geeksforgeeks",
@@ -131,7 +215,14 @@
       "connected": false,
       "note": "Session-gated — GfG Get Hired has no apply API. The extension applies through your logged-in browser session.",
       "jobs": 0,
-      "loginUrl": "https://auth.geeksforgeeks.org/?to=https://www.geeksforgeeks.org/jobs/"
+      "loginUrl": "https://auth.geeksforgeeks.org/?to=https://www.geeksforgeeks.org/jobs/",
+      "session": {
+        "ok": false,
+        "at": 1796394855776,
+        "pending": false,
+        "pendingAt": null,
+        "detail": "{\"in\":false,\"out\":true,\"form\":false}"
+      }
     },
     {
       "id": "ambitionbox",
@@ -140,7 +231,14 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://www.ambitionbox.com/"
+      "loginUrl": "https://www.ambitionbox.com/",
+      "session": {
+        "ok": null,
+        "at": null,
+        "pending": false,
+        "pendingAt": null,
+        "detail": ""
+      }
     },
     {
       "id": "hackerearth",
@@ -149,26 +247,1710 @@
       "connected": false,
       "note": "Session-gated — no apply API. The extension applies through your logged-in browser session: approve a job here and its autopilot fills and submits the application for you.",
       "jobs": 0,
-      "loginUrl": "https://www.hackerearth.com/login/"
+      "loginUrl": "https://www.hackerearth.com/login/",
+      "session": {
+        "ok": null,
+        "at": 1796394837167,
+        "pending": true,
+        "pendingAt": 1796394833713,
+        "detail": "no clear login signal on the page"
+      }
     }
   ],
   "decisions": {
+    "0": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "1": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
     "2": {
       "action": "apply",
-      "ts": 1792928249935,
+      "ts": 1796794866374,
       "status": "failed",
-      "detail": "No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 1 new notification\", \"Me\", \"For Business\", \"More options\". Review and submit yourself.",
-      "confirmation": null
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "3": {
+      "action": "apply",
+      "ts": 1796794872160,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
     },
     "4": {
+      "action": "deny",
+      "ts": 1796390628617
+    },
+    "231": {
+      "action": "applied",
+      "ts": 1796390802507,
+      "status": "applied",
+      "confirmation": "Applied manually on Naukri",
+      "detail": ""
+    },
+    "282": {
       "action": "apply",
-      "ts": 1792928293025,
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "325": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "327": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "331": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "377": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "380": {
+      "action": "apply",
+      "ts": 1796794823510,
       "status": "failed",
       "confirmation": null,
-      "detail": "No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 1 new notification\", \"Me\", \"For Business\", \"More options\". Review and submit yourself."
+      "detail": "No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"6 Notifications, 6 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself."
+    },
+    "383": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "388": {
+      "action": "apply",
+      "ts": 1796794883192,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "398": {
+      "action": "apply",
+      "ts": 1796794875721,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "399": {
+      "action": "applied",
+      "ts": 1796613158178,
+      "status": "applied",
+      "confirmation": null,
+      "detail": "Clicked submit and the page changed, but no confirmation text was found. Check the tab."
+    },
+    "430": {
+      "action": "applied",
+      "ts": 1796613184473,
+      "status": "applied",
+      "confirmation": null,
+      "detail": "Clicked submit and the page changed, but no confirmation text was found. Check the tab."
+    },
+    "474": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Next\" (advances the form), \"Close jump menu\", \"Clear Selection\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\". Review and submit yourself.",
+      "confirmation": null
+    },
+    "511": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\", \"More\", \"Me Shivayogi Math DC Me\". Review and submit yourself."
+    },
+    "512": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "567": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"7 Notifications, 7 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself."
+    },
+    "571": {
+      "action": "apply",
+      "ts": 1796794874022,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "582": {
+      "action": "applied",
+      "ts": 1796613209764,
+      "status": "applied",
+      "confirmation": null,
+      "detail": "Clicked submit and the page changed, but no confirmation text was found. Check the tab."
+    },
+    "594": {
+      "action": "applied",
+      "ts": 1796614931189,
+      "status": "applied",
+      "confirmation": null,
+      "detail": "Clicked submit and the page changed, but no confirmation text was found. Check the tab."
+    },
+    "647": {
+      "action": "applied",
+      "ts": 1796614971774,
+      "status": "applied",
+      "confirmation": null,
+      "detail": "Clicked submit and the page changed, but no confirmation text was found. Check the tab."
+    },
+    "674": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "731": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "732": {
+      "action": "apply",
+      "ts": 1796794823510,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "733": {
+      "action": "apply",
+      "ts": 1796795822255,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself."
+    },
+    "734": {
+      "action": "apply",
+      "ts": 1796794887067,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "735": {
+      "action": "apply",
+      "ts": 1796795943294,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself."
+    },
+    "736": {
+      "action": "apply",
+      "ts": 1796796050371,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself."
+    },
+    "738": {
+      "action": "apply",
+      "ts": 1796807479150,
+      "status": "failed",
+      "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+    },
+    "739": {
+      "action": "apply",
+      "ts": 1796807574194,
+      "status": "failed",
+      "confirmation": null,
+      "detail": "No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself."
     }
   },
   "log": [
+    {
+      "ts": 1796809436565,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796808097740,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796807672013,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796807629964,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807629892,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807574194,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Hiring: Generative AI Engineer LLM & RAG | Altimetrik @ Altimetrik"
+    },
+    {
+      "ts": 1796807574147,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Hiring: Generative AI Engineer LLM & RAG | Altimetrik @ Altimetrik"
+    },
+    {
+      "ts": 1796807572045,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796807566657,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 4 pages"
+    },
+    {
+      "ts": 1796807561648,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 3 pages"
+    },
+    {
+      "ts": 1796807554193,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 2 pages"
+    },
+    {
+      "ts": 1796807546324,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 1 page"
+    },
+    {
+      "ts": 1796807531966,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807531902,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807483290,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Hiring: Generative AI Engineer LLM & RAG | Altimetrik @ Altimetrik"
+    },
+    {
+      "ts": 1796807479150,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI Engineer (Generative AI, LLMs, RAG & Agentic AI) @ Educorn Learning"
+    },
+    {
+      "ts": 1796807474723,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807474655,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807428442,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796807310004,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796807277996,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807277912,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796807211219,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796806818488,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796805693607,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796805074819,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796805064813,
+      "type": "halted",
+      "text": "Naukri — fetch-all stalled after 4 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796805064813,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796804817859,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796804817813,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796804023993,
+      "type": "fetch",
+      "text": "Naukri — 0 fresh jobs fetched, 1 detail filled in"
+    },
+    {
+      "ts": 1796802639268,
+      "type": "fetch",
+      "text": "Naukri — 0 fresh jobs fetched, 1 detail filled in"
+    },
+    {
+      "ts": 1796800540217,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796800406709,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796800404592,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796800402589,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 4 pages"
+    },
+    {
+      "ts": 1796800398460,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 3 pages"
+    },
+    {
+      "ts": 1796800397580,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796800394330,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 2 pages"
+    },
+    {
+      "ts": 1796800390257,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 1 page"
+    },
+    {
+      "ts": 1796800379295,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796800379217,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796796050371,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Lead AI/ML Engineer NLP & Generative AI @ Isarva Infotech"
+    },
+    {
+      "ts": 1796796050328,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Lead AI/ML Engineer NLP & Generative AI @ Isarva Infotech"
+    },
+    {
+      "ts": 1796795943294,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Senior AI/ML Engineer (LLM and Agentic Systems) @ Relanto"
+    },
+    {
+      "ts": 1796795943231,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Senior AI/ML Engineer (LLM and Agentic Systems) @ Relanto"
+    },
+    {
+      "ts": 1796795822255,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Senior AI/ML Engineer (GenAI & MLOps) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796795822230,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"16 Notifications, 16 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Senior AI/ML Engineer (GenAI & MLOps) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796795820314,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796795780856,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Senior AI/ML Engineer (GenAI & MLOps) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796795780338,
+      "type": "halted",
+      "text": "halted — Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself.: Senior AI/ML Engineer (GenAI & MLOps) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796795495912,
+      "type": "match",
+      "text": "match bar set to ≥90%"
+    },
+    {
+      "ts": 1796795495284,
+      "type": "match",
+      "text": "match bar set to ≥85%"
+    },
+    {
+      "ts": 1796795050875,
+      "type": "halted",
+      "text": "Naukri — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796795050875,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796794898474,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796794898384,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796794889831,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Lead AI/ML Engineer NLP & Generative AI @ Isarva Infotech"
+    },
+    {
+      "ts": 1796794887067,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Principal Engineer - .Net & AI Engineer, Agentic AI & Generative AI @ Dealersocket"
+    },
+    {
+      "ts": 1796794885244,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 1 new job across 5 pages"
+    },
+    {
+      "ts": 1796794884341,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796794883192,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer ( Gean AI & Agentic AI ) @ Ciklum"
+    },
+    {
+      "ts": 1796794879860,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer (LLM and Agentic Systems) @ Relanto"
+    },
+    {
+      "ts": 1796794875721,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Principal Engineer - AI / ML ( Speech, Voice & GenAI Architecture ) @ Stryker"
+    },
+    {
+      "ts": 1796794875310,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796794874022,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Sr. Gen AI / Agentic AI Architect @ Cognizant3.669668 reviews"
+    },
+    {
+      "ts": 1796794872160,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer: LLM & Agent Stack @ TrueFoundry"
+    },
+    {
+      "ts": 1796794869949,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer (GenAI & MLOps) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796794866374,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI Engineer - GenAI, AI Platform & Voice AI @ Mavenir"
+    },
+    {
+      "ts": 1796794845443,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796794845354,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796794833574,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796794823510,
+      "type": "apply",
+      "text": "apply run started — 16 approved jobs queued (cap 25)"
+    },
+    {
+      "ts": 1796794787436,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796794677581,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796794677452,
+      "type": "connect",
+      "text": "Naukri connected — session verified in your browser"
+    },
+    {
+      "ts": 1796794667300,
+      "type": "verify",
+      "text": "Naukri — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796794664078,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer_Generative AI, Agentic Systems & MLOps_XP:6+_ Bengaluru @ Tata Consultancy Services3.2125249 reviews"
+    },
+    {
+      "ts": 1796794626219,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796792278357,
+      "type": "connect",
+      "text": "LinkedIn connected — session verified in your browser"
+    },
+    {
+      "ts": 1796615981701,
+      "type": "disconnect",
+      "text": "Naukri disconnected"
+    },
+    {
+      "ts": 1796615977073,
+      "type": "disconnect",
+      "text": "LinkedIn disconnected"
+    },
+    {
+      "ts": 1796615060271,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI Full Stack Developer( Agentic AI, RAG, MCP, Azure AI, Python, C#/.NET,) - Immediate Joiner- 3 - 6 years Exp Minimum @ Allyis"
+    },
+    {
+      "ts": 1796615058385,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer (GEN AI) -Pune/Hyd @ Posted by Tekskills"
+    },
+    {
+      "ts": 1796615056494,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer (Generative AI, ML,AWS) @ Infosys"
+    },
+    {
+      "ts": 1796615053968,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML DevOps Platform & SDLC Automation Architect | 12+ Yrs | Any UST Location | Immediate Joiner @ UST"
+    },
+    {
+      "ts": 1796615047201,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer (Generative AI, ML,AWS) @ Infosys"
+    },
+    {
+      "ts": 1796615042195,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer (Generative AI, ML,AWS) @ Infosys"
+    },
+    {
+      "ts": 1796615014714,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior Generative AI Engineer (Azure OpenAI & RAG) @ ZettaMine Labs"
+    },
+    {
+      "ts": 1796615003357,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI Engineer @ GEN AILLMPythongenerative aiLang fuseLang graphPydanticAl"
+    },
+    {
+      "ts": 1796614990835,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Principal AI Architect - Generative AI & AWS / Python @ Job Opening for Top MNCs"
+    },
+    {
+      "ts": 1796614971785,
+      "type": "apply",
+      "text": "apply run finished — 1 applied, 0 halted, 1 total"
+    },
+    {
+      "ts": 1796614971774,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer - LLM & RAG @ Capgemini"
+    },
+    {
+      "ts": 1796614971744,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer - LLM & RAG @ Capgemini"
+    },
+    {
+      "ts": 1796614951196,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer - LLM & RAG @ Capgemini"
+    },
+    {
+      "ts": 1796614931203,
+      "type": "apply",
+      "text": "apply run finished — 1 applied, 0 halted, 1 total"
+    },
+    {
+      "ts": 1796614931189,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer-Generative AI & Azure LLM @ TOP MNC COMPANY"
+    },
+    {
+      "ts": 1796614931157,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer-Generative AI & Azure LLM @ TOP MNC COMPANY"
+    },
+    {
+      "ts": 1796614912811,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796614909805,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer-Generative AI & Azure LLM @ TOP MNC COMPANY"
+    },
+    {
+      "ts": 1796614894594,
+      "type": "apply",
+      "text": "apply run finished — 0 applied, 1 halted, 1 total"
+    },
+    {
+      "ts": 1796614894580,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"7 Notifications, 7 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: AI/ML Engineer - Generative AI GenAI @ Jnanasethu"
+    },
+    {
+      "ts": 1796614894548,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"7 Notifications, 7 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: AI/ML Engineer - Generative AI GenAI @ Jnanasethu"
+    },
+    {
+      "ts": 1796614885587,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer - Generative AI GenAI @ Jnanasethu"
+    },
+    {
+      "ts": 1796614410127,
+      "type": "apply",
+      "text": "apply run finished — 0 applied, 1 halted, 1 total"
+    },
+    {
+      "ts": 1796614409531,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\", \"More\", \"Me Shivayogi Math DC Me\". Review and submit yourself.: AI Engineering Leader – GenAI, Agentic AI & AI Platforms | Python + AWS @ Spectral Consultants"
+    },
+    {
+      "ts": 1796614409511,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\", \"More\", \"Me Shivayogi Math DC Me\". Review and submit yourself.: AI Engineering Leader – GenAI, Agentic AI & AI Platforms | Python + AWS @ Spectral Consultants"
+    },
+    {
+      "ts": 1796614395746,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI Engineering Leader – GenAI, Agentic AI & AI Platforms | Python + AWS @ Spectral Consultants"
+    },
+    {
+      "ts": 1796614375247,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796614325122,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796613553078,
+      "type": "applied",
+      "text": "applied ✓ — test: AI/ML Engineer (Generative AI, ML,AWS) @ Infosys"
+    },
+    {
+      "ts": 1796613532534,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796613331048,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796613328615,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796613209819,
+      "type": "apply",
+      "text": "apply run finished — 3 applied, 4 halted, 7 total"
+    },
+    {
+      "ts": 1796613209764,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer - (Agentic AI, Gen AI, RAG, Python, AWS) @ Knowledge Foundry"
+    },
+    {
+      "ts": 1796613209729,
+      "type": "applied",
+      "text": "applied ✓: AI/ML Engineer - (Agentic AI, Gen AI, RAG, Python, AWS) @ Knowledge Foundry"
+    },
+    {
+      "ts": 1796613184473,
+      "type": "applied",
+      "text": "applied ✓: GENAI-Agentic AI Architect+Azure @ Birlasoft"
+    },
+    {
+      "ts": 1796613184447,
+      "type": "applied",
+      "text": "applied ✓: GENAI-Agentic AI Architect+Azure @ Birlasoft"
+    },
+    {
+      "ts": 1796613174219,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796613174210,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796613158178,
+      "type": "applied",
+      "text": "applied ✓: Data Scientist | Python | GenAI | LLM | RAG @ Infosys"
+    },
+    {
+      "ts": 1796613158157,
+      "type": "applied",
+      "text": "applied ✓: Data Scientist | Python | GenAI | LLM | RAG @ Infosys"
+    },
+    {
+      "ts": 1796613134385,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"6 Notifications, 6 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: AI/ML Engineer - Generative AI GenAI @ Jnanasethu IT Labs (OPC) Private Limited"
+    },
+    {
+      "ts": 1796613134182,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"6 Notifications, 6 unread\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: AI/ML Engineer - Generative AI GenAI @ Jnanasethu IT Labs (OPC) Private Limited"
+    },
+    {
+      "ts": 1796613123689,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Next\" (advances the form), \"Close jump menu\", \"Clear Selection\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796613123671,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Next\" (advances the form), \"Close jump menu\", \"Clear Selection\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796613101049,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796613092942,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\", \"More\", \"Me Shivayogi Math DC Me\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796613092899,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 0 new notifications\", \"Messaging Messaging, 0 new notific…\", \"More\", \"Me Shivayogi Math DC Me\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796613086472,
+      "type": "connect",
+      "text": "LinkedIn connected — session verified in your browser"
+    },
+    {
+      "ts": 1796613082160,
+      "type": "connect",
+      "text": "Naukri connected — session verified in your browser"
+    },
+    {
+      "ts": 1796613051233,
+      "type": "disconnect",
+      "text": "Naukri disconnected"
+    },
+    {
+      "ts": 1796613049548,
+      "type": "disconnect",
+      "text": "Indeed disconnected"
+    },
+    {
+      "ts": 1796613048597,
+      "type": "disconnect",
+      "text": "LinkedIn disconnected"
+    },
+    {
+      "ts": 1796613026925,
+      "type": "disconnect",
+      "text": "Cutshort disconnected"
+    },
+    {
+      "ts": 1796613000143,
+      "type": "connect",
+      "text": "Cutshort connected — session verified in your browser"
+    },
+    {
+      "ts": 1796612999283,
+      "type": "disconnect",
+      "text": "Cutshort disconnected"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Glassdoor — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Unstop — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Cutshort — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Wellfound — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Instahyre — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Foundit — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Indeed — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "Naukri — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612997126,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612994139,
+      "type": "connect",
+      "text": "Cutshort connected — session verified in your browser"
+    },
+    {
+      "ts": 1796612992334,
+      "type": "disconnect",
+      "text": "Cutshort disconnected"
+    },
+    {
+      "ts": 1796612987607,
+      "type": "disconnect",
+      "text": "Foundit disconnected"
+    },
+    {
+      "ts": 1796612982152,
+      "type": "connect",
+      "text": "Cutshort connected — session verified in your browser"
+    },
+    {
+      "ts": 1796612981868,
+      "type": "disconnect",
+      "text": "AmbitionBox disconnected"
+    },
+    {
+      "ts": 1796612979988,
+      "type": "disconnect",
+      "text": "Unstop disconnected"
+    },
+    {
+      "ts": 1796612978117,
+      "type": "disconnect",
+      "text": "Cutshort disconnected"
+    },
+    {
+      "ts": 1796612977040,
+      "type": "disconnect",
+      "text": "Instahyre disconnected"
+    },
+    {
+      "ts": 1796612976158,
+      "type": "connect",
+      "text": "Cutshort connected — session verified in your browser"
+    },
+    {
+      "ts": 1796612975064,
+      "type": "disconnect",
+      "text": "Cutshort disconnected"
+    },
+    {
+      "ts": 1796612969212,
+      "type": "disconnect",
+      "text": "Wellfound disconnected"
+    },
+    {
+      "ts": 1796612966151,
+      "type": "disconnect",
+      "text": "Glassdoor disconnected"
+    },
+    {
+      "ts": 1796612917232,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer - (Agentic AI, Gen AI, RAG, Python, AWS) @ Knowledge Foundry"
+    },
+    {
+      "ts": 1796612915030,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796612912710,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: GENAI-Agentic AI Architect+Azure @ Birlasoft"
+    },
+    {
+      "ts": 1796612903882,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Data Scientist | Python | GenAI | LLM | RAG @ Infosys"
+    },
+    {
+      "ts": 1796612900687,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior Manager AI/ML Engineering - AI/ML/Generative AI @ Optum"
+    },
+    {
+      "ts": 1796612876640,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer - Generative AI GenAI @ Jnanasethu IT Labs (OPC) Private Limited"
+    },
+    {
+      "ts": 1796612861632,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer (Generative AI & Agentic AI) @ Tata Consultancy Services"
+    },
+    {
+      "ts": 1796612846874,
+      "type": "fetch",
+      "text": "AmbitionBox — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846869,
+      "type": "fetch",
+      "text": "Glassdoor — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846864,
+      "type": "fetch",
+      "text": "Wellfound — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846858,
+      "type": "fetch",
+      "text": "Instahyre — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846853,
+      "type": "fetch",
+      "text": "Foundit — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846847,
+      "type": "fetch",
+      "text": "Unstop — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846842,
+      "type": "fetch",
+      "text": "Cutshort — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846836,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846830,
+      "type": "fetch",
+      "text": "Indeed — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612846820,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612840577,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612811804,
+      "type": "halted",
+      "text": "Naukri — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612484938,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612371331,
+      "type": "halted",
+      "text": "Unstop — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612371331,
+      "type": "halted",
+      "text": "Cutshort — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612371331,
+      "type": "halted",
+      "text": "Instahyre — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612371331,
+      "type": "halted",
+      "text": "Foundit — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612371329,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796612282097,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 0 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796612269583,
+      "type": "fetch",
+      "text": "Naukri — 0 fresh jobs fetched, 5 details filled in"
+    },
+    {
+      "ts": 1796612264829,
+      "type": "fetch",
+      "text": "Naukri — 1 fresh job fetched, 2 details filled in"
+    },
+    {
+      "ts": 1796612254648,
+      "type": "apply",
+      "text": "apply run started — 3 approved jobs queued (cap 25)"
+    },
+    {
+      "ts": 1796612243541,
+      "type": "connect",
+      "text": "Instahyre connected — session verified in your browser"
+    },
+    {
+      "ts": 1796612231156,
+      "type": "disconnect",
+      "text": "Instahyre disconnected — you're signed out on the site"
+    },
+    {
+      "ts": 1796612219628,
+      "type": "fetch",
+      "text": "AmbitionBox — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612219493,
+      "type": "fetch",
+      "text": "Glassdoor — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612219304,
+      "type": "fetch",
+      "text": "Unstop — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612219167,
+      "type": "fetch",
+      "text": "Cutshort — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612219089,
+      "type": "fetch",
+      "text": "Wellfound — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612219030,
+      "type": "fetch",
+      "text": "Instahyre — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612218985,
+      "type": "fetch",
+      "text": "Foundit — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612218936,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612218880,
+      "type": "fetch",
+      "text": "Indeed — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612218834,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796612181790,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior Manager AI/ML Engineering - AI/ML/Generative AI @ Optum"
+    },
+    {
+      "ts": 1796612170245,
+      "type": "fetch",
+      "text": "LinkedIn — 0 fresh jobs fetched, 1 detail filled in"
+    },
+    {
+      "ts": 1796612147903,
+      "type": "fetch",
+      "text": "Naukri — 0 fresh jobs fetched, 2 details filled in"
+    },
+    {
+      "ts": 1796612137445,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: AI/ML Engineer (Generative AI & Agentic AI) @ Tata Consultancy Services"
+    },
+    {
+      "ts": 1796612071815,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796406015626,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796403750400,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796403740423,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796395010248,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796394855776,
+      "type": "verify",
+      "text": "GeeksforGeeks — not signed in. Log in in the opened tab, then connect again"
+    },
+    {
+      "ts": 1796394855624,
+      "type": "connect",
+      "text": "Unstop connected — session verified in your browser"
+    },
+    {
+      "ts": 1796394847428,
+      "type": "connect",
+      "text": "AmbitionBox connected — session verified in your browser"
+    },
+    {
+      "ts": 1796394841736,
+      "type": "verify",
+      "text": "GeeksforGeeks — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394839026,
+      "type": "verify",
+      "text": "LeetCode — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394835970,
+      "type": "verify",
+      "text": "AmbitionBox — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394835874,
+      "type": "connect",
+      "text": "Cutshort connected — session verified in your browser"
+    },
+    {
+      "ts": 1796394835408,
+      "type": "connect",
+      "text": "Glassdoor connected — session verified in your browser"
+    },
+    {
+      "ts": 1796394835167,
+      "type": "verify",
+      "text": "TopHire — not signed in. Log in in the opened tab, then connect again"
+    },
+    {
+      "ts": 1796394833713,
+      "type": "verify",
+      "text": "HackerEarth — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394832202,
+      "type": "connect",
+      "text": "Wellfound connected — session verified in your browser"
+    },
+    {
+      "ts": 1796394830465,
+      "type": "verify",
+      "text": "TopHire — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394828699,
+      "type": "verify",
+      "text": "Glassdoor — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394827213,
+      "type": "verify",
+      "text": "Cutshort — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394825818,
+      "type": "verify",
+      "text": "Internshala — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394824062,
+      "type": "verify",
+      "text": "Unstop — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394822345,
+      "type": "verify",
+      "text": "Wellfound — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394819270,
+      "type": "verify",
+      "text": "Hirist — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796394765029,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796394614115,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796393755044,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796393595612,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796393485053,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796393286913,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796393215138,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796393215065,
+      "type": "connect",
+      "text": "LinkedIn connected — session verified in your browser"
+    },
+    {
+      "ts": 1796393203447,
+      "type": "connect",
+      "text": "Foundit connected — session verified in your browser"
+    },
+    {
+      "ts": 1796393201051,
+      "type": "connect",
+      "text": "Instahyre connected — session verified in your browser"
+    },
+    {
+      "ts": 1796393197034,
+      "type": "verify",
+      "text": "Instahyre — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796393194957,
+      "type": "verify",
+      "text": "Foundit — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796393190957,
+      "type": "verify",
+      "text": "Hirist — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796393190103,
+      "type": "connect",
+      "text": "Indeed connected — session verified in your browser"
+    },
+    {
+      "ts": 1796393184526,
+      "type": "verify",
+      "text": "Indeed — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796393179956,
+      "type": "verify",
+      "text": "LinkedIn — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796392678954,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796391439593,
+      "type": "disconnect",
+      "text": "Indeed disconnected"
+    },
+    {
+      "ts": 1796391437316,
+      "type": "disconnect",
+      "text": "LinkedIn disconnected"
+    },
+    {
+      "ts": 1796391385645,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796391369366,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796391351123,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796391195040,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796391178504,
+      "type": "apply",
+      "text": "apply run finished — 0 applied, 1 halted, 1 total"
+    },
+    {
+      "ts": 1796391175699,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 1 new notification\", \"Me\", \"For Business\", \"More options\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796391174941,
+      "type": "halted",
+      "text": "halted — No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close jump menu\", \"Home Home, 1 new notification\", \"Me\", \"For Business\", \"More options\". Review and submit yourself.: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796391169324,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796391159153,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML & GenAI Engineer – Python, LLM & MLOps @ Innova ESI"
+    },
+    {
+      "ts": 1796391017230,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796391005684,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796390995699,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796390906581,
+      "type": "fetch",
+      "text": "Naukri — 9 fresh jobs fetched"
+    },
+    {
+      "ts": 1796390802507,
+      "type": "applied",
+      "text": "applied ✓ — Applied manually on Naukri: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796390795694,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796390785684,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796390634452,
+      "type": "deny",
+      "text": "denied: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796390633193,
+      "type": "approve",
+      "text": "approved: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796390628617,
+      "type": "deny",
+      "text": "denied: Site Reliability Engineer - Python & GenAI Platforms @ Tata Consultancy Services"
+    },
+    {
+      "ts": 1796390627715,
+      "type": "approve",
+      "text": "approved: Site Reliability Engineer - Python & GenAI Platforms @ Tata Consultancy Services"
+    },
+    {
+      "ts": 1796390623976,
+      "type": "deny",
+      "text": "denied: Senior AI Engineer - GenAI, AI Platform & Voice AI @ Mavenir"
+    },
+    {
+      "ts": 1796390622535,
+      "type": "approve",
+      "text": "approved: Senior AI Engineer - GenAI, AI Platform & Voice AI @ Mavenir"
+    },
+    {
+      "ts": 1796390593535,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796390508601,
+      "type": "fetch",
+      "text": "Naukri — 32 fresh jobs fetched"
+    },
+    {
+      "ts": 1796390500616,
+      "type": "halted",
+      "text": "LinkedIn — fetch-all stalled after 0 page(s) with no progress (the board tab was closed or the extension reloaded) — press Fetch all jobs to restart"
+    },
+    {
+      "ts": 1796389586930,
+      "type": "fetch",
+      "text": "Naukri — 4 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389580176,
+      "type": "fetch",
+      "text": "Naukri — 18 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389507114,
+      "type": "fetch",
+      "text": "Naukri — fetch-all finished: 33 new jobs across 5 pages"
+    },
+    {
+      "ts": 1796389507114,
+      "type": "fetch",
+      "text": "Naukri — 13 fresh jobs fetched, 2 details filled in"
+    },
+    {
+      "ts": 1796389501240,
+      "type": "fetch",
+      "text": "Naukri — 14 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389494284,
+      "type": "fetch",
+      "text": "Naukri — 20 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389492078,
+      "type": "fetch",
+      "text": "Naukri — 20 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389487132,
+      "type": "fetch",
+      "text": "Naukri — 19 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389475272,
+      "type": "fetch",
+      "text": "Naukri — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796389475222,
+      "type": "fetch",
+      "text": "LinkedIn — fetching all listings (up to 5 pages)"
+    },
+    {
+      "ts": 1796389474105,
+      "type": "fetch",
+      "text": "Indeed — 2 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389474042,
+      "type": "connect",
+      "text": "Indeed connected — session verified in your browser"
+    },
+    {
+      "ts": 1796389467966,
+      "type": "verify",
+      "text": "Indeed — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796389434099,
+      "type": "apply",
+      "text": "apply run finished — 0 applied, 1 halted, 1 total"
+    },
+    {
+      "ts": 1796389434088,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"Notifications\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796389434056,
+      "type": "halted",
+      "text": "halted — No submit control on www.naukri.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search jobs here\", \"Search\", \"Notifications\", \"2 Open profile menu\", \"Send me jobs like this\". Review and submit yourself.: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796389427316,
+      "type": "fetch",
+      "text": "Naukri — 10 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389420113,
+      "type": "fetch",
+      "text": "Naukri — 12 fresh jobs fetched"
+    },
+    {
+      "ts": 1796389420054,
+      "type": "connect",
+      "text": "Naukri connected — session verified in your browser"
+    },
+    {
+      "ts": 1796389409493,
+      "type": "verify",
+      "text": "Naukri — verifying your session (checking the board tab just opened)"
+    },
+    {
+      "ts": 1796389403529,
+      "type": "apply",
+      "text": "queued — the agent connects & applies: Senior AI/ML Engineer - MLOps & Generative AI / LLMs @ Lecan Solutions"
+    },
+    {
+      "ts": 1796388834586,
+      "type": "fetch",
+      "text": "LinkedIn — 1 fresh job fetched"
+    },
+    {
+      "ts": 1796355796615,
+      "type": "fetch",
+      "text": "LinkedIn — 77 fresh jobs fetched"
+    },
+    {
+      "ts": 1796355796527,
+      "type": "fetch",
+      "text": "LinkedIn — 80 fresh jobs fetched"
+    },
     {
       "ts": 1792928293025,
       "type": "halted",
@@ -241,33 +2023,311 @@
     }
   ],
   "run": {
-    "id": "run-1792928068070",
-    "startedAt": 1792928068070,
-    "finishedAt": 1792928237329,
-    "done": true,
+    "id": "run-1796794823510",
+    "startedAt": 1796794823510,
+    "finishedAt": null,
+    "done": false,
     "cap": 25,
     "minMatch": 0,
     "queue": [
+      282,
+      377,
+      380,
+      383,
+      474,
+      511,
+      567,
+      674,
+      731,
+      732,
+      0,
+      1,
+      325,
+      327,
+      331,
+      512,
       2,
-      4
+      733,
+      3,
+      571,
+      398,
+      735,
+      388,
+      734,
+      736,
+      738,
+      739
     ],
     "attempted": [
+      282,
+      377,
+      380,
+      383,
+      474,
+      511,
+      567,
+      674,
+      731,
+      732,
+      0,
+      1,
+      325,
+      327,
+      331,
+      512,
       2,
-      4
+      733,
+      3,
+      571,
+      398,
+      735,
+      388,
+      734,
+      736,
+      738,
+      739
     ],
     "results": {
+      "0": {
+        "status": "failed",
+        "at": 1796800370261,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "1": {
+        "status": "failed",
+        "at": 1796800370261,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
       "2": {
         "status": "failed",
-        "at": 1792928234715,
-        "confirmation": null,
-        "detail": "No submit control on www.linkedin.com: 0 fields filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Close j"
-      },
-      "4": {
-        "status": "failed",
-        "at": 1792928228279,
+        "at": 1796800540356,
         "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "3": {
+        "status": "failed",
+        "at": 1796801010577,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "282": {
+        "status": "failed",
+        "at": 1796795045039,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "325": {
+        "status": "failed",
+        "at": 1796800370261,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "327": {
+        "status": "failed",
+        "at": 1796800380116,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "331": {
+        "status": "failed",
+        "at": 1796800380436,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "377": {
+        "status": "failed",
+        "at": 1796795045217,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "380": {
+        "status": "failed",
+        "at": 1796795047420,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "383": {
+        "status": "failed",
+        "at": 1796795195450,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "388": {
+        "status": "failed",
+        "at": 1796802636423,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "398": {
+        "status": "failed",
+        "at": 1796801581552,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "474": {
+        "status": "failed",
+        "at": 1796795198155,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "511": {
+        "status": "failed",
+        "at": 1796795699282,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "512": {
+        "status": "failed",
+        "at": 1796800424343,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "567": {
+        "status": "failed",
+        "at": 1796795700789,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "571": {
+        "status": "failed",
+        "at": 1796801107997,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "674": {
+        "status": "failed",
+        "at": 1796795723761,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "731": {
+        "status": "failed",
+        "at": 1796795769781,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "732": {
+        "status": "failed",
+        "at": 1796800370261,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "733": {
+        "status": "failed",
+        "at": 1796795822255,
+        "confirmation": null,
+        "detail": "No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search job"
+      },
+      "734": {
+        "status": "failed",
+        "at": 1796804012065,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "735": {
+        "status": "failed",
+        "at": 1796795943294,
+        "confirmation": null,
+        "detail": "Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself."
+      },
+      "736": {
+        "status": "failed",
+        "at": 1796796050371,
+        "confirmation": null,
+        "detail": "Handoff (manual review required): filled 2 field(s) on www.naukri.com; submit was not clicked. Review the tab and submit yourself."
+      },
+      "738": {
+        "status": "failed",
+        "at": 1796808097788,
+        "detail": "the job tab never reported (it was closed, or the page never loaded) — press Apply again to retry"
+      },
+      "739": {
+        "status": "failed",
+        "at": 1796807574194,
+        "confirmation": null,
+        "detail": "No submit control on www.naukri.com: 1 field filled, but nothing on this page finishes the application. There is no reachable Apply/Easy Apply control here to open the form. Controls seen: \"Search job"
       }
     }
   },
-  "sweeps": {}
+  "sweeps": {
+    "linkedin": {
+      "status": "running",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796809436565,
+      "updatedAt": 1796809436565,
+      "finishedAt": null
+    },
+    "naukri": {
+      "status": "done",
+      "page": 5,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796807629964,
+      "updatedAt": 1796807672196,
+      "finishedAt": 1796807672196
+    },
+    "indeed": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846830,
+      "updatedAt": 1796612846830,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "foundit": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846853,
+      "updatedAt": 1796612846853,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "instahyre": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846858,
+      "updatedAt": 1796612846858,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "wellfound": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846864,
+      "updatedAt": 1796612846864,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "cutshort": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846842,
+      "updatedAt": 1796612846842,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "unstop": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846847,
+      "updatedAt": 1796612846847,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "glassdoor": {
+      "status": "stalled",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846869,
+      "updatedAt": 1796612846869,
+      "finishedAt": null,
+      "stalledAt": 1796612997126
+    },
+    "ambitionbox": {
+      "status": "done",
+      "page": 0,
+      "found": 0,
+      "maxPages": 5,
+      "startedAt": 1796612846874,
+      "updatedAt": 1796612934195,
+      "finishedAt": 1796612934195
+    }
+  },
+  "resumeFile": "Shivayogi_Math_Resume.pdf",
+  "minMatch": 90
 }

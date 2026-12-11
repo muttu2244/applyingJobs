@@ -116,7 +116,7 @@ check("'Your Name' -> fullName", matchLabelSafe("Your Name"), "identity.fullName
   "Preferred language",
   "Language proficiency",
 ].forEach((l) => check(`Language "${l}"`, matchLabelSafe(l), "identity.languages"));
-check("language answer is still open", M.valueFor(PACK, "identity.languages"), null);
+check("language answer is now filled", M.valueFor(PACK, "identity.languages"), "English");
 
 /* --- Question text that isn't wired to the input -------------------------- */
 check("nearby text used as a label", matchFieldSafe({ label: "", nearby: "Select language" }), "identity.languages");
@@ -137,7 +137,7 @@ check("unmatched returns null", M.matchField({ label: "", name: "" }), null);
 
 /* --- Values resolve, and open questions stay null ------------------------- */
 check("valueFor phone", M.valueFor(PACK, "identity.phone"), "+91-9900455663");
-check("valueFor expectedSalary is null", M.valueFor(PACK, "work.expectedSalary"), null);
+check("valueFor expectedSalary is the user's figure", M.valueFor(PACK, "work.expectedSalary"), "5500000");
 check("valueFor unknown key undefined", M.valueFor(PACK, "nope.nope"), undefined);
 
 /* --- Normalisation --------------------------------------------------------- */

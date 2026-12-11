@@ -117,6 +117,24 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
     return true;
   }
 
+  if (msg && msg.type === "fetch:all") {
+    (async () => {
+      try {
+        const r = await fetch(DASHBOARD + "/api/bootstrap");
+        const data = await r.json();
+        const connected = (data.boards || []).filter((b) => b.connected);
+        for (const b of connected) {
+          try { await fetch(DASHBOARD + "/api/boards/" + encodeURIComponent(b.id) + "/sweep", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pages: 5 }) }); } catch {}
+          try { await chrome.tabs.create({ url: b.searchUrl || b.loginUrl, active: false }); } catch {}
+        }
+        sendResponse({ ok: true, boards: connected.map((b) => b.id) });
+      } catch (e) {
+        sendResponse({ ok: false, error: String(e).slice(0, 120) });
+      }
+    })();
+    return true;
+  }
+
   if (!msg || msg.type !== "dashboard" || typeof msg.path !== "string") return false;
 
   const method = msg.method === "POST" ? "POST" : "GET";
